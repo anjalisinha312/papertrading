@@ -1,0 +1,94 @@
+# Paper-trading agent configuration (NSE + BSE, intraday + long-term).
+# Every value here is a starting point: the agent's daily research and tuner
+# adjust allocation, risk and intraday parameters within the bounds set below.
+
+[account]
+initial_capital = 100000.0      # INR 1 lakh
+currency = "INR"
+
+[allocation]
+# Base split of equity between the two books. The research regime and each
+# book's recent performance shift the split within [min, max].
+longterm_base = 0.55
+longterm_min = 0.25
+longterm_max = 0.80
+cash_buffer = 0.02              # always keep 2% of equity in cash for charges
+performance_lookback_days = 10  # trailing window used to tilt capital between books
+performance_tilt_max = 0.15     # max shift (of equity) applied from recent performance
+
+[intraday]
+universe_size = 50
+interval = "5m"
+leverage = 5.0                  # MIS margin (broker gives ~5x on liquid stocks)
+max_positions = 5
+max_trades_per_day = 12
+risk_per_trade = 0.0075         # fraction of total equity risked per trade (entry->stop)
+max_position_fraction = 0.40    # max notional of one trade as a fraction of the intraday book's buying power
+daily_loss_limit = 0.02         # stop new intraday entries after -2% of equity today
+daily_profit_lock = 0.035       # after +3.5% day, tighten stops / stop new entries
+entry_start = "09:30"
+entry_end = "14:30"
+squareoff = "15:12"             # agent squares off before broker auto-square-off (15:20)
+allow_short = true
+min_price = 50.0
+max_price = 12000.0
+
+# Strategy parameters (opening-range breakout + VWAP trend + volume). The tuner
+# rewrites the live copy in runtime/state/params.json after walk-forward tests.
+[intraday.params]
+mode = "orb"                    # "orb" (opening-range breakout) or "vwap_pullback"; tuner may switch
+orb_minutes = 15
+volume_mult = 1.5
+target_r = 2.0
+stop_atr = 1.5                  # stop = entry -/+ stop_atr * ATR(5m), clamped to [min, max] risk %
+trail_atr = 1.5
+breakeven_r = 1.0
+min_risk_pct = 0.006            # wider floor keeps charges (~0.1% round trip) small vs. risk
+max_risk_pct = 0.02
+
+[longterm]
+universe_size = 50
+max_positions = 10
+min_positions = 4
+rebalance_time = "09:45"        # once per trading day, after opening volatility
+rebalance_weekday = 0           # full rebalance on Mondays (0=Mon); exits/top-ups daily
+hold_rank_buffer = 2.0          # keep a holding until its rank > max_positions * buffer
+trail_atr = 3.0                 # trailing stop: highest close since entry - 3 * ATR(14)
+hard_stop_pct = 0.10            # never lose more than 10% on a single long-term holding
+max_weight = 0.20               # max single holding as a fraction of the long-term book
+max_per_sector = 3              # diversification: at most 3 holdings from one sector
+min_trade_value = 2500.0        # skip tiny rebalances (charges would dominate)
+max_price_fraction = 0.12       # skip stocks whose single share > 12% of long-term book
+
+[execution]
+slippage_bps_nse = 3.0
+slippage_bps_bse = 6.0
+route_both_exchanges = true     # smart-route each order to NSE or BSE (best price net of charges)
+bse_min_liquidity_mult = 40.0   # route to BSE only if BSE day turnover >= 40x order value
+
+[costs]
+# Discount-broker schedule (Zerodha-like). Statutory rates as published by NSE/BSE/SEBI.
+intraday_brokerage_pct = 0.0003
+intraday_brokerage_cap = 20.0
+delivery_brokerage = 0.0
+stt_intraday_sell = 0.00025
+stt_delivery = 0.001
+exchange_txn_nse = 0.0000297
+exchange_txn_bse = 0.0000375
+sebi_per_crore = 10.0
+stamp_intraday_buy = 0.00003
+stamp_delivery_buy = 0.00015
+gst = 0.18
+dp_charge_per_sell = 15.93      # CDSL DP charge per scrip per delivery sell day
+
+[research]
+news_enabled = true
+news_max_stocks = 70            # per-stock Google News lookups per day
+news_lookback_hours = 48
+
+[tuner]
+enabled = true
+lookback_days = 55              # 5-minute history available from Yahoo is ~60 days
+train_fraction = 0.65
+min_trades = 25
+max_symbols = 40

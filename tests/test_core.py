@@ -1,0 +1,141 @@
+import numpy as np
+import pandas as pd
+import pytest
+
+from papertrader.broker import InsufficientFunds, PaperBroker
+from papertrader.config import IST, Paths, load_settings
+from papertrader.costs import CostModel
+from papertrader.strategies import intraday as ID
+from papertrader.strategies import longterm as LT
+
+
+@pytest.fixture
+def settings():
+    return load_settings()
+
+
+@pytest.fixture
+def broker(tmp_path, settings):
+    return PaperBroker(Paths(tmp_path), settings)
+
+
+def test_costs_intraday_and_delivery(settings):
+    cm = CostModel(settings["costs"])
+    buy = cm.order_charges("MIS", "BUY", "NSE", 100, 1000.0)  # 1 lakh notional
+    sell = cm.order_charges("MIS", "SELL", "NSE", 100, 1000.0)
+    assert buy.brokerage == pytest.approx(20.0)  # capped at 20
+    assert buy.stt == 0 and sell.stt == pytest.approx(25.0)
+    assert buy.stamp == pytest.approx(3.0)
+    d_buy = cm.order_charges("CNC", "BUY", "BSE", 100, 1000.0)
+    d_sell = cm.order_charges("CNC", "SELL", "BSE", 100, 1000.0)
+    assert d_buy.stt == pytest.approx(100.0) and d_buy.stamp == pytest.approx(15.0)
+    assert d_sell.dp == pytest.approx(15.93)
+    assert d_buy.exchange == pytest.approx(3.75)  # BSE rate
+    assert 0.002 < cm.round_trip_pct("CNC", 1000.0, 100) < 0.003
+
+
+def test_long_mis_round_trip_accounting(broker):
+    start = broker.equity()
+    broker.open_position("intraday", "SBIN", "NSE", "LONG", 100, 800.0, "test",
+                         {"stop": 790, "target": 820, "risk": 10})
+    pos = broker.positions["MIS:SBIN"]
+    assert pos["margin"] == pytest.approx(pos["avg"] * 100 / 5)
+    broker.mark("SBIN", 810.0)
+    assert broker.equity() == pytest.approx(start + (810 - pos["avg"]) * 100 - pos["entry_charges"], rel=1e-9)
+    net = broker.close_position("MIS:SBIN", 810.0, "target")
+    assert "MIS:SBIN" not in broker.positions
+    assert broker.equity() == pytest.approx(broker.cash)
+    assert broker.cash == pytest.approx(start + net)
+    assert broker.state["realized"]["intraday"] == pytest.approx(net)
+
+
+def test_short_mis_profit_when_price_falls(broker):
+    start = broker.cash
+    broker.open_position("intraday", "TCS", "NSE", "SHORT", 10, 3000.0, "test", {"stop": 3030, "target": 2950, "risk": 30})
+    net = broker.close_position("MIS:TCS", 2950.0, "target")
+    assert net > 0
+    assert broker.cash == pytest.approx(start + net)
+
+
+def test_cnc_partial_close_and_shorting_rules(broker):
+    broker.open_position("longterm", "ITC", "NSE", "LONG", 20, 400.0, "buy")
+    with pytest.raises(ValueError):
+        broker.open_position("longterm", "ITC", "NSE", "SHORT", 5, 400.0, "nope")
+    broker.close_position("CNC:ITC", 420.0, "trim", exchange="BSE", qty=5)
+    assert broker.positions["CNC:ITC"]["qty"] == 15
+    broker.close_position("CNC:ITC", 420.0, "exit")
+    assert not broker.positions
+    assert broker.equity() == pytest.approx(broker.cash)
+
+
+def test_insufficient_funds(broker):
+    with pytest.raises(InsufficientFunds):
+        broker.open_position("longterm", "MRF", "NSE", "LONG", 2, 150000.0, "too big")
+
+
+def test_routing_prefers_cheaper_exchange_for_buys(broker):
+    quotes = {"NSE": {"price": 100.5, "volume": 1e7}, "BSE": {"price": 100.0, "volume": 1e7}}
+    ex, px = broker.route("X", "BUY", 10, "CNC", quotes)
+    assert ex == "BSE" and px == 100.0
+    ex, _ = broker.route("X", "SELL", 10, "CNC", quotes)
+    assert ex == "NSE"
+    # illiquid BSE book is skipped
+    quotes["BSE"]["volume"] = 5
+    ex, _ = broker.route("X", "BUY", 10, "CNC", quotes)
+    assert ex == "NSE"
+
+
+def test_manage_bar_stop_target_and_trailing(settings):
+    p = dict(settings["intraday"]["params"])
+    pos = {"qty": 10, "avg": 100.0, "stop": 99.0, "target": 102.0, "risk": 1.0, "high_water": 100.0}
+    assert ID.manage_bar(pos, 100, 100.5, 99.5, 100.2, 0.3, p) is None
+    assert ID.manage_bar(pos, 100.2, 101.2, 100.1, 101.1, 0.3, p) is None  # >= 1R: breakeven + trail
+    assert pos["stop"] > 100.0
+    px, why = ID.manage_bar(pos, 100.9, 100.95, 100.0, 100.1, 0.3, p)
+    assert px == pytest.approx(pos["stop"]) and "trailing" in why
+    pos2 = {"qty": -10, "avg": 100.0, "stop": 101.0, "target": 98.0, "risk": 1.0, "low_water": 100.0}
+    px, why = ID.manage_bar(pos2, 99.0, 99.2, 97.5, 97.8, 0.3, p)
+    assert why == "target" and px == 98.0
+
+
+def _intraday_day(breakout=True):
+    idx = pd.date_range("2026-12-01 09:15", "2026-12-01 15:25", freq="5min", tz=IST)
+    n = len(idx)
+    close = np.full(n, 100.0) + np.sin(np.arange(n)) * 0.1
+    vol = np.full(n, 1000.0)
+    if breakout:
+        close[9:] = np.linspace(100.3, 102.0, n - 9)
+        vol[9] = 5000
+    df = pd.DataFrame({"open": close - 0.05, "high": close + 0.1, "low": close - 0.15, "close": close,
+                       "volume": vol}, index=idx)
+    df.iloc[0, df.columns.get_loc("open")] = 100.0
+    return df
+
+
+def test_orb_signal_detected_on_breakout(settings):
+    p = {**settings["intraday"]["params"], "mode": "orb"}
+    df = ID.add_features(_intraday_day())
+    info = ID.signal_bars(df, p)
+    assert info["longs"][9] and not info["shorts"].any()
+    flat = ID.signal_bars(ID.add_features(_intraday_day(breakout=False)), p)
+    assert not flat["longs"].any()
+    cut = df.iloc[:11]
+    sig = ID.live_signal("X", cut, float(cut["close"].iloc[-1]), p, settings["intraday"],
+                         {"above_vwap": True, "ret": 0.0})
+    assert sig is not None and sig.direction == "LONG" and sig.stop < sig.entry < sig.target
+
+
+def test_longterm_targets_respect_caps(settings):
+    cfg = settings["longterm"]
+    ranked = [{"symbol": f"S{i}", "price": 500.0, "vol": 0.3, "trend_ok": True, "sector": f"sec{i % 2}",
+               "score": 10 - i} for i in range(12)]
+    t = LT.target_portfolio(ranked, 100000, cfg, held=set())
+    assert 0 < len(t) <= cfg["max_positions"]
+    assert all(v <= cfg["max_weight"] * 100000 + 1e-6 for v in t.values())
+    assert sum(v for v in t.values()) <= 100000 + 1e-6
+    secs = [int(s[1:]) % 2 for s in t]
+    assert max(secs.count(0), secs.count(1)) <= cfg["max_per_sector"]
+    pos = {"avg": 100.0, "highest_close": 120.0, "atr": 3.0}
+    assert LT.stop_hit(pos, 110.0, cfg) is not None  # 120 - 3*3 = 111
+    assert LT.stop_hit(pos, 115.0, cfg) is None
+    assert "hard stop" in LT.stop_hit({"avg": 100.0, "highest_close": 100.0, "atr": 0}, 89.0, cfg)

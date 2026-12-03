@@ -46,8 +46,11 @@ that book needs. After that, any cash the long-term book leaves unused is free i
 
 ### Option A: GitHub Actions (hands-off, already configured)
 
-`.github/workflows/paper-trading.yml` runs `python -m papertrader auto` every 5 minutes from
-08:30 to 16:00 IST, Monday–Friday. All state (portfolio, order and trade journals, research notes,
+`.github/workflows/paper-trading.yml` runs the agent every 5 minutes from 08:30 to 16:00 IST,
+Monday–Friday. GitHub's cron is best-effort and can skip runs entirely, so the main driver is a
+`session` run (Actions → paper-trading → Run workflow → `session`): one job that ticks every 5 minutes
+for up to ~5h50m or until 16:05 IST, committing state after each tick. A Claude scheduled task starts a
+session every hour when none is running; the 5-minute cron stays as a backup. All state (portfolio, order and trade journals, research notes,
 reports) is committed to a separate **`trading-data`** branch. The live scoreboard is
 `reports/DASHBOARD.md` on that branch.
 

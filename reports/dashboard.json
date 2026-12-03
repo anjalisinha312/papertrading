@@ -1,22 +1,22 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-03 15:10",
+   "as_of": "2026-12-03 15:15",
    "start_capital": 100000.0,
-   "equity": 99513.85,
-   "profit_total": -486.15,
-   "profit_total_pct": -0.486,
-   "profit_today": -486.15,
-   "profit_month": -486.15,
-   "cash": 15407.39,
-   "invested_longterm": 75051.1,
-   "unrealized": -137.73,
-   "realized": -229.38,
-   "holdings": 9,
-   "trades_closed": 1,
+   "equity": 99545.73,
+   "profit_total": -454.27,
+   "profit_total_pct": -0.454,
+   "profit_today": -454.27,
+   "profit_month": -454.27,
+   "cash": 24392.13,
+   "invested_longterm": 75153.6,
+   "unrealized": 47.93,
+   "realized": -412.83,
+   "holdings": 8,
+   "trades_closed": 2,
    "win_rate_pct": 0.0,
-   "charges_paid": 148.4,
-   "max_drawdown_pct": -0.49,
+   "charges_paid": 168.08,
+   "max_drawdown_pct": -0.45,
    "market_mood": "strong risk on",
    "longterm_share_pct": 77.5,
    "intraday_share_pct": 20.5,
@@ -30,8 +30,8 @@
    "point": "start"
   },
   {
-   "date": "2026-12-03T15:10",
-   "equity": 99513.85,
+   "date": "2026-12-03T15:15",
+   "equity": 99545.73,
    "point": "latest"
   }
  ],
@@ -43,10 +43,10 @@
    "exchange": "NSE",
    "qty": 25,
    "avg_price": 515.3,
-   "price_now": 515.65,
-   "value": 12891.25,
-   "gain": 8.75,
-   "gain_pct": 0.07
+   "price_now": 516.8,
+   "value": 12920.0,
+   "gain": 37.5,
+   "gain_pct": 0.29
   },
   {
    "symbol": "INDHOTEL",
@@ -55,10 +55,10 @@
    "exchange": "NSE",
    "qty": 13,
    "avg_price": 903.02,
-   "price_now": 896.0,
-   "value": 11648.0,
-   "gain": -91.26,
-   "gain_pct": -0.78
+   "price_now": 900.7,
+   "value": 11709.1,
+   "gain": -30.16,
+   "gain_pct": -0.26
   },
   {
    "symbol": "DLF",
@@ -67,10 +67,10 @@
    "exchange": "NSE",
    "qty": 14,
    "avg_price": 793.74,
-   "price_now": 796.75,
-   "value": 11154.5,
-   "gain": 42.14,
-   "gain_pct": 0.38
+   "price_now": 797.85,
+   "value": 11169.9,
+   "gain": 57.54,
+   "gain_pct": 0.52
   },
   {
    "symbol": "PNB",
@@ -79,10 +79,10 @@
    "exchange": "NSE",
    "qty": 70,
    "avg_price": 146.3,
-   "price_now": 145.31,
-   "value": 10171.7,
-   "gain": -69.3,
-   "gain_pct": -0.68
+   "price_now": 145.19,
+   "value": 10163.3,
+   "gain": -77.7,
+   "gain_pct": -0.76
   },
   {
    "symbol": "SONACOMS",
@@ -91,10 +91,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 952.67,
-   "price_now": 965.4,
-   "value": 8688.6,
-   "gain": 114.57,
-   "gain_pct": 1.34
+   "price_now": 963.85,
+   "value": 8674.65,
+   "gain": 100.62,
+   "gain_pct": 1.17
   },
   {
    "symbol": "LAURUSLABS",
@@ -103,10 +103,10 @@
    "exchange": "BSE",
    "qty": 3,
    "avg_price": 2545.53,
-   "price_now": 2543.1,
-   "value": 7629.3,
-   "gain": -7.29,
-   "gain_pct": -0.1
+   "price_now": 2544.4,
+   "value": 7633.2,
+   "gain": -3.39,
+   "gain_pct": -0.04
   },
   {
    "symbol": "PVRINOX",
@@ -115,10 +115,10 @@
    "exchange": "BSE",
    "qty": 4,
    "avg_price": 1686.91,
-   "price_now": 1669.5,
-   "value": 6678.0,
-   "gain": -69.64,
-   "gain_pct": -1.03
+   "price_now": 1668.7,
+   "value": 6674.8,
+   "gain": -72.84,
+   "gain_pct": -1.08
   },
   {
    "symbol": "KALYANKJIL",
@@ -127,25 +127,26 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 685.81,
-   "price_now": 687.75,
-   "value": 6189.75,
-   "gain": 17.46,
-   "gain_pct": 0.28
-  },
-  {
-   "symbol": "LAURUSLABS",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": -18,
-   "avg_price": 2538.48,
-   "price_now": 2543.1,
-   "value": -45775.8,
-   "gain": -83.16,
-   "gain_pct": -0.18
+   "price_now": 689.85,
+   "value": 6208.65,
+   "gain": 36.36,
+   "gain_pct": 0.59
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000012",
+   "time": "2026-12-03 15:15",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "LAURUSLABS",
+   "exchange": "BSE",
+   "qty": 18,
+   "price": 2545.93,
+   "value": 45826.74,
+   "charges": 19.68,
+   "why": "time square-off"
+  },
   {
    "order_no": "PT000011",
    "time": "2026-12-03 13:55",
@@ -291,6 +292,22 @@
   }
  ],
  "closed_trades": [
+  {
+   "closed_at": "2026-12-03 15:15",
+   "book": "Intraday",
+   "symbol": "LAURUSLABS",
+   "direction": "Short",
+   "qty": 18,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 2538.48,
+   "exit_price": 2545.93,
+   "charges": 49.35,
+   "profit": -183.45,
+   "return_pct": -0.4,
+   "why": "time square-off",
+   "trade_no": 2
+  },
   {
    "closed_at": "2026-12-03 13:55",
    "book": "Intraday",

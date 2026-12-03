@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-03T15:10:00+05:30",
-  "equity": 99513.85,
-  "cash": 15407.39,
-  "pnl_total": -486.15,
+  "time": "2026-12-03T15:15:00+05:30",
+  "equity": 99545.73,
+  "cash": 24392.13,
+  "pnl_total": -454.27,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 3,
       "avg": 2545.53,
-      "mark": 2543.1,
-      "unrealized": -7.29,
+      "mark": 2544.4,
+      "unrealized": -3.39,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 25,
       "avg": 515.3,
-      "mark": 515.65,
-      "unrealized": 8.75,
+      "mark": 516.8,
+      "unrealized": 37.5,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 4,
       "avg": 1686.91,
-      "mark": 1669.5,
-      "unrealized": -69.64,
+      "mark": 1668.7,
+      "unrealized": -72.84,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 952.67,
-      "mark": 965.4,
-      "unrealized": 114.57,
+      "mark": 963.85,
+      "unrealized": 100.62,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 13,
       "avg": 903.02,
-      "mark": 896.0,
-      "unrealized": -91.26,
+      "mark": 900.7,
+      "unrealized": -30.16,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 70,
       "avg": 146.3,
-      "mark": 145.31,
-      "unrealized": -69.3,
+      "mark": 145.19,
+      "unrealized": -77.7,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 685.81,
-      "mark": 687.75,
-      "unrealized": 17.46,
+      "mark": 689.85,
+      "unrealized": 36.36,
       "stop": null
     },
     {
@@ -89,21 +89,12 @@
       "exchange": "NSE",
       "qty": 14,
       "avg": 793.74,
-      "mark": 796.75,
-      "unrealized": 42.14,
+      "mark": 797.85,
+      "unrealized": 57.54,
       "stop": null
-    },
-    {
-      "key": "MIS:LAURUSLABS",
-      "book": "intraday",
-      "symbol": "LAURUSLABS",
-      "exchange": "BSE",
-      "qty": -18,
-      "avg": 2538.48,
-      "mark": 2543.1,
-      "unrealized": -83.16,
-      "stop": 2555.1944
     }
   ],
-  "events": []
+  "events": [
+    "SQUAREOFF LAURUSLABS @ 2544.40 net -183"
+  ]
 }

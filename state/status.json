@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-03T11:30:01+05:30",
-  "equity": 100098.37,
+  "time": "2026-12-03T11:35:00+05:30",
+  "equity": 100065.02,
   "cash": 24804.97,
-  "pnl_total": 98.37,
+  "pnl_total": 65.02,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 3,
       "avg": 2545.53,
-      "mark": 2538.9,
-      "unrealized": -19.89,
+      "mark": 2539.7,
+      "unrealized": -17.49,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 25,
       "avg": 515.3,
-      "mark": 516.8,
-      "unrealized": 37.5,
+      "mark": 516.45,
+      "unrealized": 28.75,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 4,
       "avg": 1686.91,
-      "mark": 1701.5,
-      "unrealized": 58.36,
+      "mark": 1703.1,
+      "unrealized": 64.76,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 952.67,
-      "mark": 955.85,
-      "unrealized": 28.62,
+      "mark": 954.15,
+      "unrealized": 13.32,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 13,
       "avg": 903.02,
-      "mark": 904.45,
-      "unrealized": 18.59,
+      "mark": 903.05,
+      "unrealized": 0.39,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 70,
       "avg": 146.3,
-      "mark": 146.56,
-      "unrealized": 18.2,
+      "mark": 146.47,
+      "unrealized": 11.9,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 685.81,
-      "mark": 689.0,
-      "unrealized": 28.71,
+      "mark": 690.8,
+      "unrealized": 44.91,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 14,
       "avg": 793.74,
-      "mark": 795.0,
-      "unrealized": 17.64,
+      "mark": 794.3,
+      "unrealized": 7.84,
       "stop": null
     }
   ],

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-03T13:05:00+05:30",
-  "equity": 99850.74,
-  "cash": 15636.77,
-  "pnl_total": -149.26,
+  "time": "2026-12-03T13:10:01+05:30",
+  "equity": 99794.9,
+  "cash": 10191.89,
+  "pnl_total": -205.1,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 3,
       "avg": 2545.53,
-      "mark": 2532.6,
-      "unrealized": -38.79,
+      "mark": 2535.6,
+      "unrealized": -29.79,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 25,
       "avg": 515.3,
-      "mark": 514.75,
-      "unrealized": -13.75,
+      "mark": 514.95,
+      "unrealized": -8.75,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 4,
       "avg": 1686.91,
-      "mark": 1678.5,
-      "unrealized": -33.64,
+      "mark": 1677.8,
+      "unrealized": -36.44,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 952.67,
-      "mark": 956.8,
-      "unrealized": 37.17,
+      "mark": 957.75,
+      "unrealized": 45.72,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 13,
       "avg": 903.02,
-      "mark": 896.0,
-      "unrealized": -91.26,
+      "mark": 896.15,
+      "unrealized": -89.31,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 70,
       "avg": 146.3,
-      "mark": 146.12,
-      "unrealized": -12.6,
+      "mark": 146.17,
+      "unrealized": -9.1,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 685.81,
-      "mark": 690.15,
-      "unrealized": 39.06,
+      "mark": 689.8,
+      "unrealized": 35.91,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 14,
       "avg": 793.74,
-      "mark": 792.15,
-      "unrealized": -22.26,
+      "mark": 792.85,
+      "unrealized": -12.46,
       "stop": null
     },
     {
@@ -100,10 +100,23 @@
       "exchange": "BSE",
       "qty": -18,
       "avg": 2538.48,
-      "mark": 2532.6,
-      "unrealized": 105.84,
+      "mark": 2535.6,
+      "unrealized": 51.84,
       "stop": 2555.1944
+    },
+    {
+      "key": "MIS:ETERNAL",
+      "book": "intraday",
+      "symbol": "ETERNAL",
+      "exchange": "BSE",
+      "qty": -73,
+      "avg": 371.73,
+      "mark": 371.95,
+      "unrealized": -16.06,
+      "stop": 374.35949356725047
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY SHORT 73 ETERNAL @ 371.95 on BSE stop 374.36 target 365.93 (ORB short (OR 371.50-375.30, vol x6.2))"
+  ]
 }

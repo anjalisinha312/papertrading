@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "regime": "strong_risk_on",
+  "regime_score": 6.55,
+  "longterm_fraction": 0.775,
+  "intraday_fraction": 0.205,
+  "risk_multiplier": 0.57,
+  "intraday_bias": 0.6,
+  "intraday_edge_scale": 0.5,
+  "performance": {
+    "intraday": 0.0,
+    "longterm": 0.0,
+    "tilt_to_longterm": 0.0
+  },
+  "intraday_params": {
+    "mode": "orb",
+    "orb_minutes": 15,
+    "volume_mult": 1.5,
+    "target_r": 2.5,
+    "stop_atr": 2.5,
+    "trail_atr": 1.5,
+    "breakeven_r": 1.0,
+    "min_risk_pct": 0.006,
+    "max_risk_pct": 0.02
+  },
+  "tuning": {
+    "adopted": true,
+    "candidate": {
+      "mode": "orb",
+      "orb_minutes": 15,
+      "volume_mult": 1.5,
+      "target_r": 2.5,
+      "stop_atr": 2.5,
+      "min_risk_pct": 0.006
+    },
+    "candidate_test": {
+      "net": -10684.663413937318,
+      "trades": 163,
+      "win_rate": 0.49079754601226994,
+      "profit_factor": 0.8107235271792959,
+      "avg": -65.55008229409398
+    },
+    "current_test": {
+      "net": -20133.56043094619,
+      "trades": 163,
+      "win_rate": 0.4601226993865031,
+      "profit_factor": 0.6870791300534449,
+      "avg": -123.51877564997662
+    },
+    "reason": null
+  },
+  "notes": [
+    "Regime: strong risk on (Nifty 25670.0, 20-EMA 25181.47, 50-EMA 24396.56, 200-SMA 24006.32).",
+    "India VIX 16.1 (-8.9% over 5 days).",
+    "Breadth: 68.8% of tracked stocks above 50-DMA, A/D 58/155, 28 near 52-week highs.",
+    "Global cue (US + Asia last session): +0.11%.",
+    "Leading sectors (relative strength): Realty, Banks, Media. Lagging: CapitalGoods, ETF-Gold, ETF-Silver.",
+    "Brent crude: 92.36 (-2.38% 5d).",
+    "USD/INR: 92.81 (+0.62% 5d).",
+    "US 10Y yield: 5.08 (+3.51% 5d)."
+  ]
+}

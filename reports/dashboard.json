@@ -1,0 +1,269 @@
+{
+ "summary": [
+  {
+   "as_of": "2026-12-03 11:58",
+   "start_capital": 100000.0,
+   "equity": 99857.67,
+   "profit_total": -142.33,
+   "profit_total_pct": -0.142,
+   "profit_today": -142.33,
+   "profit_month": -142.33,
+   "cash": 24804.97,
+   "invested_longterm": 75052.7,
+   "unrealized": -52.97,
+   "realized": 0,
+   "holdings": 8,
+   "trades_closed": 0,
+   "win_rate_pct": null,
+   "charges_paid": 89.37,
+   "max_drawdown_pct": -0.14,
+   "market_mood": "strong risk on",
+   "longterm_share_pct": 77.5,
+   "intraday_share_pct": 20.5,
+   "risk_level_pct": 28.0
+  }
+ ],
+ "equity_curve": [
+  {
+   "date": "2026-12-03T09:15",
+   "equity": 100000.0,
+   "point": "start"
+  },
+  {
+   "date": "2026-12-03T11:58",
+   "equity": 99857.67,
+   "point": "latest"
+  }
+ ],
+ "holdings": [
+  {
+   "symbol": "KOTAKBANK",
+   "book": "Long-term",
+   "sector": "Banks",
+   "exchange": "NSE",
+   "qty": 25,
+   "avg_price": 515.3,
+   "price_now": 515.8,
+   "value": 12895.0,
+   "gain": 12.5,
+   "gain_pct": 0.1
+  },
+  {
+   "symbol": "INDHOTEL",
+   "book": "Long-term",
+   "sector": "Consumer",
+   "exchange": "NSE",
+   "qty": 13,
+   "avg_price": 903.02,
+   "price_now": 898.0,
+   "value": 11674.0,
+   "gain": -65.26,
+   "gain_pct": -0.56
+  },
+  {
+   "symbol": "DLF",
+   "book": "Long-term",
+   "sector": "Realty",
+   "exchange": "NSE",
+   "qty": 14,
+   "avg_price": 793.74,
+   "price_now": 792.35,
+   "value": 11092.9,
+   "gain": -19.46,
+   "gain_pct": -0.18
+  },
+  {
+   "symbol": "PNB",
+   "book": "Long-term",
+   "sector": "Banks",
+   "exchange": "NSE",
+   "qty": 70,
+   "avg_price": 146.3,
+   "price_now": 145.85,
+   "value": 10209.5,
+   "gain": -31.5,
+   "gain_pct": -0.31
+  },
+  {
+   "symbol": "SONACOMS",
+   "book": "Long-term",
+   "sector": "Auto",
+   "exchange": "BSE",
+   "qty": 9,
+   "avg_price": 952.67,
+   "price_now": 951.15,
+   "value": 8560.35,
+   "gain": -13.68,
+   "gain_pct": -0.16
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "book": "Long-term",
+   "sector": "Pharma",
+   "exchange": "BSE",
+   "qty": 3,
+   "avg_price": 2545.53,
+   "price_now": 2534.8,
+   "value": 7604.4,
+   "gain": -32.19,
+   "gain_pct": -0.42
+  },
+  {
+   "symbol": "PVRINOX",
+   "book": "Long-term",
+   "sector": "Media",
+   "exchange": "BSE",
+   "qty": 4,
+   "avg_price": 1686.91,
+   "price_now": 1696.8,
+   "value": 6787.2,
+   "gain": 39.56,
+   "gain_pct": 0.59
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "book": "Long-term",
+   "sector": "Consumer",
+   "exchange": "BSE",
+   "qty": 9,
+   "avg_price": 685.81,
+   "price_now": 692.15,
+   "value": 6229.35,
+   "gain": 57.06,
+   "gain_pct": 0.92
+  }
+ ],
+ "orders": [
+  {
+   "order_no": "PT000008",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "DLF",
+   "exchange": "NSE",
+   "qty": 14,
+   "price": 793.74,
+   "value": 11112.36,
+   "charges": 13.18,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000007",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "KALYANKJIL",
+   "exchange": "BSE",
+   "qty": 9,
+   "price": 685.81,
+   "value": 6172.29,
+   "charges": 7.38,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000006",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "PNB",
+   "exchange": "NSE",
+   "qty": 70,
+   "price": 146.3,
+   "value": 10241.0,
+   "charges": 12.15,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000005",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "INDHOTEL",
+   "exchange": "NSE",
+   "qty": 13,
+   "price": 903.02,
+   "value": 11739.26,
+   "charges": 13.93,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000004",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "SONACOMS",
+   "exchange": "BSE",
+   "qty": 9,
+   "price": 952.67,
+   "value": 8574.03,
+   "charges": 10.25,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000003",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "PVRINOX",
+   "exchange": "BSE",
+   "qty": 4,
+   "price": 1686.91,
+   "value": 6747.64,
+   "charges": 8.07,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000002",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "KOTAKBANK",
+   "exchange": "NSE",
+   "qty": 25,
+   "price": 515.3,
+   "value": 12882.5,
+   "charges": 15.28,
+   "why": "rebalance buy"
+  },
+  {
+   "order_no": "PT000001",
+   "time": "2026-12-03 10:49",
+   "book": "Long-term",
+   "action": "Buy",
+   "symbol": "LAURUSLABS",
+   "exchange": "BSE",
+   "qty": 3,
+   "price": 2545.53,
+   "value": 7636.59,
+   "charges": 9.13,
+   "why": "rebalance buy"
+  }
+ ],
+ "closed_trades": [],
+ "research": [
+  {
+   "note": "Regime: strong risk on (Nifty 25670.0, 20-EMA 25181.47, 50-EMA 24396.56, 200-SMA 24006.32)."
+  },
+  {
+   "note": "India VIX 16.1 (-8.9% over 5 days)."
+  },
+  {
+   "note": "Breadth: 68.8% of tracked stocks above 50-DMA, A/D 58/155, 28 near 52-week highs."
+  },
+  {
+   "note": "Global cue (US + Asia last session): +0.11%."
+  },
+  {
+   "note": "Leading sectors (relative strength): Realty, Banks, Media. Lagging: CapitalGoods, ETF-Gold, ETF-Silver."
+  },
+  {
+   "note": "Brent crude: 92.36 (-2.38% 5d)."
+  },
+  {
+   "note": "USD/INR: 92.81 (+0.62% 5d)."
+  },
+  {
+   "note": "US 10Y yield: 5.08 (+3.51% 5d)."
+  }
+ ]
+}

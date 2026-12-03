@@ -6,6 +6,9 @@ name: paper-trading
 #   10:45-12:30 UTC every 15 min -> 16:15-18:00 IST (end-of-day safety net if earlier runs were skipped)
 # `python -m papertrader auto` decides what to do from the IST clock, and every step is
 # idempotent, so delayed or skipped cron runs are harmless.
+# GitHub's cron is best-effort and sometimes doesn't fire at all, so the main driver is the
+# `session` command: one run that ticks every 5 minutes for up to ~5h50m (or until 16:05 IST),
+# committing state after every tick. A Claude scheduled task starts a session whenever none is running.
 # Trading state (portfolio, journals, research, reports) is committed to the
 # `trading-data` branch so the code branch stays clean.
 
@@ -22,7 +25,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "premarket | tick | eod | auto | tune | status"
+        description: "session | premarket | tick | eod | auto | tune | status"
         required: true
         default: auto
 
@@ -36,7 +39,7 @@ permissions:
 jobs:
   trade:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 358
     env:
       PAPERTRADER_HOME: ${{ github.workspace }}/runtime
       TZ: Asia/Kolkata
@@ -70,23 +73,21 @@ jobs:
         run: |
           if [ "$EVENT" = "push" ]; then
             python -m papertrader premarket --force
+          elif [ "$COMMAND" = "session" ]; then
+            end=$(( $(date +%s) + 350 * 60 ))
+            while :; do
+              python -m papertrader auto || echo "::warning::agent run failed at $(date '+%H:%M')"
+              scripts/commit_state.sh || echo "::warning::state push failed at $(date '+%H:%M')"
+              now=$(date +%s)
+              if [ "$now" -ge "$end" ] || [ "$(date +%H%M)" -ge 1605 ] || [ "$(date +%u)" -ge 6 ]; then
+                break
+              fi
+              sleep $(( 300 - now % 300 ))
+            done
           else
             python -m papertrader $COMMAND
           fi
 
       - name: Commit trading state
-        run: |
-          cd runtime
-          git config user.name "paper-trading-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "no changes"
-            exit 0
-          fi
-          git commit -qm "trading state $(date '+%Y-%m-%d %H:%M IST')"
-          for i in 1 2 3 4; do
-            git push origin HEAD:refs/heads/trading-data && exit 0
-            sleep $((i * 5))
-          done
-          exit 1
+        if: always()
+        run: scripts/commit_state.sh

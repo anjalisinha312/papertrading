@@ -3,6 +3,7 @@ name: paper-trading
 # Runs the agent on NSE/BSE trading days. All times below are UTC (IST = UTC+5:30).
 #   03:00-09:55 UTC every 5 min -> 08:30-15:25 IST (premarket research, then live ticks)
 #   10:00-10:30 UTC every 5 min -> 15:30-16:00 IST (last tick, end-of-day reports)
+#   10:45-12:30 UTC every 15 min -> 16:15-18:00 IST (end-of-day safety net if earlier runs were skipped)
 # `python -m papertrader auto` decides what to do from the IST clock, and every step is
 # idempotent, so delayed or skipped cron runs are harmless.
 # Trading state (portfolio, journals, research, reports) is committed to the
@@ -12,6 +13,8 @@ on:
   schedule:
     - cron: "*/5 3-9 * * 1-5"
     - cron: "0-30/5 10 * * 1-5"
+    - cron: "45 10 * * 1-5"
+    - cron: "*/15 11-12 * * 1-5"
   # Merging a research-overrides PR re-plans the day so the overrides apply immediately.
   push:
     branches: [main]
@@ -38,9 +41,9 @@ jobs:
       PAPERTRADER_HOME: ${{ github.workspace }}/runtime
       TZ: Asia/Kolkata
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -66,7 +69,7 @@ jobs:
           COMMAND: ${{ github.event.inputs.command || 'auto' }}
         run: |
           if [ "$EVENT" = "push" ]; then
-            python -m papertrader premarket --force --no-tune
+            python -m papertrader premarket --force
           else
             python -m papertrader $COMMAND
           fi

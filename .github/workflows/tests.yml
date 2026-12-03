@@ -1,0 +1,23 @@
+name: tests
+
+# Runs the test suite (including config validation) on every pull request and push to main,
+# so a broken change -- or a malformed config/overrides.json from a research PR -- is caught
+# before it reaches the trading agent.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q

@@ -26,6 +26,33 @@ from .tuner import tune
 log = logging.getLogger("papertrader")
 
 
+def _num(v, lo: float, hi: float, default: float) -> float:
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return default
+    return default if x != x else float(min(max(x, lo), hi))
+
+
+def sanitize_overrides(ov: dict) -> dict:
+    """Clamp discretionary overrides to safe ranges; drop malformed values."""
+    if not isinstance(ov, dict):
+        return {}
+    syms = lambda v: [str(x).strip().upper() for x in v if isinstance(x, str) and x.strip()] if isinstance(v, list) else []
+    tilt = ov.get("sector_tilt") if isinstance(ov.get("sector_tilt"), dict) else {}
+    out = {
+        "avoid": syms(ov.get("avoid")),
+        "add_symbols": syms(ov.get("add_symbols")),
+        "sector_tilt": {str(k): _num(v, -1.0, 1.0, 0.0) for k, v in tilt.items()},
+        "risk_multiplier": _num(ov.get("risk_multiplier", 1.0), 0.3, 1.5, 1.0),
+        "longterm_tilt": _num(ov.get("longterm_tilt", 0.0), -0.2, 0.2, 0.0),
+        "intraday_bias": _num(ov.get("intraday_bias", 0.0), -0.6, 0.6, 0.0),
+    }
+    if isinstance(ov.get("note"), str) and ov["note"].strip():
+        out["note"] = ov["note"].strip()[:500]
+    return out
+
+
 class Agent:
     def __init__(self, paths: Paths | None = None, settings: dict | None = None, md: MarketData | None = None):
         self.paths = paths or Paths()
@@ -58,7 +85,7 @@ class Agent:
         if expires and now_ist().strftime("%Y-%m-%d") > expires:
             ov = {}
         ov.update(read_json(self.paths.overrides, {}) or {})
-        return ov
+        return sanitize_overrides(ov)
 
     def save(self) -> None:
         self.broker.save()
@@ -69,6 +96,7 @@ class Agent:
         today = now_ist().strftime("%Y-%m-%d")
         if self._flag("premarket") and not force:
             return read_json(self.paths.plan, {})
+        self.catch_up()
         log.info("premarket: research + universe refresh for %s", today)
         seed = universe.load_seed()
         ov = self.overrides()
@@ -204,8 +232,14 @@ class Agent:
             return {"status": "market closed"}
         if self._flag("holiday"):
             return {"status": "holiday"}
+        self.catch_up()
         if not self._flag("premarket"):
-            self.premarket()
+            try:
+                self.premarket()
+            except Exception as e:  # trade on the previous plan rather than not at all
+                if not read_json(self.paths.universe, {}):
+                    raise
+                log.exception("premarket failed (%s); trading with the previous plan and universe", e)
         plan = read_json(self.paths.plan, {})
         uni = read_json(self.paths.universe, {})
         icfg = self.settings["intraday"]
@@ -216,9 +250,19 @@ class Agent:
         syms = list(dict.fromkeys(intr_syms + mis_syms))
         bars, metas = self.md.intraday(syms + ["^NSEI"], "NSE", icfg["interval"], "5d", now=now)
         nifty = bars.pop("^NSEI", None)
-        if nifty is None or nifty.empty or nifty.index[-1].strftime("%Y-%m-%d") != today:
-            if now.time() >= parse_hhmm("09:35"):
-                log.warning("no Nifty bars today: treating %s as a market holiday", today)
+        if nifty is None or nifty.empty:
+            # data outage, not a holiday: keep protecting open positions with live prices
+            log.warning("no Nifty data from the feed; skipping new entries this cycle")
+            events = self._guarded("intraday exits", lambda: self._manage_intraday({}, {
+                s: m.get("regularMarketPrice") for s, m in metas.items() if m.get("regularMarketPrice")}, p, now))
+            if now.time() >= parse_hhmm(icfg["squareoff"]):
+                events += self._guarded("square-off", lambda: self._squareoff({}, "time square-off"))
+            self.save()
+            return {"status": "no data", "events": events}
+        if nifty.index[-1].strftime("%Y-%m-%d") != today:
+            # the feed works but has no bars for today: a market holiday once the open is well past
+            if now.time() >= parse_hhmm("09:40") and not self.broker.book_positions("intraday"):
+                log.warning("feed has no bars for %s: treating it as a market holiday", today)
                 self._set_flag("holiday")
             return {"status": "no data yet"}
         frames = {s: ID.add_features(df) for s, df in bars.items() if df is not None and len(df) > 30}
@@ -228,17 +272,35 @@ class Agent:
         mkt = ID.market_state(nifty, live.get("^NSEI"))
 
         events: list[str] = []
-        events += self._manage_intraday(frames, live, p, now)
+        events += self._guarded("intraday exits", lambda: self._manage_intraday(frames, live, p, now))
         squareoff = now.time() >= parse_hhmm(icfg["squareoff"])
         if squareoff:
-            events += self._squareoff(live, "time square-off")
+            events += self._guarded("square-off", lambda: self._squareoff(live, "time square-off"))
         else:
-            events += self._enter_intraday(frames, live, p, plan, mkt, uni, now)
-        events += self._longterm(plan, uni, now)
+            events += self._guarded("intraday entries",
+                                    lambda: self._enter_intraday(frames, live, p, plan, mkt, uni, now))
+        events += self._guarded("long-term", lambda: self._longterm(plan, uni, now))
         self.agent_state["last_tick"] = now.isoformat(timespec="seconds")
         self.save()
         status = report.write_status(self.paths, self.broker, plan, events, now)
         return {"status": "ok", "events": events, "equity": status["equity"]}
+
+    def _guarded(self, name: str, fn) -> list[str]:
+        """Run one part of a cycle; an error there must not stop the others (or the square-off)."""
+        try:
+            return fn()
+        except Exception as e:
+            log.exception("%s failed", name)
+            self.broker.save()
+            return [f"ERROR in {name}: {type(e).__name__}: {e}"]
+
+    def catch_up(self) -> None:
+        """Settle a trading day whose end-of-day run never happened (e.g. skipped cron)."""
+        last = (self.agent_state.get("last_tick") or "")[:10]
+        today = now_ist().strftime("%Y-%m-%d")
+        if last and last < today and self.agent_state.get("eod_day") != last and self.agent_state.get("eod") != last:
+            log.warning("end-of-day for %s was missed; settling it now", last)
+            self.eod(force=True, day=last)
 
     # ---------------------------------------------------------------- intraday
     def _manage_intraday(self, frames: dict, live: dict, p: dict, now: datetime) -> list[str]:
@@ -276,7 +338,10 @@ class Agent:
     def _squareoff(self, live: dict, reason: str) -> list[str]:
         ev = []
         for key, pos in list(self.broker.book_positions("intraday").items()):
-            px = live.get(pos["symbol"]) or self.broker.mark_price(pos)
+            px = live.get(pos["symbol"])
+            if not px:
+                q = self.md.last_prices([pos["symbol"]], "NSE").get(pos["symbol"])
+                px = q["price"] if q else self.broker.mark_price(pos)
             net = self.broker.close_position(key, px, reason)
             ev.append(f"SQUAREOFF {pos['symbol']} @ {px:.2f} net {net:+.0f}")
         return ev
@@ -466,19 +531,27 @@ class Agent:
         return ev
 
     # ================================================================ end of day
-    def eod(self, force: bool = False) -> dict:
+    def eod(self, force: bool = False, day: str | None = None) -> dict:
+        """End of day. `day` (YYYY-MM-DD) settles an earlier session whose EOD run was missed."""
         now = now_ist()
-        today = now.strftime("%Y-%m-%d")
-        if self._flag("eod") and not force:
+        catch_up = day is not None
+        today = day or now.strftime("%Y-%m-%d")
+        if self._flag("eod", today) and not force:
             return {"status": "already done"}
-        if now.weekday() >= 5 or self._flag("holiday"):
+        if not catch_up and (now.weekday() >= 5 or self._flag("holiday")):
             return {"status": "no trading today"}
         ev = []
         # any MIS still open would be auto-squared-off by the broker at ~15:20
         mis = self.broker.book_positions("intraday")
         if mis:
-            px = self.md.last_prices([p["symbol"] for p in mis.values()], "NSE")
-            ev += self._squareoff({s: q["price"] for s, q in px.items()}, "broker auto square-off")
+            if catch_up:
+                daily = self.md.daily([p["symbol"] for p in mis.values()], "NSE", "1y", use_cache=False)
+                px = {s: float(df[df.index.strftime("%Y-%m-%d") <= today]["close"].iloc[-1])
+                      for s, df in daily.items() if len(df[df.index.strftime("%Y-%m-%d") <= today])}
+            else:
+                px = {s: q["price"] for s, q in
+                      self.md.last_prices([p["symbol"] for p in mis.values()], "NSE").items()}
+            ev += self._squareoff(px, "broker auto square-off")
         held = self.broker.book_positions("longterm")
         if held:
             daily = self.md.daily([p["symbol"] for p in held.values()], "NSE", "1y", use_cache=False)
@@ -486,15 +559,19 @@ class Agent:
                 df = daily.get(pos["symbol"])
                 if df is None:
                     continue
+                df = df[df.index.strftime("%Y-%m-%d") <= today]
+                if df.empty:
+                    continue
                 close = float(df["close"].iloc[-1])
                 self.broker.mark(pos["symbol"], close)
                 pos["highest_close"] = max(pos.get("highest_close", pos["avg"]), close)
         lt_unreal = sum(self.broker.unrealized(p) for p in self.broker.book_positions("longterm").values())
-        row = self.broker.record_equity(now, {
+        row = self.broker.record_equity(datetime.fromisoformat(today), {
             "longterm_total": round(self.broker.state["realized"].get("longterm", 0.0) + lt_unreal, 2)})
         self.agent_state.pop("traded_today", None)
         self.agent_state.pop("stopped_today", None)
-        self._set_flag("eod")
+        self.agent_state["eod"] = today
+        self.agent_state["eod_day"] = today
         self.save()
         plan = read_json(self.paths.plan, {})
         report.write_daily(self.paths, self.broker, plan, today, ev)

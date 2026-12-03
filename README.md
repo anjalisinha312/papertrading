@@ -56,6 +56,13 @@ reports) is committed to a separate **`trading-data`** branch. The live scoreboa
    permissions" for `GITHUB_TOKEN`.
 3. Optionally start it right away: **Actions → paper-trading → Run workflow** (`premarket`, then `auto`).
 
+Safety nets: if the morning research fails, the agent keeps trading on the previous day's plan; a feed
+outage never gets mistaken for a holiday; each part of a cycle (exits, entries, long-term, square-off) is
+isolated so one error can't block the others; and if every end-of-day run is skipped, the next run
+squares off leftover intraday positions at that day's close and writes the missing equity row. A second
+workflow, `tests`, runs the test suite (including validation of `config/overrides.json`) on every pull
+request.
+
 Caveats: GitHub's cron is best-effort and runs are often 5–15 minutes late. The agent replays the
 5-minute bars it missed, so stops and targets hit between runs are still filled at the right levels,
 but entries are less timely. The repository is public, so the trading journal will be public too.
@@ -94,7 +101,7 @@ State lives in `$PAPERTRADER_HOME` (default `./runtime`).
 ```
 
 Edit it by hand, or let a daily Claude research session update it through a PR. Merging a change to
-this file into `main` re-runs the day's plan right away (`premarket --force --no-tune`), so a research
+this file into `main` re-runs the day's plan right away (`premarket --force`), so a research
 PR merged after 08:30 IST still applies to that day's trading. All limits,
 allocation bounds, costs and strategy defaults are in `config/settings.toml`. The candidate pool
 (~210 large and mid caps plus ETFs such as NIFTYBEES and GOLDBEES) is in `config/universe_seed.csv`.

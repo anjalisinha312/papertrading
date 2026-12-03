@@ -93,7 +93,9 @@ State lives in `$PAPERTRADER_HOME` (default `./runtime`).
  "note": "RBI policy Friday: trim risk", "expires": "2026-12-31"}
 ```
 
-Edit it by hand, or let a daily Claude research session update it through a PR. All limits,
+Edit it by hand, or let a daily Claude research session update it through a PR. Merging a change to
+this file into `main` re-runs the day's plan right away (`premarket --force --no-tune`), so a research
+PR merged after 08:30 IST still applies to that day's trading. All limits,
 allocation bounds, costs and strategy defaults are in `config/settings.toml`. The candidate pool
 (~210 large and mid caps plus ETFs such as NIFTYBEES and GOLDBEES) is in `config/universe_seed.csv`.
 

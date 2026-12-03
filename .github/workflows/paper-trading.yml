@@ -12,6 +12,10 @@ on:
   schedule:
     - cron: "*/5 3-9 * * 1-5"
     - cron: "0-30/5 10 * * 1-5"
+  # Merging a research-overrides PR re-plans the day so the overrides apply immediately.
+  push:
+    branches: [main]
+    paths: ["config/overrides.json"]
   workflow_dispatch:
     inputs:
       command:
@@ -57,7 +61,15 @@ jobs:
           fi
 
       - name: Run agent
-        run: python -m papertrader ${{ github.event.inputs.command || 'auto' }}
+        env:
+          EVENT: ${{ github.event_name }}
+          COMMAND: ${{ github.event.inputs.command || 'auto' }}
+        run: |
+          if [ "$EVENT" = "push" ]; then
+            python -m papertrader premarket --force --no-tune
+          else
+            python -m papertrader $COMMAND
+          fi
 
       - name: Commit trading state
         run: |

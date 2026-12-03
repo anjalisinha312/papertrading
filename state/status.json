@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-03T10:48:28+05:30",
-  "equity": 99879.77,
+  "time": "2026-12-03T11:20:23+05:30",
+  "equity": 99992.02,
   "cash": 24804.97,
-  "pnl_total": -120.23,
+  "pnl_total": -7.98,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 3,
       "avg": 2545.53,
-      "mark": 2544.0,
-      "unrealized": -4.59,
+      "mark": 2534.2,
+      "unrealized": -33.99,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 25,
       "avg": 515.3,
-      "mark": 515.15,
-      "unrealized": -3.75,
+      "mark": 516.5,
+      "unrealized": 30.0,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 4,
       "avg": 1686.91,
-      "mark": 1685.9,
-      "unrealized": -4.04,
+      "mark": 1684.6,
+      "unrealized": -9.24,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 952.67,
-      "mark": 952.1,
-      "unrealized": -5.13,
+      "mark": 956.75,
+      "unrealized": 36.72,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 13,
       "avg": 903.02,
-      "mark": 902.75,
-      "unrealized": -3.51,
+      "mark": 904.4,
+      "unrealized": 17.94,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 70,
       "avg": 146.3,
-      "mark": 146.26,
-      "unrealized": -2.8,
+      "mark": 146.32,
+      "unrealized": 1.4,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 685.81,
-      "mark": 685.4,
-      "unrealized": -3.69,
+      "mark": 687.9,
+      "unrealized": 18.81,
       "stop": null
     },
     {
@@ -89,19 +89,10 @@
       "exchange": "NSE",
       "qty": 14,
       "avg": 793.74,
-      "mark": 793.5,
-      "unrealized": -3.36,
+      "mark": 795.15,
+      "unrealized": 19.74,
       "stop": null
     }
   ],
-  "events": [
-    "LT BUY 3 LAURUSLABS @ 2544.00 on BSE (target INR 7,804)",
-    "LT BUY 25 KOTAKBANK @ 515.15 on NSE (target INR 13,266)",
-    "LT BUY 4 PVRINOX @ 1685.90 on BSE (target INR 7,030)",
-    "LT BUY 9 SONACOMS @ 952.10 on BSE (target INR 8,922)",
-    "LT BUY 13 INDHOTEL @ 902.75 on NSE (target INR 12,353)",
-    "LT BUY 70 PNB @ 146.26 on NSE (target INR 10,414)",
-    "LT BUY 9 KALYANKJIL @ 685.40 on BSE (target INR 6,410)",
-    "LT BUY 14 DLF @ 793.50 on NSE (target INR 11,301)"
-  ]
+  "events": []
 }

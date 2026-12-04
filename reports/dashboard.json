@@ -2,12 +2,12 @@
  "summary": [
   {
    "as_of": "2026-12-03 15:25",
-   "start_capital": 100000.0,
+   "start_capital": 500000.0,
    "equity": 99533.98,
-   "profit_total": -466.02,
-   "profit_total_pct": -0.466,
-   "profit_today": -466.02,
-   "profit_month": -466.02,
+   "profit_total": -400466.02,
+   "profit_total_pct": -80.093,
+   "profit_today": -400466.02,
+   "profit_month": -400466.02,
    "cash": 24392.13,
    "invested_longterm": 75141.85,
    "unrealized": 36.18,
@@ -16,22 +16,22 @@
    "trades_closed": 2,
    "win_rate_pct": 0.0,
    "charges_paid": 168.08,
-   "max_drawdown_pct": -0.44,
+   "max_drawdown_pct": -0.09,
    "market_mood": "strong risk on",
-   "longterm_share_pct": 77.5,
-   "intraday_share_pct": 20.5,
+   "longterm_share_pct": 40.0,
+   "intraday_share_pct": 58.0,
    "risk_level_pct": 23.0
   }
  ],
  "equity_curve": [
   {
    "date": "2026-12-03T09:15",
-   "equity": 100000.0,
+   "equity": 500000.0,
    "point": "start"
   },
   {
    "date": "2026-12-03T15:30",
-   "equity": 99564.13,
+   "equity": 499564.13,
    "point": "close"
   }
  ],
@@ -336,13 +336,13 @@
    "note": "Breadth: 67.9% of tracked stocks above 50-DMA, A/D 91/124, 24 near 52-week highs."
   },
   {
-   "note": "Global cue (US + Asia last session): -0.11%."
+   "note": "Global cue (US + Asia last session): -0.15%."
   },
   {
    "note": "Leading sectors (relative strength): Media, Realty, Healthcare. Lagging: Metals, ETF-Gold, ETF-Silver."
   },
   {
-   "note": "Brent crude: 89.5 (-6.22% 5d)."
+   "note": "Brent crude: 89.64 (-6.08% 5d)."
   },
   {
    "note": "USD/INR: 92.87 (+0.46% 5d)."

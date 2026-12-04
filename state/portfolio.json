@@ -1,6 +1,6 @@
 {
-  "initial_capital": 100000.0,
-  "cash": 24392.13388334499,
+  "initial_capital": 500000.0,
+  "cash": 424392.133883345,
   "positions": {
     "CNC:LAURUSLABS": {
       "book": "longterm",
@@ -210,5 +210,12 @@
     "DLF": 797.8499755859375
   },
   "created": "2026-12-03T10:48:28.181145+05:30",
-  "dp_days": []
+  "dp_days": [],
+  "deposits": [
+    {
+      "date": "2026-12-04",
+      "ts": "2026-12-04T08:51:14+05:30",
+      "amount": 400000.0
+    }
+  ]
 }

@@ -1,3 +1,4 @@
 exit_ts,book,symbol,direction,qty,entry_ts,entry_exchange,entry_price,exit_exchange,exit_price,gross_pnl,charges,net_pnl,return_pct,reason
 2026-12-03T13:55:02+05:30,intraday,ETERNAL,SHORT,73,2026-12-03T13:10:02+05:30,BSE,371.73,BSE,374.47,-200.02,29.36,-229.38,-0.845,stop
 2026-12-03T15:15:01+05:30,intraday,LAURUSLABS,SHORT,18,2026-12-03T12:45:01+05:30,BSE,2538.48,BSE,2545.93,-134.1,49.35,-183.45,-0.401,time square-off
+2026-12-04T11:05:02+05:30,intraday,ADANIENT,LONG,65,2026-12-04T10:50:02+05:30,BSE,2606.86,BSE,2631.23,1584.05,110.51,1473.54,0.87,trailing stop

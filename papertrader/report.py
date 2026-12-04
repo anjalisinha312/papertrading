@@ -94,6 +94,7 @@ def write_daily(paths: Paths, broker, plan: dict, day: str, eod_events: list[str
     eqrows = _read_csv(paths.journal / "equity.csv")
     eq = broker.equity()
     prev = float(eqrows[-2]["equity"]) if len(eqrows) >= 2 else broker.state["initial_capital"]
+    prev += broker.deposits_on(day) if hasattr(broker, "deposits_on") else 0.0  # new capital is not profit
     by_book = {"intraday": 0.0, "longterm": 0.0}
     for t in trades:
         by_book[t["book"]] += float(t["net_pnl"])

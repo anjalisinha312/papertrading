@@ -34,6 +34,22 @@ class PaperBroker:
             st = {"initial_capital": cap, "cash": cap, "positions": {}, "realized": {"intraday": 0.0, "longterm": 0.0},
                   "charges_paid": 0.0, "order_seq": 0, "marks": {}, "created": now_ist().isoformat()}
         self.state = st
+        self._apply_deposit(float(settings["account"]["initial_capital"]))
+
+    def _apply_deposit(self, configured: float) -> None:
+        """Raising `account.initial_capital` adds the difference as a cash deposit (never a withdrawal)."""
+        extra = round(configured - float(self.state["initial_capital"]), 2)
+        if extra < 1.0:
+            return
+        self.state["cash"] += extra
+        self.state["initial_capital"] = configured
+        self.state.setdefault("deposits", []).append(
+            {"date": now_ist().strftime("%Y-%m-%d"), "ts": now_ist().isoformat(timespec="seconds"), "amount": extra})
+        log.info("capital deposit of INR %.0f; account capital now INR %.0f", extra, configured)
+        self.save()
+
+    def deposits_on(self, day: str) -> float:
+        return sum(float(d["amount"]) for d in self.state.get("deposits", []) if d.get("date") == day)
 
     # ------------------------------------------------------------------ state
     def save(self) -> None:

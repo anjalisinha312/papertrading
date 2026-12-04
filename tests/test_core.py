@@ -70,7 +70,7 @@ def test_cnc_partial_close_and_shorting_rules(broker):
 
 def test_insufficient_funds(broker):
     with pytest.raises(InsufficientFunds):
-        broker.open_position("longterm", "MRF", "NSE", "LONG", 2, 150000.0, "too big")
+        broker.open_position("longterm", "MRF", "NSE", "LONG", 2, broker.cash, "too big")
 
 
 def test_routing_prefers_cheaper_exchange_for_buys(broker):
@@ -139,3 +139,21 @@ def test_longterm_targets_respect_caps(settings):
     assert LT.stop_hit(pos, 110.0, cfg) is not None  # 120 - 3*3 = 111
     assert LT.stop_hit(pos, 115.0, cfg) is None
     assert "hard stop" in LT.stop_hit({"avg": 100.0, "highest_close": 100.0, "atr": 0}, 89.0, cfg)
+
+
+def test_raising_capital_adds_a_deposit(tmp_path):
+    import copy
+    from papertrader.broker import PaperBroker
+    from papertrader.config import Paths, load_settings
+    paths = Paths(tmp_path)
+    s = load_settings()
+    s1 = copy.deepcopy(s); s1["account"]["initial_capital"] = 100000.0
+    b = PaperBroker(paths, s1); b.save()
+    assert b.cash == 100000.0 and not b.state.get("deposits")
+    s2 = copy.deepcopy(s); s2["account"]["initial_capital"] = 500000.0
+    b2 = PaperBroker(paths, s2)
+    assert b2.cash == 500000.0 and b2.state["initial_capital"] == 500000.0
+    assert sum(d["amount"] for d in b2.state["deposits"]) == 400000.0
+    assert PaperBroker(paths, s2).cash == 500000.0      # applied once, not on every load
+    s3 = copy.deepcopy(s); s3["account"]["initial_capital"] = 50000.0
+    assert PaperBroker(paths, s3).cash == 500000.0      # lowering it never withdraws

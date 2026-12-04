@@ -479,7 +479,9 @@ class Agent:
         held = self.broker.book_positions("longterm")
         held_syms = {p["symbol"] for p in held.values()}
         targets = LT.target_portfolio(ranked, capital, lcfg, held_syms)
-        full = now.weekday() == lcfg["rebalance_weekday"] or not held
+        # full rebalance on the weekly day, on an empty book, or on the day new capital arrives
+        full = (now.weekday() == lcfg["rebalance_weekday"] or not held
+                or self.broker.deposits_on(now.strftime("%Y-%m-%d")) > 0)
         by_sym = {r["symbol"]: r for r in ranked}
         # 1) exits: holdings no longer in the target set
         for key, pos in list(held.items()):

@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-04 10:45",
+   "as_of": "2026-12-04 10:50",
    "start_capital": 500000.0,
-   "equity": 501838.98,
-   "profit_total": 1838.98,
-   "profit_total_pct": 0.368,
-   "profit_today": 2274.85,
-   "profit_month": 1838.98,
-   "cash": 240294.5,
-   "invested_longterm": 191945.5,
-   "unrealized": 2589.09,
+   "equity": 501901.57,
+   "profit_total": 1901.57,
+   "profit_total_pct": 0.38,
+   "profit_today": 2337.44,
+   "profit_month": 1901.57,
+   "cash": 171924.19,
+   "invested_longterm": 192295.65,
+   "unrealized": 2724.64,
    "realized": -412.83,
-   "holdings": 12,
+   "holdings": 14,
    "trades_closed": 2,
    "win_rate_pct": 0.0,
-   "charges_paid": 416.0,
+   "charges_paid": 488.96,
    "max_drawdown_pct": -0.09,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -35,12 +35,24 @@
    "point": "close"
   },
   {
-   "date": "2026-12-04T10:45",
-   "equity": 501838.98,
+   "date": "2026-12-04T10:50",
+   "equity": 501901.57,
    "point": "latest"
   }
  ],
  "holdings": [
+  {
+   "symbol": "RELIANCE",
+   "book": "Intraday",
+   "sector": "",
+   "exchange": "BSE",
+   "qty": 129,
+   "avg_price": 1333.65,
+   "price_now": 1332.85,
+   "value": 171937.65,
+   "gain": -103.2,
+   "gain_pct": -0.06
+  },
   {
    "symbol": "HCLTECH",
    "book": "Intraday",
@@ -48,10 +60,22 @@
    "exchange": "BSE",
    "qty": 120,
    "avg_price": 1421.4,
-   "price_now": 1430.7,
-   "value": 171684.0,
-   "gain": 1116.0,
-   "gain_pct": 0.65
+   "price_now": 1429.2,
+   "value": 171504.0,
+   "gain": 936.0,
+   "gain_pct": 0.55
+  },
+  {
+   "symbol": "ADANIENT",
+   "book": "Intraday",
+   "sector": "",
+   "exchange": "BSE",
+   "qty": 65,
+   "avg_price": 2606.86,
+   "price_now": 2605.3,
+   "value": 169344.5,
+   "gain": -101.4,
+   "gain_pct": -0.06
   },
   {
    "symbol": "KOTAKBANK",
@@ -60,10 +84,10 @@
    "exchange": "NSE",
    "qty": 53,
    "avg_price": 517.5,
-   "price_now": 531.9,
-   "value": 28190.7,
-   "gain": 763.32,
-   "gain_pct": 2.78
+   "price_now": 532.2,
+   "value": 28206.6,
+   "gain": 779.22,
+   "gain_pct": 2.84
   },
   {
    "symbol": "INDHOTEL",
@@ -72,10 +96,10 @@
    "exchange": "NSE",
    "qty": 28,
    "avg_price": 898.76,
-   "price_now": 897.0,
-   "value": 25116.0,
-   "gain": -49.31,
-   "gain_pct": -0.2
+   "price_now": 898.9,
+   "value": 25169.2,
+   "gain": 3.89,
+   "gain_pct": 0.02
   },
   {
    "symbol": "DLF",
@@ -84,10 +108,10 @@
    "exchange": "NSE",
    "qty": 29,
    "avg_price": 789.83,
-   "price_now": 783.4,
-   "value": 22718.6,
-   "gain": -186.61,
-   "gain_pct": -0.81
+   "price_now": 787.9,
+   "value": 22849.1,
+   "gain": -56.11,
+   "gain_pct": -0.24
   },
   {
    "symbol": "PNB",
@@ -96,10 +120,10 @@
    "exchange": "NSE",
    "qty": 145,
    "avg_price": 146.09,
-   "price_now": 150.05,
-   "value": 21757.25,
-   "gain": 574.5,
-   "gain_pct": 2.71
+   "price_now": 150.69,
+   "value": 21850.05,
+   "gain": 667.3,
+   "gain_pct": 3.15
   },
   {
    "symbol": "ETERNAL",
@@ -108,10 +132,10 @@
    "exchange": "NSE",
    "qty": 57,
    "avg_price": 372.91,
-   "price_now": 372.3,
-   "value": 21221.1,
-   "gain": -34.77,
-   "gain_pct": -0.16
+   "price_now": 372.8,
+   "value": 21249.6,
+   "gain": -6.27,
+   "gain_pct": -0.03
   },
   {
    "symbol": "SONACOMS",
@@ -120,10 +144,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 958.15,
-   "price_now": 962.4,
-   "value": 18285.6,
-   "gain": 80.67,
-   "gain_pct": 0.44
+   "price_now": 962.0,
+   "value": 18278.0,
+   "gain": 73.07,
+   "gain_pct": 0.4
   },
   {
    "symbol": "LAURUSLABS",
@@ -132,10 +156,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2546.43,
-   "price_now": 2568.9,
-   "value": 15413.4,
-   "gain": 134.82,
-   "gain_pct": 0.88
+   "price_now": 2566.7,
+   "value": 15400.2,
+   "gain": 121.62,
+   "gain_pct": 0.8
   },
   {
    "symbol": "PVRINOX",
@@ -144,10 +168,10 @@
    "exchange": "BSE",
    "qty": 8,
    "avg_price": 1667.45,
-   "price_now": 1682.5,
-   "value": 13460.0,
-   "gain": 120.4,
-   "gain_pct": 0.9
+   "price_now": 1684.1,
+   "value": 13472.8,
+   "gain": 133.2,
+   "gain_pct": 1.0
   },
   {
    "symbol": "KALYANKJIL",
@@ -156,10 +180,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 683.73,
-   "price_now": 681.15,
-   "value": 12941.85,
-   "gain": -48.94,
-   "gain_pct": -0.38
+   "price_now": 682.9,
+   "value": 12975.1,
+   "gain": -15.69,
+   "gain_pct": -0.12
   },
   {
    "symbol": "DIVISLAB",
@@ -168,10 +192,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12841.0,
-   "value": 12841.0,
-   "gain": 52.03,
-   "gain_pct": 0.41
+   "price_now": 12845.0,
+   "value": 12845.0,
+   "gain": 56.03,
+   "gain_pct": 0.44
   },
   {
    "symbol": "BAJAJ-AUTO",
@@ -180,13 +204,39 @@
    "exchange": "BSE",
    "qty": -17,
    "avg_price": 10088.94,
-   "price_now": 10085.0,
-   "value": -171445.0,
-   "gain": 66.98,
-   "gain_pct": 0.04
+   "price_now": 10075.0,
+   "value": -171275.0,
+   "gain": 236.98,
+   "gain_pct": 0.14
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000026",
+   "time": "2026-12-04 10:50",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "RELIANCE",
+   "exchange": "BSE",
+   "qty": 129,
+   "price": 1333.65,
+   "value": 172040.85,
+   "charges": 36.58,
+   "why": "ORB long (OR 1324.40-1335.70, vol x2.3)"
+  },
+  {
+   "order_no": "PT000025",
+   "time": "2026-12-04 10:50",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "ADANIENT",
+   "exchange": "BSE",
+   "qty": 65,
+   "price": 2606.86,
+   "value": 169445.9,
+   "charges": 36.38,
+   "why": "ORB long (OR 2613.20-2639.40, vol x3.0)"
+  },
   {
    "order_no": "PT000024",
    "time": "2026-12-04 09:50",

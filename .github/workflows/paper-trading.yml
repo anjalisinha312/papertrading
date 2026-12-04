@@ -73,7 +73,9 @@ jobs:
         run: |
           if [ "$EVENT" = "push" ]; then
             python -m papertrader premarket --force
-          elif [ "$COMMAND" = "session" ]; then
+          # Scheduled runs also loop as a session: only the newest pending run survives in the
+          # concurrency group, so whichever run starts next must cover the rest of the day.
+          elif [ "$COMMAND" = "session" ] || [ "$EVENT" = "schedule" ]; then
             end=$(( $(date +%s) + 350 * 60 ))
             while :; do
               python -m papertrader auto || echo "::warning::agent run failed at $(date '+%H:%M')"

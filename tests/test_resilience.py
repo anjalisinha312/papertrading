@@ -17,9 +17,9 @@ def test_settings_load_with_required_sections():
     s = load_settings()
     for section in ("account", "allocation", "intraday", "longterm", "execution", "costs", "research", "tuner"):
         assert section in s
-    assert s["account"]["initial_capital"] == 100000
+    assert s["account"]["initial_capital"] >= 100000
     assert s["intraday"]["universe_size"] == 50 and s["longterm"]["universe_size"] == 50
-    assert s["allocation"]["longterm_min"] < s["allocation"]["longterm_base"] < s["allocation"]["longterm_max"]
+    assert s["allocation"]["longterm_min"] <= s["allocation"]["longterm_base"] <= s["allocation"]["longterm_max"]
 
 
 def test_overrides_file_is_valid_json_and_sane():

@@ -3,15 +3,17 @@
 # adjust allocation, risk and intraday parameters within the bounds set below.
 
 [account]
-initial_capital = 100000.0      # INR 1 lakh
+initial_capital = 500000.0      # INR 5 lakh. Raising this adds the difference as a cash deposit on the next run.
 currency = "INR"
 
 [allocation]
 # Base split of equity between the two books. The research regime and each
 # book's recent performance shift the split within [min, max].
-longterm_base = 0.55
-longterm_min = 0.25
-longterm_max = 0.80
+# Owner's split: INR 2 lakh long-term / 3 lakh intraday (0.40 / 0.60 of equity).
+# min = max = base pins the split; widen min/max to let research and performance tilt it again.
+longterm_base = 0.40
+longterm_min = 0.40
+longterm_max = 0.40
 cash_buffer = 0.02              # always keep 2% of equity in cash for charges
 performance_lookback_days = 10  # trailing window used to tilt capital between books
 performance_tilt_max = 0.15     # max shift (of equity) applied from recent performance

@@ -105,7 +105,7 @@ def test_full_trading_day(agent, monkeypatch):
     out = agent.eod()
     assert out["status"] == "ok"
     eq = agent.broker.equity()
-    assert abs(eq - 100000) < 10000
+    assert abs(eq - agent.broker.state["initial_capital"]) < 0.1 * agent.broker.state["initial_capital"]
     assert (agent.paths.reports / "daily" / f"{DAY}.md").exists()
     assert (agent.paths.reports / "DASHBOARD.md").exists()
     # idempotent

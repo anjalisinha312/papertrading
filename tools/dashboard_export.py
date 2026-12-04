@@ -44,10 +44,17 @@ def build(home: Path) -> dict:
     as_of = status.get("time", "")
     today = as_of[:10]
     sectors = {k: v.get("sector", "") for k, v in port.get("positions", {}).items()}
+    deposits = [(d.get("date", ""), _num(d.get("amount"))) for d in port.get("deposits", [])]
+
+    def later_deposits(day: str) -> float:
+        # capital added after `day`: past values are restated on today's capital base so new money
+        # never shows up as profit and the curve stays continuous
+        return sum(a for d, a in deposits if d > day)
 
     # equity curve: start, each end-of-day row, then the latest snapshot
     curve = [{"date": (eq_rows[0]["date"] if eq_rows else today) + "T09:15", "equity": start, "point": "start"}]
-    curve += [{"date": r["date"] + "T15:30", "equity": _num(r["equity"]), "point": "close"} for r in eq_rows]
+    curve += [{"date": r["date"] + "T15:30", "equity": round(_num(r["equity"]) + later_deposits(r["date"]), 2),
+               "point": "close"} for r in eq_rows]
     if as_of and (not eq_rows or eq_rows[-1]["date"] < today):
         curve.append({"date": as_of[:16], "equity": equity, "point": "latest"})
     peak, mdd = start, 0.0
@@ -55,7 +62,8 @@ def build(home: Path) -> dict:
         peak = max(peak, p["equity"])
         mdd = min(mdd, p["equity"] / peak - 1)
 
-    prev_close = next((_num(r["equity"]) for r in reversed(eq_rows) if r["date"] < today), start)
+    prev_close = next((_num(r["equity"]) + later_deposits(r["date"]) for r in reversed(eq_rows)
+                       if r["date"] < today), start)
 
     holdings = []
     for p in status.get("positions", []):
@@ -96,7 +104,8 @@ def build(home: Path) -> dict:
     unrealized = round(sum(h["gain"] for h in holdings), 2)
     invested = round(sum(h["value"] for h in holdings if h["book"] == "Long-term"), 2)
     month = today[:7]
-    month_start = next((_num(r["equity"]) for r in reversed(eq_rows) if r["date"][:7] < month), start)
+    month_start = next((_num(r["equity"]) + later_deposits(r["date"]) for r in reversed(eq_rows)
+                        if r["date"][:7] < month), start)
 
     summary = [{
         "as_of": as_of[:16].replace("T", " "), "start_capital": start, "equity": round(equity, 2),

@@ -1,11 +1,35 @@
 {
   "_help": "Discretionary research inputs merged into the agent's daily plan. Keys starting with _ are ignored. Remove a key (or set it neutral) to disable it.",
-  "_example": {"avoid": ["YESBANK"], "add_symbols": ["NEWLISTING"], "sector_tilt": {"Banks": 0.3, "IT": -0.3}, "risk_multiplier": 0.8, "longterm_tilt": 0.05, "intraday_bias": 0.0, "note": "RBI policy on Friday: trim risk", "expires": "2026-12-31"},
+  "_example": {
+    "avoid": [
+      "YESBANK"
+    ],
+    "add_symbols": [
+      "NEWLISTING"
+    ],
+    "sector_tilt": {
+      "Banks": 0.3,
+      "IT": -0.3
+    },
+    "risk_multiplier": 0.8,
+    "longterm_tilt": 0.05,
+    "intraday_bias": 0.0,
+    "note": "RBI policy on Friday: trim risk",
+    "expires": "2026-12-31"
+  },
   "avoid": [],
   "add_symbols": [],
-  "sector_tilt": {},
-  "risk_multiplier": 1.0,
+  "sector_tilt": {
+    "Banks": -0.2,
+    "Financials": -0.2,
+    "Realty": -0.3,
+    "Auto": -0.1,
+    "FMCG": 0.1,
+    "Pharma": 0.1
+  },
+  "risk_multiplier": 0.8,
   "longterm_tilt": 0.0,
   "intraday_bias": 0.0,
-  "note": ""
+  "note": "RBI policy 10:00 IST today; 25bp hike to 5.75% expected. Sensex down 3 days, FPIs sold Rs1,096cr on Dec 3. Trim risk, lean away from rate-sensitive sectors.",
+  "expires": "2026-12-04"
 }

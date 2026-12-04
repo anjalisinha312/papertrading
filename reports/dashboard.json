@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-04 14:20",
+   "as_of": "2026-12-04 14:25",
    "start_capital": 500000.0,
-   "equity": 506515.1,
-   "profit_total": 6515.1,
-   "profit_total_pct": 1.303,
-   "profit_today": 6950.97,
-   "profit_month": 6515.1,
-   "cash": 244268.28,
-   "invested_longterm": 191650.7,
-   "unrealized": 3185.66,
-   "realized": 3629.03,
-   "holdings": 12,
-   "trades_closed": 5,
-   "win_rate_pct": 60.0,
-   "charges_paid": 707.42,
+   "equity": 505952.9,
+   "profit_total": 5952.9,
+   "profit_total_pct": 1.191,
+   "profit_today": 6388.77,
+   "profit_month": 5952.9,
+   "cash": 279505.13,
+   "invested_longterm": 191542.95,
+   "unrealized": 1500.21,
+   "realized": 4715.82,
+   "holdings": 11,
+   "trades_closed": 6,
+   "win_rate_pct": 66.7,
+   "charges_paid": 781.76,
    "max_drawdown_pct": -0.09,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -35,8 +35,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-04T14:20",
-   "equity": 506515.1,
+   "date": "2026-12-04T14:25",
+   "equity": 505952.9,
    "point": "latest"
   }
  ],
@@ -48,22 +48,10 @@
    "exchange": "BSE",
    "qty": 129,
    "avg_price": 1333.65,
-   "price_now": 1336.8,
-   "value": 172447.2,
-   "gain": 406.35,
-   "gain_pct": 0.24
-  },
-  {
-   "symbol": "HCLTECH",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 120,
-   "avg_price": 1421.4,
-   "price_now": 1435.3,
-   "value": 172236.0,
-   "gain": 1668.0,
-   "gain_pct": 0.98
+   "price_now": 1337.5,
+   "value": 172537.5,
+   "gain": 496.65,
+   "gain_pct": 0.29
   },
   {
    "symbol": "KOTAKBANK",
@@ -84,10 +72,10 @@
    "exchange": "NSE",
    "qty": 28,
    "avg_price": 898.76,
-   "price_now": 902.45,
-   "value": 25268.6,
-   "gain": 103.29,
-   "gain_pct": 0.41
+   "price_now": 902.1,
+   "value": 25258.8,
+   "gain": 93.49,
+   "gain_pct": 0.37
   },
   {
    "symbol": "DLF",
@@ -96,10 +84,10 @@
    "exchange": "NSE",
    "qty": 29,
    "avg_price": 789.83,
-   "price_now": 792.7,
-   "value": 22988.3,
-   "gain": 83.09,
-   "gain_pct": 0.36
+   "price_now": 791.65,
+   "value": 22957.85,
+   "gain": 52.64,
+   "gain_pct": 0.23
   },
   {
    "symbol": "PNB",
@@ -108,10 +96,10 @@
    "exchange": "NSE",
    "qty": 145,
    "avg_price": 146.09,
-   "price_now": 149.25,
-   "value": 21641.25,
-   "gain": 458.5,
-   "gain_pct": 2.16
+   "price_now": 148.93,
+   "value": 21594.85,
+   "gain": 412.1,
+   "gain_pct": 1.95
   },
   {
    "symbol": "ETERNAL",
@@ -120,10 +108,10 @@
    "exchange": "NSE",
    "qty": 57,
    "avg_price": 372.91,
-   "price_now": 371.75,
-   "value": 21189.75,
-   "gain": -66.12,
-   "gain_pct": -0.31
+   "price_now": 371.6,
+   "value": 21181.2,
+   "gain": -74.67,
+   "gain_pct": -0.35
   },
   {
    "symbol": "SONACOMS",
@@ -144,10 +132,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2546.43,
-   "price_now": 2570.4,
-   "value": 15422.4,
-   "gain": 143.82,
-   "gain_pct": 0.94
+   "price_now": 2570.0,
+   "value": 15420.0,
+   "gain": 141.42,
+   "gain_pct": 0.93
   },
   {
    "symbol": "PVRINOX",
@@ -156,10 +144,10 @@
    "exchange": "BSE",
    "qty": 8,
    "avg_price": 1667.45,
-   "price_now": 1674.9,
-   "value": 13399.2,
-   "gain": 59.6,
-   "gain_pct": 0.45
+   "price_now": 1672.0,
+   "value": 13376.0,
+   "gain": 36.4,
+   "gain_pct": 0.27
   },
   {
    "symbol": "DIVISLAB",
@@ -168,10 +156,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12798.0,
-   "value": 12798.0,
-   "gain": 9.03,
-   "gain_pct": 0.07
+   "price_now": 12793.0,
+   "value": 12793.0,
+   "gain": 4.03,
+   "gain_pct": 0.03
   },
   {
    "symbol": "KALYANKJIL",
@@ -180,13 +168,26 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 683.73,
-   "price_now": 670.65,
-   "value": 12742.35,
-   "gain": -248.44,
-   "gain_pct": -1.91
+   "price_now": 671.6,
+   "value": 12760.4,
+   "gain": -230.39,
+   "gain_pct": -1.77
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000031",
+   "time": "2026-12-04 14:25",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "HCLTECH",
+   "exchange": "BSE",
+   "qty": 120,
+   "price": 1431.38,
+   "value": 171765.6,
+   "charges": 74.34,
+   "why": "trailing stop"
+  },
   {
    "order_no": "PT000030",
    "time": "2026-12-04 13:15",
@@ -579,6 +580,22 @@
   }
  ],
  "closed_trades": [
+  {
+   "closed_at": "2026-12-04 14:25",
+   "book": "Intraday",
+   "symbol": "HCLTECH",
+   "direction": "Long",
+   "qty": 120,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 1421.4,
+   "exit_price": 1431.38,
+   "charges": 110.81,
+   "profit": 1086.79,
+   "return_pct": 0.64,
+   "why": "trailing stop",
+   "trade_no": 6
+  },
   {
    "closed_at": "2026-12-04 13:15",
    "book": "Intraday",

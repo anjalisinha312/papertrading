@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
   "regime": "strong_risk_on",
-  "regime_score": 5.71,
+  "regime_score": 5.3,
   "longterm_fraction": 0.775,
   "intraday_fraction": 0.205,
-  "risk_multiplier": 0.57,
+  "risk_multiplier": 0.46,
   "intraday_bias": 0.6,
   "intraday_edge_scale": 0.5,
   "performance": {
@@ -23,40 +23,16 @@
     "min_risk_pct": 0.01,
     "max_risk_pct": 0.02
   },
-  "tuning": {
-    "adopted": true,
-    "candidate": {
-      "mode": "orb",
-      "orb_minutes": 15,
-      "volume_mult": 2.0,
-      "target_r": 2.5,
-      "stop_atr": 2.5,
-      "min_risk_pct": 0.01
-    },
-    "candidate_test": {
-      "net": -9297.576245176777,
-      "trades": 108,
-      "win_rate": 0.39814814814814814,
-      "profit_factor": 0.7205125380305692,
-      "avg": -86.088668936822
-    },
-    "current_test": {
-      "net": -12700.320204271424,
-      "trades": 169,
-      "win_rate": 0.4970414201183432,
-      "profit_factor": 0.788604235618317,
-      "avg": -75.14982369391375
-    },
-    "reason": null
-  },
+  "tuning": null,
   "notes": [
     "Regime: strong risk on (Nifty 25648.5, 20-EMA 25225.95, 50-EMA 24445.66, 200-SMA 24005.23).",
     "India VIX 15.31 (-9.1% over 5 days).",
     "Breadth: 67.9% of tracked stocks above 50-DMA, A/D 91/124, 24 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.12%.",
+    "Global cue (US + Asia last session): -0.11%.",
     "Leading sectors (relative strength): Media, Realty, Healthcare. Lagging: Metals, ETF-Gold, ETF-Silver.",
-    "Brent crude: 89.55 (-6.17% 5d).",
+    "Brent crude: 89.5 (-6.22% 5d).",
     "USD/INR: 92.87 (+0.46% 5d).",
-    "US 10Y yield: 5.08 (+4.70% 5d)."
+    "US 10Y yield: 5.08 (+4.70% 5d).",
+    "Override note: RBI policy 10:00 IST today; 25bp hike to 5.75% expected. Sensex down 3 days, FPIs sold Rs1,096cr on Dec 3. Trim risk, lean away from rate-sensitive sectors."
   ]
 }

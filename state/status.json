@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-04T15:00:00+05:30",
-  "equity": 506250.95,
+  "time": "2026-12-04T15:05:00+05:30",
+  "equity": 506524.55,
   "cash": 279505.13,
-  "pnl_total": 6250.95,
+  "pnl_total": 6524.55,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2546.43,
-      "mark": 2576.4,
-      "unrealized": 179.82,
+      "mark": 2577.1,
+      "unrealized": 184.02,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 53,
       "avg": 517.5,
-      "mark": 529.5,
-      "unrealized": 636.12,
+      "mark": 529.65,
+      "unrealized": 644.07,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 8,
       "avg": 1667.45,
-      "mark": 1675.8,
-      "unrealized": 66.8,
+      "mark": 1680.5,
+      "unrealized": 104.4,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 19,
       "avg": 958.15,
-      "mark": 958.3,
-      "unrealized": 2.77,
+      "mark": 958.6,
+      "unrealized": 8.47,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 28,
       "avg": 898.76,
-      "mark": 901.6,
-      "unrealized": 79.49,
+      "mark": 902.4,
+      "unrealized": 101.89,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 145,
       "avg": 146.09,
-      "mark": 149.92,
-      "unrealized": 555.65,
+      "mark": 150.02,
+      "unrealized": 570.15,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 19,
       "avg": 683.73,
-      "mark": 676.0,
-      "unrealized": -146.79,
+      "mark": 676.75,
+      "unrealized": -132.54,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 29,
       "avg": 789.83,
-      "mark": 794.65,
-      "unrealized": 139.64,
+      "mark": 795.25,
+      "unrealized": 157.04,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12831.0,
-      "unrealized": 42.03,
+      "mark": 12833.0,
+      "unrealized": 44.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 57,
       "avg": 372.91,
-      "mark": 371.85,
-      "unrealized": -60.42,
+      "mark": 371.95,
+      "unrealized": -54.72,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "BSE",
       "qty": 129,
       "avg": 1333.65,
-      "mark": 1336.0,
-      "unrealized": 303.15,
+      "mark": 1337.1,
+      "unrealized": 445.05,
       "stop": 1319.463
     }
   ],

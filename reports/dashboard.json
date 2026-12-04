@@ -1,16 +1,16 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-04 13:05",
+   "as_of": "2026-12-04 13:10",
    "start_capital": 500000.0,
-   "equity": 504306.94,
-   "profit_total": 4306.94,
-   "profit_total_pct": 0.861,
-   "profit_today": 4742.81,
-   "profit_month": 4306.94,
+   "equity": 504763.64,
+   "profit_total": 4763.64,
+   "profit_total_pct": 0.953,
+   "profit_today": 5199.51,
+   "profit_month": 4763.64,
    "cash": 208455.64,
-   "invested_longterm": 191468.9,
-   "unrealized": 2487.74,
+   "invested_longterm": 191804.2,
+   "unrealized": 2944.44,
    "realized": 2193.06,
    "holdings": 13,
    "trades_closed": 4,
@@ -35,8 +35,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-04T13:05",
-   "equity": 504306.94,
+   "date": "2026-12-04T13:10",
+   "equity": 504763.64,
    "point": "latest"
   }
  ],
@@ -48,10 +48,10 @@
    "exchange": "BSE",
    "qty": 129,
    "avg_price": 1333.65,
-   "price_now": 1332.9,
-   "value": 171944.1,
-   "gain": -96.75,
-   "gain_pct": -0.06
+   "price_now": 1334.5,
+   "value": 172150.5,
+   "gain": 109.65,
+   "gain_pct": 0.06
   },
   {
    "symbol": "HCLTECH",
@@ -72,10 +72,10 @@
    "exchange": "NSE",
    "qty": 53,
    "avg_price": 517.5,
-   "price_now": 529.9,
-   "value": 28084.7,
-   "gain": 657.32,
-   "gain_pct": 2.4
+   "price_now": 530.75,
+   "value": 28129.75,
+   "gain": 702.37,
+   "gain_pct": 2.56
   },
   {
    "symbol": "INDHOTEL",
@@ -84,10 +84,10 @@
    "exchange": "NSE",
    "qty": 28,
    "avg_price": 898.76,
-   "price_now": 900.7,
-   "value": 25219.6,
-   "gain": 54.29,
-   "gain_pct": 0.22
+   "price_now": 901.75,
+   "value": 25249.0,
+   "gain": 83.69,
+   "gain_pct": 0.33
   },
   {
    "symbol": "DLF",
@@ -96,10 +96,10 @@
    "exchange": "NSE",
    "qty": 29,
    "avg_price": 789.83,
-   "price_now": 786.5,
-   "value": 22808.5,
-   "gain": -96.71,
-   "gain_pct": -0.42
+   "price_now": 789.4,
+   "value": 22892.6,
+   "gain": -12.61,
+   "gain_pct": -0.06
   },
   {
    "symbol": "PNB",
@@ -108,10 +108,10 @@
    "exchange": "NSE",
    "qty": 145,
    "avg_price": 146.09,
-   "price_now": 148.35,
-   "value": 21510.75,
-   "gain": 328.0,
-   "gain_pct": 1.55
+   "price_now": 148.62,
+   "value": 21549.9,
+   "gain": 367.15,
+   "gain_pct": 1.73
   },
   {
    "symbol": "ETERNAL",
@@ -120,10 +120,10 @@
    "exchange": "NSE",
    "qty": 57,
    "avg_price": 372.91,
-   "price_now": 371.9,
-   "value": 21198.3,
-   "gain": -57.57,
-   "gain_pct": -0.27
+   "price_now": 372.45,
+   "value": 21229.65,
+   "gain": -26.22,
+   "gain_pct": -0.12
   },
   {
    "symbol": "SONACOMS",
@@ -132,10 +132,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 958.15,
-   "price_now": 955.0,
-   "value": 18145.0,
-   "gain": -59.93,
-   "gain_pct": -0.33
+   "price_now": 956.5,
+   "value": 18173.5,
+   "gain": -31.43,
+   "gain_pct": -0.17
   },
   {
    "symbol": "LAURUSLABS",
@@ -144,10 +144,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2546.43,
-   "price_now": 2567.1,
-   "value": 15402.6,
-   "gain": 124.02,
-   "gain_pct": 0.81
+   "price_now": 2569.4,
+   "value": 15416.4,
+   "gain": 137.82,
+   "gain_pct": 0.9
   },
   {
    "symbol": "PVRINOX",
@@ -156,10 +156,10 @@
    "exchange": "BSE",
    "qty": 8,
    "avg_price": 1667.45,
-   "price_now": 1691.4,
-   "value": 13531.2,
-   "gain": 191.6,
-   "gain_pct": 1.44
+   "price_now": 1693.8,
+   "value": 13550.4,
+   "gain": 210.8,
+   "gain_pct": 1.58
   },
   {
    "symbol": "DIVISLAB",
@@ -168,10 +168,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12805.0,
-   "value": 12805.0,
-   "gain": 16.03,
-   "gain_pct": 0.13
+   "price_now": 12845.0,
+   "value": 12845.0,
+   "gain": 56.03,
+   "gain_pct": 0.44
   },
   {
    "symbol": "KALYANKJIL",
@@ -180,10 +180,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 683.73,
-   "price_now": 671.75,
-   "value": 12763.25,
-   "gain": -227.54,
-   "gain_pct": -1.75
+   "price_now": 672.0,
+   "value": 12768.0,
+   "gain": -222.79,
+   "gain_pct": -1.71
   },
   {
    "symbol": "BAJAJ-AUTO",
@@ -192,10 +192,10 @@
    "exchange": "BSE",
    "qty": -17,
    "avg_price": 10088.94,
-   "price_now": 9981.0,
-   "value": -169677.0,
-   "gain": 1834.98,
-   "gain_pct": 1.07
+   "price_now": 9986.0,
+   "value": -169762.0,
+   "gain": 1749.98,
+   "gain_pct": 1.02
   }
  ],
  "orders": [

@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-04 15:10",
+   "as_of": "2026-12-04 15:15",
    "start_capital": 500000.0,
-   "equity": 506642.5,
-   "profit_total": 6642.5,
-   "profit_total_pct": 1.328,
-   "profit_today": 7078.37,
-   "profit_month": 6642.5,
-   "cash": 279505.13,
-   "invested_longterm": 192284.15,
-   "unrealized": 2189.81,
-   "realized": 4715.82,
-   "holdings": 11,
-   "trades_closed": 6,
-   "win_rate_pct": 66.7,
-   "charges_paid": 781.76,
+   "equity": 506323.9,
+   "profit_total": 6323.9,
+   "profit_total_pct": 1.265,
+   "profit_today": 6759.77,
+   "profit_month": 6323.9,
+   "cash": 314103.25,
+   "invested_longterm": 192220.65,
+   "unrealized": 1681.26,
+   "realized": 4869.19,
+   "holdings": 10,
+   "trades_closed": 7,
+   "win_rate_pct": 71.4,
+   "charges_paid": 856.26,
    "max_drawdown_pct": -0.09,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -35,24 +35,12 @@
    "point": "close"
   },
   {
-   "date": "2026-12-04T15:10",
-   "equity": 506642.5,
+   "date": "2026-12-04T15:15",
+   "equity": 506323.9,
    "point": "latest"
   }
  ],
  "holdings": [
-  {
-   "symbol": "RELIANCE",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 129,
-   "avg_price": 1333.65,
-   "price_now": 1337.1,
-   "value": 172485.9,
-   "gain": 445.05,
-   "gain_pct": 0.26
-  },
   {
    "symbol": "KOTAKBANK",
    "book": "Long-term",
@@ -60,10 +48,10 @@
    "exchange": "NSE",
    "qty": 53,
    "avg_price": 517.5,
-   "price_now": 530.25,
-   "value": 28103.25,
-   "gain": 675.87,
-   "gain_pct": 2.46
+   "price_now": 531.0,
+   "value": 28143.0,
+   "gain": 715.62,
+   "gain_pct": 2.61
   },
   {
    "symbol": "INDHOTEL",
@@ -72,10 +60,10 @@
    "exchange": "NSE",
    "qty": 28,
    "avg_price": 898.76,
-   "price_now": 901.7,
-   "value": 25247.6,
-   "gain": 82.29,
-   "gain_pct": 0.33
+   "price_now": 900.1,
+   "value": 25202.8,
+   "gain": 37.49,
+   "gain_pct": 0.15
   },
   {
    "symbol": "DLF",
@@ -84,10 +72,10 @@
    "exchange": "NSE",
    "qty": 29,
    "avg_price": 789.83,
-   "price_now": 796.5,
-   "value": 23098.5,
-   "gain": 193.29,
-   "gain_pct": 0.84
+   "price_now": 797.0,
+   "value": 23113.0,
+   "gain": 207.79,
+   "gain_pct": 0.91
   },
   {
    "symbol": "PNB",
@@ -96,10 +84,10 @@
    "exchange": "NSE",
    "qty": 145,
    "avg_price": 146.09,
-   "price_now": 149.99,
-   "value": 21748.55,
-   "gain": 565.8,
-   "gain_pct": 2.67
+   "price_now": 149.43,
+   "value": 21667.35,
+   "gain": 484.6,
+   "gain_pct": 2.29
   },
   {
    "symbol": "ETERNAL",
@@ -108,10 +96,10 @@
    "exchange": "NSE",
    "qty": 57,
    "avg_price": 372.91,
-   "price_now": 372.4,
-   "value": 21226.8,
-   "gain": -29.07,
-   "gain_pct": -0.14
+   "price_now": 372.6,
+   "value": 21238.2,
+   "gain": -17.67,
+   "gain_pct": -0.08
   },
   {
    "symbol": "SONACOMS",
@@ -120,10 +108,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 958.15,
-   "price_now": 957.35,
-   "value": 18189.65,
-   "gain": -15.28,
-   "gain_pct": -0.08
+   "price_now": 958.0,
+   "value": 18202.0,
+   "gain": -2.93,
+   "gain_pct": -0.02
   },
   {
    "symbol": "LAURUSLABS",
@@ -132,10 +120,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2546.43,
-   "price_now": 2584.2,
-   "value": 15505.2,
-   "gain": 226.62,
-   "gain_pct": 1.48
+   "price_now": 2588.9,
+   "value": 15533.4,
+   "gain": 254.82,
+   "gain_pct": 1.67
   },
   {
    "symbol": "PVRINOX",
@@ -144,10 +132,10 @@
    "exchange": "BSE",
    "qty": 8,
    "avg_price": 1667.45,
-   "price_now": 1682.9,
-   "value": 13463.2,
-   "gain": 123.6,
-   "gain_pct": 0.93
+   "price_now": 1681.7,
+   "value": 13453.6,
+   "gain": 114.0,
+   "gain_pct": 0.85
   },
   {
    "symbol": "KALYANKJIL",
@@ -156,10 +144,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 683.73,
-   "price_now": 676.6,
-   "value": 12855.4,
-   "gain": -135.39,
-   "gain_pct": -1.04
+   "price_now": 676.7,
+   "value": 12857.3,
+   "gain": -133.49,
+   "gain_pct": -1.03
   },
   {
    "symbol": "DIVISLAB",
@@ -168,13 +156,26 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12846.0,
-   "value": 12846.0,
-   "gain": 57.03,
-   "gain_pct": 0.45
+   "price_now": 12810.0,
+   "value": 12810.0,
+   "gain": 21.03,
+   "gain_pct": 0.16
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000032",
+   "time": "2026-12-04 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "RELIANCE",
+   "exchange": "BSE",
+   "qty": 129,
+   "price": 1335.7,
+   "value": 172305.3,
+   "charges": 74.5,
+   "why": "time square-off"
+  },
   {
    "order_no": "PT000031",
    "time": "2026-12-04 14:25",
@@ -580,6 +581,22 @@
   }
  ],
  "closed_trades": [
+  {
+   "closed_at": "2026-12-04 15:15",
+   "book": "Intraday",
+   "symbol": "RELIANCE",
+   "direction": "Long",
+   "qty": 129,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 1333.65,
+   "exit_price": 1335.7,
+   "charges": 111.08,
+   "profit": 153.37,
+   "return_pct": 0.09,
+   "why": "time square-off",
+   "trade_no": 7
+  },
   {
    "closed_at": "2026-12-04 14:25",
    "book": "Intraday",

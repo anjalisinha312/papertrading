@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-04T09:40:01+05:30",
-  "equity": 499320.58,
-  "cash": 424392.13,
-  "pnl_total": -679.42,
+  "time": "2026-12-04T09:45:00+05:30",
+  "equity": 498888.29,
+  "cash": 274444.57,
+  "pnl_total": -1111.71,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -10,10 +10,10 @@
       "book": "longterm",
       "symbol": "LAURUSLABS",
       "exchange": "BSE",
-      "qty": 3,
-      "avg": 2545.53,
-      "mark": 2567.0,
-      "unrealized": 64.41,
+      "qty": 6,
+      "avg": 2546.43,
+      "mark": 2545.8,
+      "unrealized": -3.78,
       "stop": null
     },
     {
@@ -21,10 +21,10 @@
       "book": "longterm",
       "symbol": "KOTAKBANK",
       "exchange": "NSE",
-      "qty": 25,
-      "avg": 515.3,
-      "mark": 518.0,
-      "unrealized": 67.5,
+      "qty": 53,
+      "avg": 517.5,
+      "mark": 519.3,
+      "unrealized": 95.52,
       "stop": null
     },
     {
@@ -32,10 +32,10 @@
       "book": "longterm",
       "symbol": "PVRINOX",
       "exchange": "BSE",
-      "qty": 4,
-      "avg": 1686.91,
-      "mark": 1665.7,
-      "unrealized": -84.84,
+      "qty": 8,
+      "avg": 1667.45,
+      "mark": 1647.0,
+      "unrealized": -163.6,
       "stop": null
     },
     {
@@ -43,10 +43,10 @@
       "book": "longterm",
       "symbol": "SONACOMS",
       "exchange": "BSE",
-      "qty": 9,
-      "avg": 952.67,
-      "mark": 962.0,
-      "unrealized": 83.97,
+      "qty": 19,
+      "avg": 958.15,
+      "mark": 962.8,
+      "unrealized": 88.27,
       "stop": null
     },
     {
@@ -54,10 +54,10 @@
       "book": "longterm",
       "symbol": "INDHOTEL",
       "exchange": "NSE",
-      "qty": 13,
-      "avg": 903.02,
-      "mark": 894.3,
-      "unrealized": -113.36,
+      "qty": 28,
+      "avg": 898.76,
+      "mark": 894.8,
+      "unrealized": -110.91,
       "stop": null
     },
     {
@@ -65,10 +65,10 @@
       "book": "longterm",
       "symbol": "PNB",
       "exchange": "NSE",
-      "qty": 70,
-      "avg": 146.3,
-      "mark": 145.75,
-      "unrealized": -38.5,
+      "qty": 145,
+      "avg": 146.09,
+      "mark": 145.85,
+      "unrealized": -34.5,
       "stop": null
     },
     {
@@ -76,10 +76,10 @@
       "book": "longterm",
       "symbol": "KALYANKJIL",
       "exchange": "BSE",
-      "qty": 9,
-      "avg": 685.81,
-      "mark": 681.25,
-      "unrealized": -41.04,
+      "qty": 19,
+      "avg": 683.73,
+      "mark": 681.65,
+      "unrealized": -39.44,
       "stop": null
     },
     {
@@ -87,12 +87,57 @@
       "book": "longterm",
       "symbol": "DLF",
       "exchange": "NSE",
-      "qty": 14,
-      "avg": 793.74,
-      "mark": 785.5,
-      "unrealized": -115.36,
+      "qty": 29,
+      "avg": 789.83,
+      "mark": 785.95,
+      "unrealized": -112.66,
+      "stop": null
+    },
+    {
+      "key": "MIS:BAJAJ-AUTO",
+      "book": "intraday",
+      "symbol": "BAJAJ-AUTO",
+      "exchange": "BSE",
+      "qty": -17,
+      "avg": 10088.94,
+      "mark": 10095.0,
+      "unrealized": -103.02,
+      "stop": 10195.71
+    },
+    {
+      "key": "CNC:DIVISLAB",
+      "book": "longterm",
+      "symbol": "DIVISLAB",
+      "exchange": "BSE",
+      "qty": 1,
+      "avg": 12788.97,
+      "mark": 12781.3,
+      "unrealized": -7.67,
+      "stop": null
+    },
+    {
+      "key": "CNC:ETERNAL",
+      "book": "longterm",
+      "symbol": "ETERNAL",
+      "exchange": "NSE",
+      "qty": 57,
+      "avg": 372.91,
+      "mark": 372.8,
+      "unrealized": -6.27,
       "stop": null
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY SHORT 17 BAJAJ-AUTO @ 10095.00 on BSE stop 10195.71 target 9843.23 (ORB short (OR 10085.00-10143.00, vol x2.5))",
+    "LT BUY 3 LAURUSLABS @ 2545.80 on BSE (target INR 16,298)",
+    "LT BUY 1 DIVISLAB @ 12781.30 on BSE (target INR 17,270)",
+    "LT BUY 10 SONACOMS @ 962.80 on NSE (target INR 18,471)",
+    "LT BUY 4 PVRINOX @ 1647.00 on BSE (target INR 14,786)",
+    "LT BUY 57 ETERNAL @ 372.80 on NSE (target INR 21,675)",
+    "LT BUY 28 KOTAKBANK @ 519.30 on NSE (target INR 27,707)",
+    "LT BUY 15 INDHOTEL @ 894.80 on NSE (target INR 25,288)",
+    "LT BUY 10 KALYANKJIL @ 681.65 on NSE (target INR 13,276)",
+    "LT BUY 15 DLF @ 785.95 on NSE (target INR 23,602)",
+    "LT BUY 75 PNB @ 145.85 on NSE (target INR 21,313)"
+  ]
 }

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-07T09:30:00+05:30",
-  "equity": 507066.05,
-  "cash": 314103.25,
-  "pnl_total": 7066.05,
+  "time": "2026-12-07T09:35:01+05:30",
+  "equity": 507324.75,
+  "cash": 274687.28,
+  "pnl_total": 7324.75,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2546.43,
-      "mark": 2637.8,
-      "unrealized": 548.22,
+      "mark": 2635.7,
+      "unrealized": 535.62,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 53,
       "avg": 517.5,
-      "mark": 525.15,
-      "unrealized": 405.57,
+      "mark": 525.6,
+      "unrealized": 429.42,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 8,
       "avg": 1667.45,
-      "mark": 1682.0,
-      "unrealized": 116.4,
+      "mark": 1687.1,
+      "unrealized": 157.2,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 19,
       "avg": 958.15,
-      "mark": 971.35,
-      "unrealized": 250.72,
+      "mark": 973.1,
+      "unrealized": 283.97,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 28,
       "avg": 898.76,
-      "mark": 903.65,
-      "unrealized": 136.89,
+      "mark": 906.05,
+      "unrealized": 204.09,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 145,
       "avg": 146.09,
-      "mark": 148.88,
-      "unrealized": 404.85,
+      "mark": 149.98,
+      "unrealized": 564.35,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 19,
       "avg": 683.73,
-      "mark": 696.1,
-      "unrealized": 235.11,
+      "mark": 701.9,
+      "unrealized": 345.31,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 29,
       "avg": 789.83,
-      "mark": 789.0,
-      "unrealized": -24.21,
+      "mark": 789.3,
+      "unrealized": -15.51,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12843.0,
-      "unrealized": 54.03,
+      "mark": 12824.0,
+      "unrealized": 35.03,
       "stop": null
     },
     {
@@ -111,10 +111,23 @@
       "exchange": "NSE",
       "qty": 57,
       "avg": 372.91,
-      "mark": 378.1,
-      "unrealized": 295.83,
+      "mark": 378.15,
+      "unrealized": 298.68,
       "stop": null
+    },
+    {
+      "key": "MIS:TECHM",
+      "book": "intraday",
+      "symbol": "TECHM",
+      "exchange": "BSE",
+      "qty": 210,
+      "avg": 937.56,
+      "mark": 937.0,
+      "unrealized": -117.6,
+      "stop": 927.5925
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY LONG 210 TECHM @ 937.00 on BSE stop 927.59 target 965.22 (ORB long (OR 921.50-940.55, vol x2.4))"
+  ]
 }

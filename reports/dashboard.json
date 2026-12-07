@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-07 09:30",
+   "as_of": "2026-12-07 09:35",
    "start_capital": 500000.0,
-   "equity": 507066.05,
-   "profit_total": 7066.05,
-   "profit_total_pct": 1.413,
-   "profit_today": 623.5,
-   "profit_month": 7066.05,
-   "cash": 314103.25,
-   "invested_longterm": 192962.8,
-   "unrealized": 2423.41,
+   "equity": 507324.75,
+   "profit_total": 7324.75,
+   "profit_total_pct": 1.465,
+   "profit_today": 882.2,
+   "profit_month": 7324.75,
+   "cash": 274687.28,
+   "invested_longterm": 193377.55,
+   "unrealized": 2720.56,
    "realized": 4869.19,
-   "holdings": 10,
+   "holdings": 11,
    "trades_closed": 7,
    "win_rate_pct": 71.4,
-   "charges_paid": 856.26,
+   "charges_paid": 894.71,
    "max_drawdown_pct": -0.09,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -40,12 +40,24 @@
    "point": "close"
   },
   {
-   "date": "2026-12-07T09:30",
-   "equity": 507066.05,
+   "date": "2026-12-07T09:35",
+   "equity": 507324.75,
    "point": "latest"
   }
  ],
  "holdings": [
+  {
+   "symbol": "TECHM",
+   "book": "Intraday",
+   "sector": "",
+   "exchange": "BSE",
+   "qty": 210,
+   "avg_price": 937.56,
+   "price_now": 937.0,
+   "value": 196770.0,
+   "gain": -117.6,
+   "gain_pct": -0.06
+  },
   {
    "symbol": "KOTAKBANK",
    "book": "Long-term",
@@ -53,10 +65,10 @@
    "exchange": "NSE",
    "qty": 53,
    "avg_price": 517.5,
-   "price_now": 525.15,
-   "value": 27832.95,
-   "gain": 405.57,
-   "gain_pct": 1.48
+   "price_now": 525.6,
+   "value": 27856.8,
+   "gain": 429.42,
+   "gain_pct": 1.57
   },
   {
    "symbol": "INDHOTEL",
@@ -65,10 +77,10 @@
    "exchange": "NSE",
    "qty": 28,
    "avg_price": 898.76,
-   "price_now": 903.65,
-   "value": 25302.2,
-   "gain": 136.89,
-   "gain_pct": 0.54
+   "price_now": 906.05,
+   "value": 25369.4,
+   "gain": 204.09,
+   "gain_pct": 0.81
   },
   {
    "symbol": "DLF",
@@ -77,10 +89,10 @@
    "exchange": "NSE",
    "qty": 29,
    "avg_price": 789.83,
-   "price_now": 789.0,
-   "value": 22881.0,
-   "gain": -24.21,
-   "gain_pct": -0.11
+   "price_now": 789.3,
+   "value": 22889.7,
+   "gain": -15.51,
+   "gain_pct": -0.07
   },
   {
    "symbol": "PNB",
@@ -89,10 +101,10 @@
    "exchange": "NSE",
    "qty": 145,
    "avg_price": 146.09,
-   "price_now": 148.88,
-   "value": 21587.6,
-   "gain": 404.85,
-   "gain_pct": 1.91
+   "price_now": 149.98,
+   "value": 21747.1,
+   "gain": 564.35,
+   "gain_pct": 2.66
   },
   {
    "symbol": "ETERNAL",
@@ -101,10 +113,10 @@
    "exchange": "NSE",
    "qty": 57,
    "avg_price": 372.91,
-   "price_now": 378.1,
-   "value": 21551.7,
-   "gain": 295.83,
-   "gain_pct": 1.39
+   "price_now": 378.15,
+   "value": 21554.55,
+   "gain": 298.68,
+   "gain_pct": 1.41
   },
   {
    "symbol": "SONACOMS",
@@ -113,10 +125,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 958.15,
-   "price_now": 971.35,
-   "value": 18455.65,
-   "gain": 250.72,
-   "gain_pct": 1.38
+   "price_now": 973.1,
+   "value": 18488.9,
+   "gain": 283.97,
+   "gain_pct": 1.56
   },
   {
    "symbol": "LAURUSLABS",
@@ -125,10 +137,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2546.43,
-   "price_now": 2637.8,
-   "value": 15826.8,
-   "gain": 548.22,
-   "gain_pct": 3.59
+   "price_now": 2635.7,
+   "value": 15814.2,
+   "gain": 535.62,
+   "gain_pct": 3.51
   },
   {
    "symbol": "PVRINOX",
@@ -137,10 +149,10 @@
    "exchange": "BSE",
    "qty": 8,
    "avg_price": 1667.45,
-   "price_now": 1682.0,
-   "value": 13456.0,
-   "gain": 116.4,
-   "gain_pct": 0.87
+   "price_now": 1687.1,
+   "value": 13496.8,
+   "gain": 157.2,
+   "gain_pct": 1.18
   },
   {
    "symbol": "KALYANKJIL",
@@ -149,10 +161,10 @@
    "exchange": "BSE",
    "qty": 19,
    "avg_price": 683.73,
-   "price_now": 696.1,
-   "value": 13225.9,
-   "gain": 235.11,
-   "gain_pct": 1.81
+   "price_now": 701.9,
+   "value": 13336.1,
+   "gain": 345.31,
+   "gain_pct": 2.66
   },
   {
    "symbol": "DIVISLAB",
@@ -161,13 +173,26 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12843.0,
-   "value": 12843.0,
-   "gain": 54.03,
-   "gain_pct": 0.42
+   "price_now": 12824.0,
+   "value": 12824.0,
+   "gain": 35.03,
+   "gain_pct": 0.27
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000033",
+   "time": "2026-12-07 09:35",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "TECHM",
+   "exchange": "BSE",
+   "qty": 210,
+   "price": 937.56,
+   "value": 196887.6,
+   "charges": 38.45,
+   "why": "ORB long (OR 921.50-940.55, vol x2.4)"
+  },
   {
    "order_no": "PT000032",
    "time": "2026-12-04 15:15",

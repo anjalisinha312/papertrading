@@ -20,14 +20,13 @@ from .config import parse_hhmm
 
 log = logging.getLogger(__name__)
 
-# Searched per tuning run. Wider risk floors keep charges small relative to the risk taken.
+# Searched per tuning run. Only the opening-range breakout is searched: the VWAP-pullback mode lost
+# money out of sample in the Dec 2026 review. Wider risk floors keep charges small relative to risk.
 GRIDS = [
-    {"mode": ["orb"], "orb_minutes": [15, 30], "volume_mult": [1.5, 2.0], "target_r": [1.5, 2.5],
-     "stop_atr": [1.5, 2.5], "min_risk_pct": [0.006, 0.01]},
-    {"mode": ["vwap_pullback"], "orb_minutes": [15], "volume_mult": [1.3, 2.0], "target_r": [1.5, 2.5],
-     "stop_atr": [1.5, 2.5], "min_risk_pct": [0.006, 0.01]},
+    {"mode": ["orb"], "orb_minutes": [15], "volume_mult": [1.5, 2.0], "target_r": [2.0, 3.0],
+     "stop_atr": [1.5, 2.5], "min_risk_pct": [0.006, 0.01], "exit_mode": ["fixed", "trail"]},
 ]
-KEYS = ["mode", "orb_minutes", "volume_mult", "target_r", "stop_atr", "min_risk_pct"]
+KEYS = ["mode", "orb_minutes", "volume_mult", "target_r", "stop_atr", "min_risk_pct", "exit_mode"]
 
 
 def nifty_state(nifty: pd.DataFrame) -> pd.DataFrame:

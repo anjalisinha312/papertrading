@@ -72,7 +72,9 @@ class Agent:
     def params(self) -> dict:
         base = dict(self.settings["intraday"]["params"])
         live = read_json(self.paths.params, {}) or {}
-        base.update(live.get("params", {}))
+        # tuned params from an older strategy version are dropped so a rule change in settings takes effect
+        if live.get("version") == self.settings["intraday"].get("params_version", 1):
+            base.update(live.get("params", {}))
         return base
 
     def overrides(self) -> dict:
@@ -174,6 +176,7 @@ class Agent:
                      "candidate": res.get("candidate"), "test": res.get("candidate_test"),
                      "current_test": res.get("current_test")})
         write_json(self.paths.params, {"params": res.get("params", current), "scale": res.get("scale", 0.5),
+                                       "version": self.settings["intraday"].get("params_version", 1),
                                        "tuned_on": now_ist().strftime("%Y-%m-%d"),
                                        "last_result": res, "history": hist[-60:]})
         log.info("tuner: adopted=%s candidate=%s", res.get("adopted"), res.get("candidate"))

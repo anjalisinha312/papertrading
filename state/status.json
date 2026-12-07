@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-07T15:10:01+05:30",
-  "equity": 516419.57,
-  "cash": 109097.07,
-  "pnl_total": 16419.57,
+  "time": "2026-12-07T15:15:00+05:30",
+  "equity": 515594.65,
+  "cash": 315204.31,
+  "pnl_total": 15594.65,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2747.4,
-      "unrealized": 1004.85,
+      "mark": 2742.2,
+      "unrealized": 978.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 521.15,
-      "unrealized": 127.83,
+      "mark": 521.5,
+      "unrealized": 140.08,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1695.1,
-      "unrealized": 165.9,
+      "mark": 1696.0,
+      "unrealized": 171.3,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 976.6,
-      "unrealized": 239.8,
+      "mark": 977.6,
+      "unrealized": 252.8,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 897.55,
-      "unrealized": -23.01,
+      "mark": 897.8,
+      "unrealized": -18.26,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 151.35,
-      "unrealized": 494.63,
+      "mark": 151.46,
+      "unrealized": 504.97,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 689.7,
-      "unrealized": 77.66,
+      "mark": 688.45,
+      "unrealized": 61.41,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 782.0,
-      "unrealized": -156.7,
+      "mark": 781.9,
+      "unrealized": -158.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12797.0,
-      "unrealized": 8.03,
+      "mark": 12784.0,
+      "unrealized": -4.97,
       "stop": null
     },
     {
@@ -111,31 +111,9 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 375.9,
-      "unrealized": 116.61,
+      "mark": 376.15,
+      "unrealized": 126.36,
       "stop": null
-    },
-    {
-      "key": "MIS:TECHM",
-      "book": "intraday",
-      "symbol": "TECHM",
-      "exchange": "BSE",
-      "qty": 210,
-      "avg": 937.56,
-      "mark": 960.05,
-      "unrealized": 4722.9,
-      "stop": 927.5925
-    },
-    {
-      "key": "MIS:INFY",
-      "book": "intraday",
-      "symbol": "INFY",
-      "exchange": "BSE",
-      "qty": 162,
-      "avg": 1208.07,
-      "mark": 1220.4,
-      "unrealized": 1997.46,
-      "stop": 1195.1143475311433
     },
     {
       "key": "CNC:AUROPHARMA",
@@ -144,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1893.0,
-      "unrealized": -27.76,
+      "mark": 1891.9,
+      "unrealized": -36.56,
       "stop": null
     },
     {
@@ -155,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4075.5,
-      "unrealized": 28.76,
+      "mark": 4072.7,
+      "unrealized": 23.16,
       "stop": null
     },
     {
@@ -166,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1657.8,
-      "unrealized": 47.79,
+      "mark": 1656.5,
+      "unrealized": 36.09,
       "stop": null
     },
     {
@@ -177,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2188.0,
-      "unrealized": -205.98,
+      "mark": 2187.3,
+      "unrealized": -210.18,
       "stop": null
     },
     {
@@ -188,43 +166,16 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5453.5,
-      "unrealized": -23.56,
+      "mark": 5446.0,
+      "unrealized": -38.56,
       "stop": null
-    },
-    {
-      "key": "MIS:HINDUNILVR",
-      "book": "intraday",
-      "symbol": "HINDUNILVR",
-      "exchange": "BSE",
-      "qty": 89,
-      "avg": 2218.33,
-      "mark": 2221.7,
-      "unrealized": 299.93,
-      "stop": 2194.803
-    },
-    {
-      "key": "MIS:TATASTEEL",
-      "book": "intraday",
-      "symbol": "TATASTEEL",
-      "exchange": "BSE",
-      "qty": 1227,
-      "avg": 161.3,
-      "mark": 162.04,
-      "unrealized": 907.98,
-      "stop": 159.5762
-    },
-    {
-      "key": "MIS:PNB",
-      "book": "intraday",
-      "symbol": "PNB",
-      "exchange": "BSE",
-      "qty": 1326,
-      "avg": 150.19,
-      "mark": 151.35,
-      "unrealized": 1538.16,
-      "stop": 148.5941
     }
   ],
-  "events": []
+  "events": [
+    "SQUAREOFF TECHM @ 961.95 net +4878",
+    "SQUAREOFF INFY @ 1220.00 net +1694",
+    "SQUAREOFF HINDUNILVR @ 2220.60 net -37",
+    "SQUAREOFF TATASTEEL @ 161.92 net +517",
+    "SQUAREOFF PNB @ 151.46 net +1443"
+  ]
 }

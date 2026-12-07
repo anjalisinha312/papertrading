@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "regime": "strong_risk_on",
-  "regime_score": 5.5,
+  "regime_score": 5.21,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.46,
+  "risk_multiplier": 0.52,
   "intraday_bias": 0.6,
   "intraday_edge_scale": 0.5,
   "performance": {
@@ -23,16 +23,41 @@
     "min_risk_pct": 0.01,
     "max_risk_pct": 0.02
   },
-  "tuning": null,
+  "tuning": {
+    "adopted": false,
+    "candidate": {
+      "mode": "orb",
+      "orb_minutes": 15,
+      "volume_mult": 2.0,
+      "target_r": 2.5,
+      "stop_atr": 2.5,
+      "min_risk_pct": 0.01
+    },
+    "candidate_test": {
+      "net": -10237.67188105582,
+      "trades": 101,
+      "win_rate": 0.38613861386138615,
+      "profit_factor": 0.6849528898564912,
+      "avg": -101.36308793124574
+    },
+    "current_test": {
+      "net": -10237.67188105582,
+      "trades": 101,
+      "win_rate": 0.38613861386138615,
+      "profit_factor": 0.6849528898564912,
+      "avg": -101.36308793124574
+    },
+    "reason": null
+  },
   "notes": [
-    "Regime: strong risk on (Nifty 25648.5, 20-EMA 25225.95, 50-EMA 24445.66, 200-SMA 24005.23).",
-    "India VIX 15.31 (-9.1% over 5 days).",
-    "Breadth: 67.9% of tracked stocks above 50-DMA, A/D 91/124, 24 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.15%.",
-    "Leading sectors (relative strength): Media, Realty, Healthcare. Lagging: Metals, ETF-Gold, ETF-Silver.",
-    "Brent crude: 89.64 (-6.08% 5d).",
-    "USD/INR: 92.87 (+0.46% 5d).",
-    "US 10Y yield: 5.08 (+4.70% 5d).",
-    "Override note: RBI policy 10:00 IST today; 25bp hike to 5.75% expected. Sensex down 3 days, FPIs sold Rs1,096cr on Dec 3. Trim risk, lean away from rate-sensitive sectors."
+    "Regime: strong risk on (Nifty 25698.9, 20-EMA 25271.0, 50-EMA 24494.81, 200-SMA 24004.05).",
+    "India VIX 15.06 (-9.0% over 5 days).",
+    "Breadth: 64.2% of tracked stocks above 50-DMA, A/D 83/132, 28 near 52-week highs.",
+    "Global cue (US + Asia last session): -1.42%.",
+    "Leading sectors (relative strength): Media, Banks, Realty. Lagging: CapitalGoods, ETF-Gold, ETF-Silver.",
+    "Brent crude: 91.85 (-3.98% 5d).",
+    "USD/INR: 92.96 (-0.03% 5d).",
+    "US 10Y yield: 5.02 (+1.74% 5d).",
+    "Override note: RBI surprised with a 50bp hike to 6.00% on Dec 4; market shrugged it off (Nifty ~25,699) but FIIs turned sellers Thu-Fri. Fed decision Wed Dec 9 and India CPI Dec 12: mild caution, lean away from realty/auto."
   ]
 }

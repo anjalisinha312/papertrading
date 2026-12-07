@@ -30,8 +30,8 @@ DP charges.
            │            out-of-sample edge cuts intraday risk and moves capital to the long-term book
            └─ writes research/<date>.md and state/plan.json
 09:15-15:30 tick every 5 min (or every --interval seconds in daemon mode)
-           ├─ manage open intraday trades bar-by-bar (stop / target / breakeven / ATR trail)
-           ├─ new intraday entries 09:30-14:30 (ranked by volume, VWAP distance, relative strength,
+           ├─ manage open intraday trades bar-by-bar (stop / target; optional breakeven + ATR trail)
+           ├─ new intraday entries 09:30-11:30 (ranked by volume, VWAP distance, relative strength,
            │  regime bias, news), daily loss limit 2%, profit lock 3.5%
            ├─ long-term: trailing/hard stops every tick, rebalance once a day after 09:45
            │  (exits + new names daily, trims/top-ups on Mondays to limit churn)

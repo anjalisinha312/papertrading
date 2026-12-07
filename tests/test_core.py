@@ -86,7 +86,7 @@ def test_routing_prefers_cheaper_exchange_for_buys(broker):
 
 
 def test_manage_bar_stop_target_and_trailing(settings):
-    p = dict(settings["intraday"]["params"])
+    p = {**settings["intraday"]["params"], "exit_mode": "trail"}
     pos = {"qty": 10, "avg": 100.0, "stop": 99.0, "target": 102.0, "risk": 1.0, "high_water": 100.0}
     assert ID.manage_bar(pos, 100, 100.5, 99.5, 100.2, 0.3, p) is None
     assert ID.manage_bar(pos, 100.2, 101.2, 100.1, 101.1, 0.3, p) is None  # >= 1R: breakeven + trail
@@ -96,6 +96,31 @@ def test_manage_bar_stop_target_and_trailing(settings):
     pos2 = {"qty": -10, "avg": 100.0, "stop": 101.0, "target": 98.0, "risk": 1.0, "low_water": 100.0}
     px, why = ID.manage_bar(pos2, 99.0, 99.2, 97.5, 97.8, 0.3, p)
     assert why == "target" and px == 98.0
+
+
+def test_manage_bar_fixed_exits_let_winners_run(settings):
+    p = {**settings["intraday"]["params"], "exit_mode": "fixed"}
+    pos = {"qty": 10, "avg": 100.0, "stop": 99.0, "target": 103.0, "risk": 1.0, "high_water": 100.0}
+    assert ID.manage_bar(pos, 100.2, 101.8, 100.1, 101.7, 0.3, p) is None  # > 1R: stop is not moved
+    assert pos["stop"] == 99.0
+    assert ID.manage_bar(pos, 101.5, 101.6, 100.2, 100.3, 0.3, p) is None  # pullback does not exit
+    px, why = ID.manage_bar(pos, 101.0, 103.5, 100.9, 103.2, 0.3, p)
+    assert why == "target" and px == 103.0
+
+
+def test_stale_tuned_params_are_dropped_after_a_rule_change(tmp_path):
+    import json
+    from papertrader.agent import Agent
+
+    settings = load_settings()
+    agent = Agent(Paths(tmp_path), settings)
+    agent.paths.params.parent.mkdir(parents=True, exist_ok=True)
+    old = {"params": {"exit_mode": "trail", "target_r": 2.5}, "scale": 0.5}
+    agent.paths.params.write_text(json.dumps(old))
+    assert agent.params()["exit_mode"] == settings["intraday"]["params"]["exit_mode"]
+    current = {**old, "version": settings["intraday"]["params_version"]}
+    agent.paths.params.write_text(json.dumps(current))
+    assert agent.params()["exit_mode"] == "trail" and agent.params()["target_r"] == 2.5
 
 
 def _intraday_day(breakout=True):

@@ -29,23 +29,26 @@ max_position_fraction = 0.40    # max notional of one trade as a fraction of the
 daily_loss_limit = 0.02         # stop new intraday entries after -2% of equity today
 daily_profit_lock = 0.035       # after +3.5% day, tighten stops / stop new entries
 entry_start = "09:30"
-entry_end = "14:30"
+entry_end = "11:30"             # Dec 2026 review: breakouts entered after 11:30 lost money in both halves of the test
 squareoff = "15:12"             # agent squares off before broker auto-square-off (15:20)
 allow_short = true
 min_price = 50.0
 max_price = 12000.0
 
+params_version = 2              # bump when the rules below change: tuned params from older versions are dropped
+
 # Strategy parameters (opening-range breakout + VWAP trend + volume). The tuner
 # rewrites the live copy in runtime/state/params.json after walk-forward tests.
 [intraday.params]
-mode = "orb"                    # "orb" (opening-range breakout) or "vwap_pullback"; tuner may switch
+mode = "orb"                    # "orb" (opening-range breakout) or "vwap_pullback"
 orb_minutes = 15
-volume_mult = 1.5
-target_r = 2.0
-stop_atr = 1.5                  # stop = entry -/+ stop_atr * ATR(5m), clamped to [min, max] risk %
-trail_atr = 1.5
-breakeven_r = 1.0
-min_risk_pct = 0.006            # wider floor keeps charges (~0.1% round trip) small vs. risk
+volume_mult = 2.0
+target_r = 3.0
+stop_atr = 2.5                  # stop = entry -/+ stop_atr * ATR(5m), clamped to [min, max] risk %
+exit_mode = "fixed"             # "fixed": stop / target / square-off only. "trail": breakeven + ATR trailing stop
+trail_atr = 1.5                 # used only with exit_mode = "trail"
+breakeven_r = 1.0               # used only with exit_mode = "trail"
+min_risk_pct = 0.01             # wider floor keeps charges (~0.1% round trip) small vs. risk
 max_risk_pct = 0.02
 
 [longterm]

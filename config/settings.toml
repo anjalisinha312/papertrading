@@ -52,15 +52,22 @@ min_risk_pct = 0.01             # wider floor keeps charges (~0.1% round trip) s
 max_risk_pct = 0.02
 
 [longterm]
+# Dec 2026 review (9-year daily backtest, 216-stock seed universe, full delivery charges):
+# the old rules (3xATR trailing stop, daily exits, weekly top-ups, strict 50/200-DMA filter)
+# churned ~360 trades a year and roughly matched cash. Monthly momentum rebalancing with no
+# tight stops and a Nifty 200-DMA market filter returned far more with a smaller drawdown.
+strategy_version = 2            # bump when these rules change: forces one full rebalance under the new rules
 universe_size = 50
-max_positions = 10
+max_positions = 15
 min_positions = 4
 rebalance_time = "09:45"        # once per trading day, after opening volatility
-rebalance_weekday = 0           # full rebalance on Mondays (0=Mon); exits/top-ups daily
+rebalance_frequency = "monthly" # full rebalance on the first trading day of each month (or "weekly" on Mondays)
+rebalance_weekday = 0           # used only with rebalance_frequency = "weekly"
+market_filter = true            # hold stocks only while Nifty 50 is above its 200-day average; else cash
 hold_rank_buffer = 2.0          # keep a holding until its rank > max_positions * buffer
-trail_atr = 3.0                 # trailing stop: highest close since entry - 3 * ATR(14)
-hard_stop_pct = 0.10            # never lose more than 10% on a single long-term holding
-max_weight = 0.20               # max single holding as a fraction of the long-term book
+trail_atr = 0.0                 # ATR trailing stop multiple; 0 disables it (it sold winners on normal dips)
+hard_stop_pct = 0.25            # catastrophe stop: sell any holding down 25% from its cost, any day
+max_weight = 0.12               # max single holding as a fraction of the long-term book
 max_per_sector = 3              # diversification: at most 3 holdings from one sector
 min_trade_value = 2500.0        # skip tiny rebalances (charges would dominate)
 max_price_fraction = 0.12       # skip stocks whose single share > 12% of long-term book

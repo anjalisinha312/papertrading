@@ -6,7 +6,7 @@ An autonomous **paper**-trading agent for Indian equities. It trades two books f
 | Book | Product | Universe | Style |
 |---|---|---|---|
 | **Intraday** | MIS (5x margin, longs and shorts, flat by 15:12) | 50 names, refreshed daily | Opening-range breakout or VWAP-trend pullback (the tuner picks the mode and parameters) |
-| **Long-term** | CNC (delivery) | 50 names, refreshed daily | Risk-adjusted momentum + trend filter, 4–10 holdings, ATR trailing stops |
+| **Long-term** | CNC (delivery) | 50 names, refreshed daily | Risk-adjusted momentum, up to 15 holdings, monthly rebalance, cash when Nifty < 200-DMA, 25% catastrophe stop |
 
 Every order is **smart-routed to NSE or BSE**: it goes to whichever exchange gives the better price after
 slippage and exchange charges, provided the BSE order book is liquid enough. Fills include the full
@@ -33,8 +33,8 @@ DP charges.
            ├─ manage open intraday trades bar-by-bar (stop / target; optional breakeven + ATR trail)
            ├─ new intraday entries 09:30-11:30 (ranked by volume, VWAP distance, relative strength,
            │  regime bias, news), daily loss limit 2%, profit lock 3.5%
-           ├─ long-term: trailing/hard stops every tick, rebalance once a day after 09:45
-           │  (exits + new names daily, trims/top-ups on Mondays to limit churn)
+           ├─ long-term: 25% catastrophe stop every tick; at 09:45 a full rebalance on the first trading day of the month
+           │  (other days only sell names on the research avoid-list; Nifty below its 200-DMA -> cash)
            └─ 15:12 square off all intraday positions
 15:35 IST  eod: mark to market, equity curve, reports/daily/<date>.md, reports/DASHBOARD.md
 ```

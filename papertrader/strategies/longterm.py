@@ -1,4 +1,4 @@
-"""Long-term (delivery/CNC) book: risk-adjusted momentum with trend filter and trailing stops.
+"""Long-term (delivery/CNC) book: risk-adjusted momentum, monthly rebalance, market filter.
 
 Ranking comes from the universe builder (momentum 3/6/12-1 months over volatility,
 52-week-high proximity, sector relative strength and news sentiment). This module
@@ -45,10 +45,20 @@ def target_portfolio(ranked: list[dict], capital: float, cfg: dict, held: set[st
     return {s: capital * v for s, v in w.items()}
 
 
+def full_rebalance_due(today: str, last_full: str | None, has_holdings: bool, deposit: bool,
+                       cfg: dict, weekday: int) -> bool:
+    """Is today a full rebalance day (exits, new names, trims and top-ups)?"""
+    if not has_holdings or deposit or not last_full:
+        return True
+    if cfg.get("rebalance_frequency", "weekly") == "monthly":
+        return today[:7] != last_full[:7]
+    return weekday == cfg.get("rebalance_weekday", 0) and today != last_full
+
+
 def stop_hit(pos: dict, price: float, cfg: dict) -> str | None:
     hc = max(pos.get("highest_close", pos["avg"]), price)
     a = pos.get("atr") or 0.0
-    trail = hc - cfg["trail_atr"] * a if a else -math.inf
+    trail = hc - cfg["trail_atr"] * a if a and cfg.get("trail_atr", 0) > 0 else -math.inf
     hard = pos["avg"] * (1 - cfg["hard_stop_pct"])
     if price <= hard:
         return f"hard stop {cfg['hard_stop_pct']:.0%}"

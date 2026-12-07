@@ -160,10 +160,28 @@ def test_longterm_targets_respect_caps(settings):
     assert sum(v for v in t.values()) <= 100000 + 1e-6
     secs = [int(s[1:]) % 2 for s in t]
     assert max(secs.count(0), secs.count(1)) <= cfg["max_per_sector"]
+    trail_cfg = {**cfg, "trail_atr": 3.0, "hard_stop_pct": 0.10}
     pos = {"avg": 100.0, "highest_close": 120.0, "atr": 3.0}
-    assert LT.stop_hit(pos, 110.0, cfg) is not None  # 120 - 3*3 = 111
-    assert LT.stop_hit(pos, 115.0, cfg) is None
-    assert "hard stop" in LT.stop_hit({"avg": 100.0, "highest_close": 100.0, "atr": 0}, 89.0, cfg)
+    assert LT.stop_hit(pos, 110.0, trail_cfg) is not None  # 120 - 3*3 = 111
+    assert LT.stop_hit(pos, 115.0, trail_cfg) is None
+    assert "hard stop" in LT.stop_hit({"avg": 100.0, "highest_close": 100.0, "atr": 0}, 89.0, trail_cfg)
+    # live rules: no trailing stop, only the catastrophe stop
+    assert cfg["trail_atr"] == 0 and LT.stop_hit(pos, 100.5, cfg) is None
+    assert "hard stop" in LT.stop_hit(pos, 100 * (1 - cfg["hard_stop_pct"]) - 0.01, cfg)
+
+
+def test_longterm_full_rebalance_schedule(settings):
+    cfg = settings["longterm"]
+    assert cfg["rebalance_frequency"] == "monthly"
+    due = lambda today, last, held=True, dep=False, wd=0: LT.full_rebalance_due(today, last, held, dep, cfg, wd)
+    assert due("2026-12-01", "2026-11-02")          # first trading day of a new month
+    assert not due("2026-12-07", "2026-12-01")      # later in the same month, even on a Monday
+    assert due("2026-12-08", "2026-12-01", held=False)  # empty book
+    assert due("2026-12-08", "2026-12-01", dep=True)    # new capital
+    assert due("2026-12-08", None)                   # first run under new rules
+    weekly = {**cfg, "rebalance_frequency": "weekly"}
+    assert LT.full_rebalance_due("2026-12-07", "2026-11-30", True, False, weekly, 0)
+    assert not LT.full_rebalance_due("2026-12-08", "2026-12-07", True, False, weekly, 1)
 
 
 def test_raising_capital_adds_a_deposit(tmp_path):

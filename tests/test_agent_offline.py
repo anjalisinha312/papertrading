@@ -110,3 +110,17 @@ def test_full_trading_day(agent, monkeypatch):
     assert (agent.paths.reports / "DASHBOARD.md").exists()
     # idempotent
     assert agent.eod()["status"] == "already done"
+
+
+def test_market_filter_keeps_longterm_in_cash(agent, monkeypatch):
+    import json
+    agent.premarket()
+    plan = json.load(open(agent.paths.plan))
+    plan["nifty_above_200dma"] = False
+    json.dump(plan, open(agent.paths.plan, "w"))
+    events = []
+    for t in ("09:50", "10:05"):
+        monkeypatch.setenv("PAPERTRADER_NOW", f"{DAY}T{t}")
+        events += agent.tick().get("events", [])
+    assert not any(e.startswith("LT BUY") for e in events), events
+    assert not agent.broker.book_positions("longterm")

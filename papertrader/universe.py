@@ -83,7 +83,9 @@ def score_longterm(f: pd.DataFrame, sectors: dict | None = None, news: dict | No
     tilt = d["sector"].map(lambda s: float(sector_tilt.get(s, 0.0))).astype(float)
     d["score"] = (zscore(radj) + 0.35 * zscore(d["dist_52w_high"]) + 0.30 * zscore(sec)
                   + 0.25 * pd.Series(nws, index=d.index).clip(-1, 1) + tilt)
-    d["trend_ok"] = d["above_50dma"] & d["above_200dma"] & d["sma50_gt_sma200"]
+    # positive 12-1 month momentum (6-month return for young listings). The old 50/200-DMA filter
+    # forced sales on ordinary pullbacks and cost more than it saved in the 9-year backtest.
+    d["trend_ok"] = r12 > 0
     # trend failures are ranked below everything that passes
     d.loc[~d["trend_ok"], "score"] -= 3.0
     return d.sort_values("score", ascending=False)

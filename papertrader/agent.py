@@ -212,11 +212,12 @@ class Agent:
               + (1.0 - edge) * 0.25)
         lt = float(np.clip(lt, a["longterm_min"], a["longterm_max"]))
         risk_mult = float(reg["risk_multiplier"]) * float(ov.get("risk_multiplier", 1.0)) * edge
+        above200 = None if not reg.get("sma200") else bool(reg["nifty"] > reg["sma200"])
         bias = float(np.clip(reg["intraday_bias"] + float(ov.get("intraday_bias", 0.0)), -1, 1))
         return {"date": research["date"], "regime": reg["label"], "regime_score": reg["score"],
                 "longterm_fraction": round(lt, 3), "intraday_fraction": round(1 - lt - a["cash_buffer"], 3),
                 "risk_multiplier": round(risk_mult, 2), "intraday_bias": round(bias, 2),
-                "intraday_edge_scale": edge,
+                "intraday_edge_scale": edge, "nifty_above_200dma": above200 is not False,
                 "performance": {"intraday": round(perf_id, 4), "longterm": round(perf_lt, 4),
                                 "tilt_to_longterm": round(perf_tilt, 3)},
                 "intraday_params": self.params(), "tuning": tuning and {k: tuning.get(k) for k in
@@ -481,17 +482,32 @@ class Agent:
         ranked = uni.get("longterm", [])
         held = self.broker.book_positions("longterm")
         held_syms = {p["symbol"] for p in held.values()}
-        targets = LT.target_portfolio(ranked, capital, lcfg, held_syms)
-        # full rebalance on the weekly day, on an empty book, or on the day new capital arrives
-        full = (now.weekday() == lcfg["rebalance_weekday"] or not held
-                or self.broker.deposits_on(now.strftime("%Y-%m-%d")) > 0)
+        today = now.strftime("%Y-%m-%d")
+        version = lcfg.get("strategy_version", 1)
+        last_full = self.agent_state.get("lt_last_full") if self.agent_state.get("lt_version") == version else None
+        # full rebalance on the first trading day of the month (or weekly), on an empty book, on the day new
+        # capital arrives, and once after a rule change. Other days only act on the research avoid-list.
+        full = LT.full_rebalance_due(today, last_full, bool(held), self.broker.deposits_on(today) > 0, lcfg,
+                                     now.weekday())
+        market_ok = not lcfg.get("market_filter", False) or plan.get("nifty_above_200dma", True)
+        if not market_ok and not held:
+            return ["LT: Nifty below its 200-day average, long-term book stays in cash"]
+        targets = LT.target_portfolio(ranked, capital, lcfg, held_syms) if market_ok else {}
+        if full:
+            self.agent_state["lt_last_full"], self.agent_state["lt_version"] = today, version
+        avoid = set(self.overrides().get("avoid", []))
         by_sym = {r["symbol"]: r for r in ranked}
-        # 1) exits: holdings no longer in the target set
+        # 1) exits: holdings no longer in the target set (full days), or flagged by research (any day)
         for key, pos in list(held.items()):
-            if pos["symbol"] not in targets:
+            if not full and pos["symbol"] not in avoid:
+                continue
+            if pos["symbol"] not in targets or pos["symbol"] in avoid:
                 rank = next((i for i, r in enumerate(ranked) if r["symbol"] == pos["symbol"]), None)
-                why = "dropped from ranking" if rank is None else f"rank {rank + 1} / trend check"
+                why = ("research avoid-list" if pos["symbol"] in avoid else "market below 200-DMA" if not market_ok
+                       else "dropped from ranking" if rank is None else f"rank {rank + 1} / trend check")
                 ev += self._lt_sell(key, pos, None, f"rebalance exit: {why}", uni)
+        if not full:
+            return ev
         # 2) trims (full rebalance only, and only when meaningfully overweight)
         for key, pos in list(self.broker.book_positions("longterm").items()):
             tgt = targets.get(pos["symbol"])

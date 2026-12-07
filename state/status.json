@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-07T09:40:01+05:30",
-  "equity": 508787.0,
-  "cash": 274687.28,
-  "pnl_total": 8787.0,
+  "time": "2026-12-07T09:45:01+05:30",
+  "equity": 508896.12,
+  "cash": 228112.39,
+  "pnl_total": 8896.12,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -10,10 +10,10 @@
       "book": "longterm",
       "symbol": "LAURUSLABS",
       "exchange": "BSE",
-      "qty": 6,
+      "qty": 5,
       "avg": 2546.43,
-      "mark": 2635.2,
-      "unrealized": 532.62,
+      "mark": 2637.9,
+      "unrealized": 457.35,
       "stop": null
     },
     {
@@ -21,10 +21,10 @@
       "book": "longterm",
       "symbol": "KOTAKBANK",
       "exchange": "NSE",
-      "qty": 53,
+      "qty": 35,
       "avg": 517.5,
-      "mark": 526.7,
-      "unrealized": 487.72,
+      "mark": 526.25,
+      "unrealized": 306.33,
       "stop": null
     },
     {
@@ -32,10 +32,10 @@
       "book": "longterm",
       "symbol": "PVRINOX",
       "exchange": "BSE",
-      "qty": 8,
+      "qty": 6,
       "avg": 1667.45,
-      "mark": 1689.4,
-      "unrealized": 175.6,
+      "mark": 1687.1,
+      "unrealized": 117.9,
       "stop": null
     },
     {
@@ -43,10 +43,10 @@
       "book": "longterm",
       "symbol": "SONACOMS",
       "exchange": "BSE",
-      "qty": 19,
+      "qty": 13,
       "avg": 958.15,
-      "mark": 977.1,
-      "unrealized": 359.97,
+      "mark": 978.6,
+      "unrealized": 265.8,
       "stop": null
     },
     {
@@ -54,10 +54,10 @@
       "book": "longterm",
       "symbol": "INDHOTEL",
       "exchange": "NSE",
-      "qty": 28,
+      "qty": 19,
       "avg": 898.76,
-      "mark": 904.35,
-      "unrealized": 156.49,
+      "mark": 903.8,
+      "unrealized": 95.74,
       "stop": null
     },
     {
@@ -65,10 +65,10 @@
       "book": "longterm",
       "symbol": "PNB",
       "exchange": "NSE",
-      "qty": 145,
+      "qty": 94,
       "avg": 146.09,
-      "mark": 150.36,
-      "unrealized": 619.45,
+      "mark": 149.87,
+      "unrealized": 355.51,
       "stop": null
     },
     {
@@ -76,10 +76,10 @@
       "book": "longterm",
       "symbol": "KALYANKJIL",
       "exchange": "BSE",
-      "qty": 19,
+      "qty": 13,
       "avg": 683.73,
-      "mark": 704.1,
-      "unrealized": 387.11,
+      "mark": 708.6,
+      "unrealized": 323.36,
       "stop": null
     },
     {
@@ -87,10 +87,10 @@
       "book": "longterm",
       "symbol": "DLF",
       "exchange": "NSE",
-      "qty": 29,
+      "qty": 20,
       "avg": 789.83,
-      "mark": 790.35,
-      "unrealized": 14.94,
+      "mark": 792.45,
+      "unrealized": 52.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12774.0,
-      "unrealized": -14.97,
+      "mark": 12791.0,
+      "unrealized": 2.03,
       "stop": null
     },
     {
@@ -109,10 +109,10 @@
       "book": "longterm",
       "symbol": "ETERNAL",
       "exchange": "NSE",
-      "qty": 57,
+      "qty": 39,
       "avg": 372.91,
-      "mark": 378.55,
-      "unrealized": 321.48,
+      "mark": 378.45,
+      "unrealized": 216.06,
       "stop": null
     },
     {
@@ -122,10 +122,92 @@
       "exchange": "BSE",
       "qty": 210,
       "avg": 937.56,
-      "mark": 943.0,
-      "unrealized": 1142.4,
+      "mark": 945.45,
+      "unrealized": 1656.9,
       "stop": 927.5925
+    },
+    {
+      "key": "MIS:INFY",
+      "book": "intraday",
+      "symbol": "INFY",
+      "exchange": "BSE",
+      "qty": 162,
+      "avg": 1208.07,
+      "mark": 1207.35,
+      "unrealized": -116.64,
+      "stop": 1195.1143475311433
+    },
+    {
+      "key": "CNC:AUROPHARMA",
+      "book": "longterm",
+      "symbol": "AUROPHARMA",
+      "exchange": "NSE",
+      "qty": 8,
+      "avg": 1896.47,
+      "mark": 1895.9,
+      "unrealized": -4.56,
+      "stop": null
+    },
+    {
+      "key": "CNC:MCX",
+      "book": "longterm",
+      "symbol": "MCX",
+      "exchange": "NSE",
+      "qty": 2,
+      "avg": 4061.12,
+      "mark": 4059.9,
+      "unrealized": -2.44,
+      "stop": null
+    },
+    {
+      "key": "CNC:ICICIBANK",
+      "book": "longterm",
+      "symbol": "ICICIBANK",
+      "exchange": "BSE",
+      "qty": 9,
+      "avg": 1652.49,
+      "mark": 1651.5,
+      "unrealized": -8.91,
+      "stop": null
+    },
+    {
+      "key": "CNC:PHOENIXLTD",
+      "book": "longterm",
+      "symbol": "PHOENIXLTD",
+      "exchange": "BSE",
+      "qty": 6,
+      "avg": 2222.33,
+      "mark": 2221.0,
+      "unrealized": -7.98,
+      "stop": null
+    },
+    {
+      "key": "CNC:HAL",
+      "book": "longterm",
+      "symbol": "HAL",
+      "exchange": "BSE",
+      "qty": 2,
+      "avg": 5465.28,
+      "mark": 5462.0,
+      "unrealized": -6.56,
+      "stop": null
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY LONG 162 INFY @ 1207.35 on BSE stop 1195.11 target 1244.06 (ORB long (OR 1188.00-1209.50, vol x3.7))",
+    "LT SELL 1 LAURUSLABS @ 2637.90 on NSE (rebalance trim) net +69",
+    "LT SELL 18 KOTAKBANK @ 526.25 on NSE (rebalance trim) net +118",
+    "LT SELL 2 PVRINOX @ 1687.10 on NSE (rebalance trim) net +15",
+    "LT SELL 6 SONACOMS @ 978.60 on NSE (rebalance trim) net +92",
+    "LT SELL 9 INDHOTEL @ 903.80 on NSE (rebalance trim) net +9",
+    "LT SELL 51 PNB @ 149.87 on NSE (rebalance trim) net +158",
+    "LT SELL 6 KALYANKJIL @ 708.60 on NSE (rebalance trim) net +123",
+    "LT SELL 9 DLF @ 792.45 on NSE (rebalance trim) net -10",
+    "LT SELL 18 ETERNAL @ 378.45 on BSE (rebalance trim) net +65",
+    "LT BUY 8 AUROPHARMA @ 1895.90 on NSE (target INR 16,329)",
+    "LT BUY 2 MCX @ 4059.90 on NSE (target INR 10,355)",
+    "LT BUY 9 ICICIBANK @ 1651.50 on BSE (target INR 15,162)",
+    "LT BUY 6 PHOENIXLTD @ 2221.00 on BSE (target INR 13,784)",
+    "LT BUY 2 HAL @ 5462.00 on BSE (target INR 15,002)"
+  ]
 }

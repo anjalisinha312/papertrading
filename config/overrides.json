@@ -20,12 +20,11 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Realty": -0.2,
-    "Auto": -0.1
+    "Realty": -0.1
   },
-  "risk_multiplier": 0.9,
+  "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
   "intraday_bias": 0.0,
-  "note": "RBI surprised with a 50bp hike to 6.00% on Dec 4; market shrugged it off (Nifty ~25,699) but FIIs turned sellers Thu-Fri. Fed decision Wed Dec 9 and India CPI Dec 12: mild caution, lean away from realty/auto.",
-  "expires": "2026-12-07"
+  "note": "US tech sell-off overnight (Nasdaq -1.5%, VIX 23) and Asia opening weaker (Kospi -2%) a day before the Fed decision (Wed Dec 9); India closed strong Monday (Nifty +0.87%, IT +4.5%). Mild caution; trade with the intraday index direction.",
+  "expires": "2026-12-08"
 }

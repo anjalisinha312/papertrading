@@ -20,7 +20,7 @@
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
    "intraday_share_pct": 58.0,
-   "risk_level_pct": 115.0
+   "risk_level_pct": 98.0
   }
  ],
  "equity_curve": [
@@ -1306,19 +1306,22 @@
    "note": "Breadth: 66.5% of tracked stocks above 50-DMA, A/D 126/89, 31 near 52-week highs."
   },
   {
-   "note": "Global cue (US + Asia last session): -0.61%."
+   "note": "Global cue (US + Asia last session): -0.58%."
   },
   {
    "note": "Leading sectors (relative strength): Media, Banks, Realty. Lagging: CapitalGoods, ETF-Gold, ETF-Silver."
   },
   {
-   "note": "Brent crude: 89.57 (-5.51% 5d)."
+   "note": "Brent crude: 89.61 (-5.46% 5d)."
   },
   {
    "note": "USD/INR: 92.71 (+0.48% 5d)."
   },
   {
    "note": "US 10Y yield: 5.0 (+1.65% 5d)."
+  },
+  {
+   "note": "Override note: US tech sell-off overnight (Nasdaq -1.5%, VIX 23) and Asia opening weaker (Kospi -2%) a day before the Fed decision (Wed Dec 9); India closed strong Monday (Nifty +0.87%, IT +4.5%). Mild caution; trade with the intraday index direction."
   }
  ]
 }

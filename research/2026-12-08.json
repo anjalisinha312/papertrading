@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:00:11+05:30",
+  "generated_at": "2026-12-08T08:38:35+05:30",
   "regime": {
     "label": "strong_risk_on",
     "score": 5.54,
@@ -17,8 +17,8 @@
     "vix_5d_chg_pct": -7.4,
     "realized_vol_20d": 17.0
   },
-  "global_cue_pct": -0.61,
-  "market_news_sentiment": 0.16,
+  "global_cue_pct": -0.58,
+  "market_news_sentiment": 0.147,
   "breadth": {
     "stocks": 215,
     "pct_above_50dma": 66.5,
@@ -218,19 +218,19 @@
     },
     "^N225": {
       "name": "Nikkei 225",
-      "last": 59268.93,
+      "last": 59357.21,
       "date": "2026-12-08",
-      "chg_1d": -0.59,
-      "chg_5d": -1.8,
-      "chg_1m": 3.19
+      "chg_1d": -0.45,
+      "chg_5d": -1.65,
+      "chg_1m": 3.35
     },
     "^HSI": {
       "name": "Hang Seng",
-      "last": 22502.68,
+      "last": 22495.75,
       "date": "2026-12-08",
-      "chg_1d": 0.67,
-      "chg_5d": -1.31,
-      "chg_1m": -7.96
+      "chg_1d": 0.64,
+      "chg_5d": -1.34,
+      "chg_1m": -7.99
     },
     "^FTSE": {
       "name": "FTSE 100",
@@ -242,19 +242,19 @@
     },
     "BZ=F": {
       "name": "Brent crude",
-      "last": 89.57,
+      "last": 89.61,
       "date": "2026-12-08",
-      "chg_1d": -0.36,
-      "chg_5d": -5.51,
-      "chg_1m": -8.9
+      "chg_1d": -0.31,
+      "chg_5d": -5.46,
+      "chg_1m": -8.86
     },
     "GC=F": {
       "name": "Gold",
-      "last": 3808.8,
+      "last": 3805.7,
       "date": "2026-12-08",
-      "chg_1d": 0.63,
-      "chg_5d": 4.99,
-      "chg_1m": -6.53
+      "chg_1d": 0.55,
+      "chg_5d": 4.91,
+      "chg_1m": -6.61
     },
     "INR=X": {
       "name": "USD/INR",
@@ -323,11 +323,10 @@
   },
   "stock_news": {
     "GLENMARK": {
-      "buzz": 3,
+      "buzz": 2,
       "sentiment": 0.0,
       "headlines": [
         "Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL | EquityBulls - Howl.Link",
-        "Glenmark Pharmaceuticals Limited (NSE:GLENMARK) US Arm Launches Sucralfate Oral Suspension - Kalkine India",
         "Glenmark Settles U.S. Indirect Reseller Antitrust Claims for $6.6 Million Without Admitting Liability | EquityBulls - Howl.Link"
       ]
     },
@@ -336,13 +335,6 @@
       "sentiment": 0.0,
       "headlines": [
         "Coforge Share Price - Upstox"
-      ]
-    },
-    "KALYANKJIL": {
-      "buzz": 1,
-      "sentiment": 1.0,
-      "headlines": [
-        "Kalyan Jewellers AGM on Sep 19 to approve \u20b92.50 dividend - scanx.trade"
       ]
     },
     "TVSMOTOR": {
@@ -371,12 +363,12 @@
       ]
     },
     "UNIONBANK": {
-      "buzz": 5,
-      "sentiment": 0.2,
+      "buzz": 6,
+      "sentiment": 0.333,
       "headlines": [
         "Union Bank of India Q2FY27 results: Gross advances grow 18.53% YoY - scanx.trade",
         "Union Bank secures $200 million in AIIB funding for green projects in India - Business Standard",
-        "Union Bank of India (NSE:UNIONBANK) Sets Up USD 2.00 Billion MTN Programme - Kalkine India"
+        "Union Bank of India is Rated Strong Buy - MarketsMojo"
       ]
     },
     "ANGELONE": {
@@ -481,6 +473,13 @@
         "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com"
       ]
     },
+    "BAJAJ-AUTO": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "BAJAJ AUTO LIMITED Share Price - Live NSE: BAJAJ-AUTO Stock Price & Chart - Upstox"
+      ]
+    },
     "TITAN": {
       "buzz": 1,
       "sentiment": 0.0,
@@ -539,17 +538,38 @@
   },
   "headlines": [
     {
-      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades higher; Brent slips below $90 - CNBC TV18",
-      "published": "2026-12-08T07:54+05:30",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty up 40 pts; Fortis Health in focus - CNBC TV18",
+      "published": "2026-12-08T08:35+05:30",
       "source": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNnVNQkxyMUo5Zzh1ZXhEOUhHSUNZS3JpZG9yVzNOenBwUGUxQlpjc09sZWJtcE9SNUhDTkFseGhKZ0ZOaE04a0ZSNUg0MV9uQWpBWEFaT2ZmSDZGMThrSHR6OHJiVU9ZMDR2aXFGeTBBQ043MWZrakFTdDYzb0RwYWJYT1FWWi1ZOWxOaURUcUZCNU0tUXlrQzJEZWh0VDRUV1ZmQ3hQWFhMcWc5cGk0aU5YcEhfTUtlX1J2WWdQYl9rblZNdVg0QmhLektVQUNDT25SZDhmWU9xNy1HVk9XbUxJbElVQUxJeEc2MG5MaUd2VDhqQTZjVzdkSHc1MGJWaUZV0gGIAkFVX3lxTE14X21CTFRLTlFHN1BsbkZlREtoaGFNemhKSC11VTV0dTN0ejRVcVI2Q005M2YzdTg5aE05TkY0YzZhdjJhRV9VNGJ0QWtnZGs4WVoydGFUSS1nZzlrdU9Gc2hpREZzVW9zUFdkcGJpUDhBSlVkUk5USGkyOHg0TjU0c0J3eWVNSHBKRWMyYndVRDhqMFMxN09DX254QVNyLUFmMWNuUDFhTml2M19wM2xkT0dxUHJtR1luSEo4SU9MNTNJdElyUXljQmVKSTc3NHREYTZpcVdvNVZBVEZzbTdIV09lazB2VUNvQWdEaW1jRF9TUnZ6Y1JzOUNENUw2VVZ0bWhHRFl2UA?oc=5",
-      "score": -1.0
+      "score": 0.0
     },
     {
-      "title": "Gold vs silver: How will the US Fed decision influence precious metal prices - CNBC TV18",
+      "title": "GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak - Moneycontrol.com",
+      "published": "2026-12-08T08:23+05:30",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObHhhdEEyQ3JVM1otbGRrRmJlczgzWGR6a1F3V05tQW1oV1ZjQm1EM3g2clFkLTZHcDJZaXJuT3ZLQVUwZmdiOEdCUVMySGhtY21yX28xY0Q4dVJ2WWxFLWI5NGJIWDVCNWMwdmFhallEUUladzBqcTJFSlB5SkxlRTZ4MkxDRlZScDlIOG5WYlp3MjRVVDl1Z1dzRlEyeUlCck16RHJEZnpIeDF2cFI3VF93djFPVUdYOEk5Z0p3bDBhakhUQXRaUWwxd2NkVlFBMzFOWHhSeHFKYWNhUnFTSUhJem9vNi1vclV2NmpjQmRRb0hPanhqOGZaOFpZUWZf?oc=5",
+      "score": -0.3333333333333333
+    },
+    {
+      "title": "Stocks to watch, Dec 8: Bharat Forge, BEML, oil-sensitives, LG India, Wockhardt, Ceigall India, NBCC - Upstox",
+      "published": "2026-12-08T08:07+05:30",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNXU4bGFhV1J2dzRrOHBBYlNIR2wxdkt4aHFOMXl2NzlENllNT0Z1dmpSc0Y0LVVFMW92UjQyM2g0SmkyU0Q3cjc0TFdrR1JvVUdOR3FCbVo2endQeVhmbHVlNVRMeGlOYlpkWDRzSnUxX2doWWVGUUNWVTRCbXdBN3ExUWJIV3I5Qmo2blVCOXR1YldvdE1sQm5fcXNJbDFDYjhtMTBJOU9TMk1TcGZoUHBGbVdETXlkeXMyS1FFVXdXYldzY3RWdVhiRDA5RTRDUWxuVVlmb3VLaDBobFo5YXRRM0UyRklsRjFqek9Sdw?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stock Market LIVE: GIFT Nifty signals positive open; Asia markets extend loss; Brent below $90 - Business Standard",
+      "published": "2026-12-08T08:03+05:30",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXF0OW80eHl1VEZPeFczU1lldUJrcEF0WDZYRW9FazZETWpPNDZRdktBS3NuUkdNMW05UDhxUUM2QW5vSlB0NXJvb2g1ZHhmWE9RQ1dfT3RLbjV6SzVBZGx6Z3BuX21nVUxMdno3VTNJNzg1d0RKdGNXNWRxN204eDhwcUg2cHZEd0FYUlFGQmVyTU10UU9IQXpNYmtVVkM1eFFqWjBuemVPNEFYWWpBLTAwa1pPTlBERG1VVEI4eXRzRkFhYi11QnRRdGw0Nll6bjZ0cDNfRFZmSk5fcnfSAeMBQVVfeXFMTXg4bEVMbTBDR0EyNlVkNi16Mnk0RzZjTkhJaXV3TVBHWEJEUmYzZFVSUTYyVW9ncWJGcWpEMGQyYkZSOFhyQnpRMW1QSE5jN3dCS3F2U3J1ZGJmRlh6Zk5uWklFemxqMGRDMUowRWtfbmczanZHQzNVTmFweFhQWDdTa0Zta0twZUNPMEdDdHA2WGNVR3J0UU9obTBRekNBYm1VclZkWngtSUF5R3BMZnlvZWxZdkFQbll1REhNVTUxdmFkV2drQlVzSHJGQmcxSHlYNkhlaVlYUS1XRl9OY01rXzA?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-08 \u2014 cnbctv:bdc866c41094b:0 - TradingView",
       "published": "2026-12-08T07:43+05:30",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTdtejV3cU9GQUNVUHh3X0l6TThqaXpqMG40T20xVW9OVmtBV0dqNW51SXRCc0RfV21sZkJfMlRhMjRQWTYtQnhpQWhyNkZJYzFqSTMzdHVLb0J6X05ITWljRF8wVFBTME9QWlZPZHpPUVZ6dUNlTTBneng0dXN3LXNVX1JydDdmZlliLXR1UFp2RjBjNTF6YjR5UHl0UDRoRjhFU2FKSmUwVFRfdWZMbF9pMjJMek9Gc3E1Z1JrdUxHV1nSAcgBQVVfeXFMTXFuLXY4X2hNU2RlTFRudXkyd1BITktkX1BTOE9YZlVydnRIajhBWXJwdTBDNnBEQUtKRXdfcFZ6MDNFbFRIXzYta3RrNGpiRDZ1bl9Gdk1nT0pmeG01RlB2a0lYTE9mZjc2ZkxqUjc4eGgtX1BOcnUzb1JZMkF3UV9WZEZ2VGFQLWVHcmNGamxKcGZ2azFOMlpVNnF1WXdXek1xZ3ZZVkV5aW1aOW9xQ2JPVlIwVnRiMGFROHpvdVBoZHppZVQtOVI?oc=5",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSmR1ajdfRTN3QnNnNGhpMklMd0tROC1JaG1MQzhQdHFwLTNrMzBEZTlWblZibGJtaHhFc3FUa2xMWlpfQlRTbDBaYVJROFBKX2NDancxMHp4WFJlamRPb0VGSENzak0?oc=5",
       "score": 0.0
     },
     {
@@ -564,6 +584,13 @@
       "published": "2026-12-07T19:16+05:30",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT0I0V05oSmFxSnQ2Nml4WFBmSGdRR2VyTVA3emhCWmtsdFRFNTZVZ0tGSXdGaC1KbDFsZHVsNlVKcVYzeXFhUG1hT1FONTU3M09mVlpmeXhxYm5keXg4dWx3SEkzUjN0dDhXai13YkpMTG9KNTdzdUs1UEF6S2l0QnpyOXljMUktNXB1VDI1bzZsQ3hZYnBaUWZpVGNRd2pGczJJQ3NOOEZUTTBGSUc4bnVjeDdGWWxTaW4yLTQ4bDFVWGYyczZ1dHBfSm1OMGNLZXpLVlIxVWs5N3J1RkHSAeMBQVVfeXFMT1ZIbFY0Y0Y3eWVGbExOc2pPV1ZzS3Z3b3VGWWd1NS1JNHJpX1hkVjVtUFBqVkhudFVlVDVKdXdPajhDbTVyOE96MHR1WmJqcEdreVhEdHFPTl83cE01U3JfUk5KYndIRXBqUmJERXNCRnZCaU4wMEtsbmdPeW1vaHNGbnFZbzU4SzkxX09jRGRtdF9KLWRYbFhDRTAtVnZ1V3RNVEVTZjhnemlhR2RtRDRMTGhnY01HSkktWEM3THYySWdpbjViLS1xalA4X09RWUhjeU9QWlhkWUJnRkxBNWZxSGM?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Sensex, Nifty post best month in six years as foreign money returns - BusinessLine",
+      "published": "2026-12-07T19:13+05:30",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWG1qQ2ZacElmRlM4cGVLME5tbDBxZDNDNmZPMmRza1lNSXFtbVJ6NFhBUHJPNmFaQ24wNEFEVW1PM29vcHNkNFVCU242cGY4anhqVlBleEctMFBLcWY2WkF0dHJ0NVBsMUVrLVVNb3pPQmtlSkhaalBEcDBJd1BXMVB1OXVJU29XN2ZOYW1PMzlmaTl4b3FyVDA1WTdwelo2LTRoNDVTYlpmRXVUMkh5cGFodU5MTmJJTjRJelpGdEMybkJQeHlMV0l3WdIB0gFBVV95cUxNLXlwSUJyd3Y4X2VGRU1qclBvRUJxeDZIWG9IRzZ5SkxqSUhXMW5sd2puMzZ0QTZQclJGb0d0Y2Rwa1lldWw4R2pUd1RDR2hNOWEzMVdnb3pKRnk4ZjZBdWxkcVJkR0FoTXByLUJtWWQxSVREbGc5MUVQTUFYNjVscGt3cHVOTGlOYTE2R1pSalk3Mi1lLTVxVDdYRkJMVjIxQ2RCM2NERWFBTzNJcHpUUHN5ZTZSSFpyOHZmbk1GenhJc3UtRGZqbENtc0ViRlhrS3c?oc=5",
       "score": 0.0
     },
     {
@@ -623,13 +650,6 @@
       "score": 1.0
     },
     {
-      "title": "Sensex falls 350 pts from day's high, Nifty near 25,700: 5 key reasons behind market turning red - Moneycontrol.com",
-      "published": "2026-12-07T10:47+05:30",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNEE4QlR3SmZ0YlNZYV90aWxMcTFtQmZtNlRXZ2VpbkhyT1FfX0E5UktsWlgwWmcwVnRqYWl6a1Rwa2ZkandlNEU4bDRfbXdXOFdRNEVlVVZ3RWlRVlhEYUswTUJvM0NMTXJQMGJWaS16N2hNR0tZWFRrVlBkSDdSV2RLempJZ09faUxQdlNNcnRDMkd5WW16dmJDUFJXRFRybUFHak14MmNBcnVRWUdqaERidjB4cTlZTVFvX0F5R3V6YmhaT2wxbU1JT1NCOHhEMVAyaVVWRUhpeG9aWmFxUUFXRHFCVkEtX2FIWWdmaWUyQdIB9wFBVV95cUxOcEttSzEyWVB1dWowdVZQTkZMXzR0TjVfUUxieUUzQ0cyenVELThwVGx1a0FOYmZhXzJBbkJLc3k1LUpVNHlqNlhobWU3UVZRQ25fd2lZZXV0MEVUUjZZMkJpR0MtdXl0cWZqQ0hfai11UVotb1MySXBZUTUxSHlVT1hRdnNMejR3UjRVR1JocWhvdnpUMDFpc1F3OVdKNG1TTmRpMm8xc180R0FMdEtNSWNvbGg4ajcyYW9wcWJ1S2RlNU43c3Nzbm0wenlVa2FmZjlmS0xrUGgydmxpWE5EZ0R1TS1fdzk5RHhSdDFqeTg1Qk5Rb1ZV?oc=5",
-      "score": 0.0
-    },
-    {
       "title": "Economists see India's repo rate reaching 6.5% after RBI's jumbo hike - Business Standard",
       "published": "2026-12-07T10:28+05:30",
       "source": "Business Standard",
@@ -637,25 +657,11 @@
       "score": 0.0
     },
     {
-      "title": "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93% - HDFC Sky",
-      "published": "2026-12-07T09:56+05:30",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2xqSUJQWWFNWWJHWHc2OFc5azVObm5xdlBGYk03NVh5aEdPYnlTYzkzb2NFbzNZbXZJdGhPaHlyUThLNjBUc1I0OFdtdFBzRjBuVkZyeDR6SElZZTVHZTJISTRSN3FveVhuQ1NWMFMwMmdjdWhqaG5VMktrX0pNaGVsLWR4WHEtNXltaERQWDJvWVI3X0ctT05OajZoY3B5OEpOZHdIRVJJSndIaTRDMHVmQjZKS1BkVUhhN3ROWlJFWTdPZnBiWTJrakp2U2NMTEE?oc=5",
-      "score": 1.0
-    },
-    {
       "title": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision - bfsi.economictimes.indiatimes.com",
       "published": "2026-12-07T09:49+05:30",
       "source": "bfsi.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnc1N09VZWdLTTFDYlhvTWVtQkJQUWo3R0Vna2pVWk5IdEFCTHlpMXV0dVNVcnFiTnZaaWNnMjU3QUY1R052cm5UUkp0dE41ako0dFZOeHpoWUZlMUZ2NU9JS1djTEF2YzhCSzZuWnQzZDJiWWJGN0tDcUdRWnJTYUExM3dxa3BWczZBX0Y2cnY2cmQ1ZmNnRzdlS0RNNERZWVVLU3lkaHFsYzYyU1FnYjVkLTU2T2JaaUpHSE1YT2NiZGxhaVdua1VUdmVuWngwemJzYmgxSlh0MFBFNDhkUGlxU29LcnfSAewBQVVfeXFMT1JlVFJIb3Nsa0NCSHpqT1hFZzNfTTlCY3RPS0ZJWGtMTzhma3BWWTNiMEhwYkw4bGNMZ05xWHBGblJKckxiZWdkVk1CNTFNRzhXVlVYZzQ1T1JmN0ZJbnNqNDZFYVZiX2YxZXN4QkV6anVrY2cycjd3RDNETXhfa0xTR3JRbEJVNGlvUEdVMWFKN2Q2VnJYZEZ3Y0pfXy1lWk9hSGdNWEZLS3hiZ0dFSVZ4VUdZV3Z6SVBhdWZ3cXRCaU1HYi1BcGZEdnpQVHAyVG52NXNQeWRUSUYxYlpkRTNuYUI1bkdlRUdSOTI?oc=5",
       "score": 1.0
-    },
-    {
-      "title": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening - Kotak Neo",
-      "published": "2026-12-07T09:36+05:30",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTBtWVA3aDVuM3BEQ3QwYUpJb0dYRHJjYVFLNWM1MDFhTkRGTDFqT2tRVFgtSjc0MURuQlFabXp3V0RwOU5ieXZCY0xlUEc3MWNBanZtQkd6SmQ2Q1hfWDNGdnZXZkJvZ28yXzdhdXZoOWFqTDljODdqVExaaDB1QW5ZaE5BcmNIaXktOW1hOUVkYXBVWkE?oc=5",
-      "score": 0.0
     },
     {
       "title": "Stocks to Watch Today: Adani Ports, IOC, Zydus & More - HDFC Sky",
@@ -693,17 +699,10 @@
       "score": 0.0
     },
     {
-      "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "published": "2026-12-07T06:42+05:30",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5",
-      "score": 0.0
-    },
-    {
-      "title": "Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Green Energy,... - Moneycontrol.com",
+      "title": "Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Green Energy, Aether Industries, Corona Remedies in focus on 7 December - Moneycontrol.com",
       "published": "2026-12-07T00:47+05:30",
       "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPLUQzbHhteVJaM05nOXlXSXlpZ3lfTmtaR0g5MzFzM29OUlJBQmRyUGhQcTdlVnN6ODlVczVRVnQySVU5UGN2MXNMQkRqNmxYOERkN1M0VTd6NGlpOUlZZERUcmM2aHk2b2hrS0hyU1doeDBuNTdQdkdGN1BXOVhHX0JialRWM0gzRzRvUWhqdFR0dHZHbEc0MTVuRW81dkIydm1CRFhaLWtMSF9SaWNPTTlKVUdoRElrSEZQaVRzelVzdV9DV083enZnQnNKTzIxUVZTUHlhRzN1NWdTaERGOGZ4WHlqWmRSU2o1MHhSQjk0UjBDN0lyNzFUVkpMSVA0UG1zZXpKdGpfNXNRTDFrNmQtWW9QMHNCSWszclF3MF9vT3I2bGJUTTV1Qy1BT250VUY0YjU0cnZnUTA0c1HSAcMCQVVfeXFMT1VkOWdOdEVVUTVZOU5kcEFWUGxXV2VqOXd6c1JhVTFCd25BejJQdFg1WnVkZ3l4X0pzUWdIdWlLU29TamhVTDBON3JaVThZREwxVlJ2UmZzRDBXdF9ENk1RTW5qUG9PZHhJekMxNWNlbUlzRW1YVms2ZDFjQ0MwYXhzVEVmSGNpRnFoQWNEWkptWGdpQjA1QkdaRjVFNER2NGtNN1EyUGNYeVhzck9LUjQ2M1VZeGdzNGVuZUZ6N0ZzQ1pKaWlQOWdhNG0xRXVXMnVQN2ZWdGdCRG4xNzdBUU1haUlSUENyRHdVNjVfcXI2N0NPcUo5aWFhWjVYNWVIcWhIMndvQmpGVEFsNHBYOUhuUnRyQ3owZE4xeGt6d2JiWmJSVjM4YmtuYXpIOWRuSW1oMGJJWUNyYTlXQVVmbGVqVlk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPLUQzbHhteVJaM05nOXlXSXlpZ3lfTmtaR0g5MzFzM29OUlJBQmRyUGhQcTdlVnN6ODlVczVRVnQySVU5UGN2MXNMQkRqNmxYOERkN1M0VTd6NGlpOUlZZERUcmM2aHk2b2hrS0hyU1doeDBuNTdQdkdGN1BXOVhHX0JialRWM0gzRzRvUWhqdFR0dHZHbEc0MTVuRW81dkIydm1CRFhaLWtMSF9SaWNPTTlKVUdoRElrSEZQaVRzelVzdV9DV083enZnQnNKTzIxUVZTUHlhRzN1NWdTaERGOGZ4WHlqWmRSU2o1MHhSQjk0UjBDN0lyNzFUVkpMSVA0UG1zZXpKdGpfNXNRTDFrNmQtWW9QMHNCSWszclF3MF9vT3I2bGJUTTV1Qy1BT250VUY0YjU0cnZnUTA0c1E?oc=5",
       "score": 0.0
     },
     {
@@ -718,9 +717,9 @@
     "Regime: strong risk on (Nifty 25921.2, 20-EMA 25332.92, 50-EMA 24550.74, 200-SMA 24003.89).",
     "India VIX 14.96 (-7.4% over 5 days).",
     "Breadth: 66.5% of tracked stocks above 50-DMA, A/D 126/89, 31 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.61%.",
+    "Global cue (US + Asia last session): -0.58%.",
     "Leading sectors (relative strength): Media, Banks, Realty. Lagging: CapitalGoods, ETF-Gold, ETF-Silver.",
-    "Brent crude: 89.57 (-5.51% 5d).",
+    "Brent crude: 89.61 (-5.46% 5d).",
     "USD/INR: 92.71 (+0.48% 5d).",
     "US 10Y yield: 5.0 (+1.65% 5d)."
   ]

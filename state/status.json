@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-08T12:10:01+05:30",
-  "equity": 513321.75,
-  "cash": 118058.62,
-  "pnl_total": 13321.75,
+  "time": "2026-12-08T12:15:01+05:30",
+  "equity": 514365.26,
+  "cash": 161238.14,
+  "pnl_total": 14365.26,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2748.0,
-      "unrealized": 1007.85,
+      "mark": 2745.5,
+      "unrealized": 995.35,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 518.7,
-      "unrealized": 42.08,
+      "mark": 519.6,
+      "unrealized": 73.58,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1690.9,
-      "unrealized": 140.7,
+      "mark": 1691.7,
+      "unrealized": 145.5,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 972.75,
-      "unrealized": 189.75,
+      "mark": 973.65,
+      "unrealized": 201.45,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 900.8,
-      "unrealized": 38.74,
+      "mark": 901.9,
+      "unrealized": 59.64,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 150.36,
-      "unrealized": 401.57,
+      "mark": 150.56,
+      "unrealized": 420.37,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 708.7,
-      "unrealized": 324.66,
+      "mark": 707.3,
+      "unrealized": 306.46,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 800.9,
-      "unrealized": 221.3,
+      "mark": 803.25,
+      "unrealized": 268.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12841.0,
-      "unrealized": 52.03,
+      "mark": 12848.0,
+      "unrealized": 59.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 379.4,
-      "unrealized": 253.11,
+      "mark": 380.0,
+      "unrealized": 276.51,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1908.2,
-      "unrealized": 93.84,
+      "mark": 1910.9,
+      "unrealized": 115.44,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4106.0,
-      "unrealized": 89.76,
+      "mark": 4111.0,
+      "unrealized": 99.76,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1664.7,
-      "unrealized": 109.89,
+      "mark": 1665.0,
+      "unrealized": 112.59,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2234.1,
-      "unrealized": 70.62,
+      "mark": 2237.9,
+      "unrealized": 93.42,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5500.5,
-      "unrealized": 70.44,
+      "mark": 5532.5,
+      "unrealized": 134.44,
       "stop": null
     },
     {
@@ -177,20 +177,9 @@
       "exchange": "BSE",
       "qty": 158,
       "avg": 1763.81,
-      "mark": 1763.4,
-      "unrealized": -64.78,
+      "mark": 1766.0,
+      "unrealized": 346.02,
       "stop": 1751.2928508270318
-    },
-    {
-      "key": "MIS:AXISBANK",
-      "book": "intraday",
-      "symbol": "AXISBANK",
-      "exchange": "BSE",
-      "qty": 155,
-      "avg": 1445.77,
-      "mark": 1436.8,
-      "unrealized": -1390.35,
-      "stop": 1436.1994000000002
     },
     {
       "key": "MIS:ETERNAL",
@@ -199,8 +188,8 @@
       "exchange": "BSE",
       "qty": 577,
       "avg": 377.68,
-      "mark": 379.4,
-      "unrealized": 992.44,
+      "mark": 380.0,
+      "unrealized": 1338.64,
       "stop": 375.17539999999997
     },
     {
@@ -210,10 +199,12 @@
       "exchange": "BSE",
       "qty": 50,
       "avg": 4985.19,
-      "mark": 4986.5,
-      "unrealized": 65.5,
+      "mark": 4992.1,
+      "unrealized": 345.5,
       "stop": 4952.2378
     }
   ],
-  "events": []
+  "events": [
+    "EXIT AXISBANK stop @ 1436.20 net -1680"
+  ]
 }

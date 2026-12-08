@@ -1,16 +1,16 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-08 10:15",
+   "as_of": "2026-12-08 10:20",
    "start_capital": 500000.0,
-   "equity": 516344.1,
-   "profit_total": 16344.1,
-   "profit_total_pct": 3.269,
-   "profit_today": 635.83,
-   "profit_month": 16344.1,
+   "equity": 517308.82,
+   "profit_total": 17308.82,
+   "profit_total_pct": 3.462,
+   "profit_today": 1600.55,
+   "profit_month": 17308.82,
    "cash": 119895.99,
-   "invested_longterm": 202121.69,
-   "unrealized": 2036.27,
+   "invested_longterm": 202161.71,
+   "unrealized": 3000.99,
    "realized": 14712.43,
    "holdings": 19,
    "trades_closed": 25,
@@ -45,8 +45,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-08T10:15",
-   "equity": 516344.1,
+   "date": "2026-12-08T10:20",
+   "equity": 517308.82,
    "point": "latest"
   }
  ],
@@ -58,10 +58,10 @@
    "exchange": "BSE",
    "qty": 333,
    "avg_price": 924.65,
-   "price_now": 920.45,
-   "value": 306509.85,
-   "gain": -1398.6,
-   "gain_pct": -0.45
+   "price_now": 921.45,
+   "value": 306842.85,
+   "gain": -1065.6,
+   "gain_pct": -0.35
   },
   {
    "symbol": "CHOLAFIN",
@@ -70,10 +70,10 @@
    "exchange": "BSE",
    "qty": 158,
    "avg_price": 1763.81,
-   "price_now": 1765.2,
-   "value": 278901.6,
-   "gain": 219.62,
-   "gain_pct": 0.08
+   "price_now": 1765.6,
+   "value": 278964.8,
+   "gain": 282.82,
+   "gain_pct": 0.1
   },
   {
    "symbol": "AXISBANK",
@@ -82,10 +82,10 @@
    "exchange": "BSE",
    "qty": 155,
    "avg_price": 1445.77,
-   "price_now": 1449.5,
-   "value": 224672.5,
-   "gain": 578.15,
-   "gain_pct": 0.26
+   "price_now": 1451.0,
+   "value": 224905.0,
+   "gain": 810.65,
+   "gain_pct": 0.36
   },
   {
    "symbol": "SBIN",
@@ -94,10 +94,10 @@
    "exchange": "BSE",
    "qty": 148,
    "avg_price": 1138.93,
-   "price_now": 1132.7,
-   "value": 167639.6,
-   "gain": -922.04,
-   "gain_pct": -0.55
+   "price_now": 1134.7,
+   "value": 167935.6,
+   "gain": -626.04,
+   "gain_pct": -0.37
   },
   {
    "symbol": "KOTAKBANK",
@@ -106,10 +106,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 524.4,
-   "value": 18354.0,
-   "gain": 241.58,
-   "gain_pct": 1.33
+   "price_now": 524.0,
+   "value": 18340.0,
+   "gain": 227.58,
+   "gain_pct": 1.26
   },
   {
    "symbol": "INDHOTEL",
@@ -118,10 +118,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 902.5,
-   "value": 17147.5,
-   "gain": 71.04,
-   "gain_pct": 0.42
+   "price_now": 903.5,
+   "value": 17166.5,
+   "gain": 90.04,
+   "gain_pct": 0.53
   },
   {
    "symbol": "DLF",
@@ -130,10 +130,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 799.95,
-   "value": 15999.0,
-   "gain": 202.3,
-   "gain_pct": 1.28
+   "price_now": 802.0,
+   "value": 16040.0,
+   "gain": 243.3,
+   "gain_pct": 1.54
   },
   {
    "symbol": "AUROPHARMA",
@@ -142,10 +142,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1906.9,
-   "value": 15255.2,
-   "gain": 83.44,
-   "gain_pct": 0.55
+   "price_now": 1910.1,
+   "value": 15280.8,
+   "gain": 109.04,
+   "gain_pct": 0.72
   },
   {
    "symbol": "ICICIBANK",
@@ -154,10 +154,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1673.8,
-   "value": 15064.2,
-   "gain": 191.79,
-   "gain_pct": 1.29
+   "price_now": 1676.3,
+   "value": 15086.7,
+   "gain": 214.29,
+   "gain_pct": 1.44
   },
   {
    "symbol": "ETERNAL",
@@ -166,10 +166,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 377.65,
-   "value": 14728.35,
-   "gain": 184.86,
-   "gain_pct": 1.27
+   "price_now": 378.75,
+   "value": 14771.25,
+   "gain": 227.76,
+   "gain_pct": 1.57
   },
   {
    "symbol": "PNB",
@@ -178,10 +178,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 152.31,
-   "value": 14317.14,
-   "gain": 584.87,
-   "gain_pct": 4.26
+   "price_now": 152.04,
+   "value": 14291.76,
+   "gain": 559.49,
+   "gain_pct": 4.07
   },
   {
    "symbol": "LAURUSLABS",
@@ -190,10 +190,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2764.7,
-   "value": 13823.5,
-   "gain": 1091.35,
-   "gain_pct": 8.57
+   "price_now": 2766.6,
+   "value": 13833.0,
+   "gain": 1100.85,
+   "gain_pct": 8.65
   },
   {
    "symbol": "PHOENIXLTD",
@@ -202,10 +202,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2248.0,
-   "value": 13488.0,
-   "gain": 154.02,
-   "gain_pct": 1.16
+   "price_now": 2246.9,
+   "value": 13481.4,
+   "gain": 147.42,
+   "gain_pct": 1.11
   },
   {
    "symbol": "DIVISLAB",
@@ -214,10 +214,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12979.0,
-   "value": 12979.0,
-   "gain": 190.03,
-   "gain_pct": 1.49
+   "price_now": 12969.0,
+   "value": 12969.0,
+   "gain": 180.03,
+   "gain_pct": 1.41
   },
   {
    "symbol": "SONACOMS",
@@ -226,10 +226,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 984.75,
-   "value": 12801.75,
-   "gain": 345.75,
-   "gain_pct": 2.78
+   "price_now": 980.55,
+   "value": 12747.15,
+   "gain": 291.15,
+   "gain_pct": 2.34
   },
   {
    "symbol": "HAL",
@@ -238,10 +238,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5414.0,
-   "value": 10828.0,
-   "gain": -102.56,
-   "gain_pct": -0.94
+   "price_now": 5415.0,
+   "value": 10830.0,
+   "gain": -100.56,
+   "gain_pct": -0.92
   },
   {
    "symbol": "PVRINOX",
@@ -250,10 +250,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1699.1,
-   "value": 10194.6,
-   "gain": 189.9,
-   "gain_pct": 1.9
+   "price_now": 1702.8,
+   "value": 10216.8,
+   "gain": 212.1,
+   "gain_pct": 2.12
   },
   {
    "symbol": "KALYANKJIL",
@@ -262,10 +262,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 690.65,
-   "value": 8978.45,
-   "gain": 90.01,
-   "gain_pct": 1.01
+   "price_now": 689.15,
+   "value": 8958.95,
+   "gain": 70.51,
+   "gain_pct": 0.79
   },
   {
    "symbol": "MCX",
@@ -274,10 +274,10 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 4081.5,
-   "value": 8163.0,
-   "gain": 40.76,
-   "gain_pct": 0.5
+   "price_now": 4074.2,
+   "value": 8148.4,
+   "gain": 26.16,
+   "gain_pct": 0.32
   }
  ],
  "orders": [

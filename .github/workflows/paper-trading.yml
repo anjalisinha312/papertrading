@@ -76,12 +76,20 @@ jobs:
           # Scheduled runs also loop as a session: only the newest pending run survives in the
           # concurrency group, so whichever run starts next must cover the rest of the day.
           elif [ "$COMMAND" = "session" ] || [ "$EVENT" = "schedule" ]; then
+            # Times are IST (the runner clock is UTC). A scheduled run that GitHub starts outside
+            # 08:00-15:40 IST ticks once and exits: looping from, say, 05:00 would use up the 6-hour
+            # job limit before the close and block the queue (Dec 8 2026).
+            hhmm=$(TZ=Asia/Kolkata date +%H%M)
+            if [ "$EVENT" = "schedule" ] && { [ "$hhmm" -lt 0800 ] || [ "$hhmm" -gt 1540 ]; }; then
+              python -m papertrader auto
+              exit 0
+            fi
             end=$(( $(date +%s) + 350 * 60 ))
             while :; do
-              python -m papertrader auto || echo "::warning::agent run failed at $(date '+%H:%M')"
-              scripts/commit_state.sh || echo "::warning::state push failed at $(date '+%H:%M')"
+              python -m papertrader auto || echo "::warning::agent run failed at $(TZ=Asia/Kolkata date '+%H:%M')"
+              scripts/commit_state.sh || echo "::warning::state push failed at $(TZ=Asia/Kolkata date '+%H:%M')"
               now=$(date +%s)
-              if [ "$now" -ge "$end" ] || [ "$(date +%H%M)" -ge 1605 ] || [ "$(date +%u)" -ge 6 ]; then
+              if [ "$now" -ge "$end" ] || [ "$(TZ=Asia/Kolkata date +%H%M)" -ge 1605 ] || [ "$(TZ=Asia/Kolkata date +%u)" -ge 6 ]; then
                 break
               fi
               sleep $(( 300 - now % 300 ))

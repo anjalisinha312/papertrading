@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-09T10:35:01+05:30",
-  "equity": 507567.93,
-  "cash": 51786.28,
-  "pnl_total": 7567.93,
+  "time": "2026-12-09T10:40:00+05:30",
+  "equity": 507102.78,
+  "cash": 92366.34,
+  "pnl_total": 7102.78,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2697.0,
-      "unrealized": 752.85,
+      "mark": 2690.4,
+      "unrealized": 719.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 514.4,
-      "unrealized": -108.42,
+      "mark": 514.2,
+      "unrealized": -115.42,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1680.1,
-      "unrealized": 75.9,
+      "mark": 1675.6,
+      "unrealized": 48.9,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 978.3,
-      "unrealized": 261.9,
+      "mark": 977.7,
+      "unrealized": 254.1,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 926.5,
-      "unrealized": 527.04,
+      "mark": 926.4,
+      "unrealized": 525.14,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 152.57,
-      "unrealized": 609.31,
+      "mark": 152.47,
+      "unrealized": 599.91,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 705.35,
-      "unrealized": 281.11,
+      "mark": 705.55,
+      "unrealized": 283.71,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 789.7,
-      "unrealized": -2.7,
+      "mark": 790.55,
+      "unrealized": 14.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12641.0,
-      "unrealized": -147.97,
+      "mark": 12658.0,
+      "unrealized": -130.97,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 401.05,
-      "unrealized": 1097.46,
+      "mark": 402.0,
+      "unrealized": 1134.51,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1895.9,
-      "unrealized": -4.56,
+      "mark": 1898.2,
+      "unrealized": 13.84,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4098.3,
-      "unrealized": 74.36,
+      "mark": 4099.0,
+      "unrealized": 75.76,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1671.3,
-      "unrealized": 169.29,
+      "mark": 1668.8,
+      "unrealized": 146.79,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2231.2,
-      "unrealized": 53.22,
+      "mark": 2235.2,
+      "unrealized": 77.22,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5520.0,
-      "unrealized": 109.44,
+      "mark": 5520.5,
+      "unrealized": 110.44,
       "stop": null
     },
     {
@@ -188,20 +188,9 @@
       "exchange": "BSE",
       "qty": 2318,
       "avg": 153.29,
-      "mark": 152.57,
-      "unrealized": -1668.96,
+      "mark": 152.47,
+      "unrealized": -1900.76,
       "stop": 152.27749999999997
-    },
-    {
-      "key": "MIS:CDSL",
-      "book": "intraday",
-      "symbol": "CDSL",
-      "exchange": "NSE",
-      "qty": 145,
-      "avg": 1452.14,
-      "mark": 1443.5,
-      "unrealized": -1252.8,
-      "stop": 1442.5869394034212
     },
     {
       "key": "MIS:BAJAJ-AUTO",
@@ -210,10 +199,12 @@
       "exchange": "NSE",
       "qty": -12,
       "avg": 10194.94,
-      "mark": 10206.0,
-      "unrealized": -132.72,
+      "mark": 10203.0,
+      "unrealized": -96.72,
       "stop": 10259.188
     }
   ],
-  "events": []
+  "events": [
+    "EXIT CDSL stop @ 1442.59 net -1570"
+  ]
 }

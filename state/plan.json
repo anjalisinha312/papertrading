@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "regime": "strong_risk_on",
-  "regime_score": 5.54,
+  "regime_score": 6.3,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
   "risk_multiplier": 0.98,
@@ -9,9 +9,9 @@
   "intraday_edge_scale": 1.0,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0267,
-    "longterm": 0.0049,
-    "tilt_to_longterm": -0.109
+    "intraday": 0.0108,
+    "longterm": 0.0064,
+    "tilt_to_longterm": -0.022
   },
   "intraday_params": {
     "mode": "orb",
@@ -25,16 +25,42 @@
     "min_risk_pct": 0.006,
     "max_risk_pct": 0.02
   },
-  "tuning": null,
+  "tuning": {
+    "adopted": false,
+    "candidate": {
+      "mode": "orb",
+      "orb_minutes": 15,
+      "volume_mult": 2.0,
+      "target_r": 3.0,
+      "stop_atr": 1.5,
+      "min_risk_pct": 0.006,
+      "exit_mode": "fixed"
+    },
+    "candidate_test": {
+      "net": 8857.621280321364,
+      "trades": 56,
+      "win_rate": 0.42857142857142855,
+      "profit_factor": 1.3276294759550087,
+      "avg": 158.1718085771672
+    },
+    "current_test": {
+      "net": 8857.621280321364,
+      "trades": 56,
+      "win_rate": 0.42857142857142855,
+      "profit_factor": 1.3276294759550087,
+      "avg": 158.1718085771672
+    },
+    "reason": null
+  },
   "notes": [
     "Regime: strong risk on (Nifty 25921.2, 20-EMA 25332.92, 50-EMA 24550.74, 200-SMA 24003.89).",
     "India VIX 14.96 (-7.4% over 5 days).",
-    "Breadth: 66.5% of tracked stocks above 50-DMA, A/D 126/89, 31 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.58%.",
-    "Leading sectors (relative strength): Media, Banks, Realty. Lagging: CapitalGoods, ETF-Gold, ETF-Silver.",
-    "Brent crude: 89.61 (-5.46% 5d).",
-    "USD/INR: 92.71 (+0.48% 5d).",
-    "US 10Y yield: 5.0 (+1.65% 5d).",
-    "Override note: US tech sell-off overnight (Nasdaq -1.5%, VIX 23) and Asia opening weaker (Kospi -2%) a day before the Fed decision (Wed Dec 9); India closed strong Monday (Nifty +0.87%, IT +4.5%). Mild caution; trade with the intraday index direction."
+    "Breadth: 68.4% of tracked stocks above 50-DMA, A/D 144/70, 30 near 52-week highs.",
+    "Global cue (US + Asia last session): +0.38%.",
+    "Leading sectors (relative strength): Media, Banks, Healthcare. Lagging: CapitalGoods, ETF-Gold, ETF-Silver.",
+    "Brent crude: 90.56 (-4.46% 5d).",
+    "USD/INR: 92.73 (+0.50% 5d).",
+    "US 10Y yield: 5.0 (-0.99% 5d).",
+    "Override note: US Fed decision tonight (a 25bp hike ~95% priced in); FIIs sold ~Rs10,230 Cr cash on Dec 8 (DIIs bought ~Rs14,879 Cr) and Nifty closed flat at ~25,935. US rebounded overnight (Nasdaq +0.8%). Mild caution, light underweight on banks."
   ]
 }

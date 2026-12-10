@@ -123,7 +123,46 @@ def build(home: Path) -> dict:
     }]
     notes = [{"note": n} for n in plan.get("notes", [])]
     return {"summary": summary, "equity_curve": curve, "holdings": holdings, "orders": order_rows,
-            "closed_trades": closed, "research": notes}
+            "closed_trades": closed, "research": notes,
+            "daily_pnl": daily_pnl(eq_rows, trades, start, later_deposits, today, equity, prev_close)}
+
+
+def daily_pnl(eq_rows: list[dict], trades: list[dict], start: float, later_deposits, today: str,
+              equity: float, prev_close: float) -> list[dict]:
+    """One row per trading day, newest first: profit or loss that day (deposits excluded),
+    split into intraday (realized, net of charges) and long-term (everything else: realized,
+    change in unrealized, buy charges)."""
+    per_day: dict[str, dict] = {}
+    for t in trades:
+        d = per_day.setdefault(t["exit_ts"][:10], {"n": 0, "wins": 0, "intraday": 0.0})
+        d["n"] += 1
+        d["wins"] += _num(t["net_pnl"]) > 0
+        if t["book"] == "intraday":
+            d["intraday"] += _num(t["net_pnl"])
+    out = []
+    prev_eq, prev_id, prev_ch = start, 0.0, 0.0
+    for r in eq_rows:
+        eq = _num(r["equity"]) + later_deposits(r["date"])
+        id_r, ch = _num(r["intraday_realized"]), _num(r["charges_paid"])
+        t = per_day.get(r["date"], {"n": 0, "wins": 0})
+        # long-term is the rest of the day's change, so the two parts always add up to the day's total
+        out.append({"date": r["date"], "status": "closed", "profit": round(eq - prev_eq, 2),
+                    "profit_pct": round(100 * (eq / prev_eq - 1), 2) if prev_eq else 0.0,
+                    "intraday": round(id_r - prev_id, 2), "longterm": round(eq - prev_eq - (id_r - prev_id), 2),
+                    "charges": round(ch - prev_ch, 2), "trades": t["n"], "wins": t["wins"],
+                    "equity": round(eq, 2), "profit_total": round(eq - start, 2)})
+        prev_eq, prev_id, prev_ch = eq, id_r, ch
+    if today and (not eq_rows or eq_rows[-1]["date"] < today):
+        # market still open: today so far, from the latest snapshot
+        t = per_day.get(today, {"n": 0, "wins": 0, "intraday": 0.0})
+        p = equity - prev_close
+        out.append({"date": today, "status": "so far", "profit": round(p, 2),
+                    "profit_pct": round(100 * p / prev_close, 2) if prev_close else 0.0,
+                    "intraday": round(t["intraday"], 2), "longterm": round(p - t["intraday"], 2),
+                    "charges": None, "trades": t["n"], "wins": t["wins"],
+                    "equity": round(equity, 2), "profit_total": round(equity - start, 2)})
+    out.reverse()
+    return out
 
 
 if __name__ == "__main__":

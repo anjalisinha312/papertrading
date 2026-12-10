@@ -2010,5 +2010,85 @@
   {
    "note": "Override note: Fed hiked 25bp to 4.00-4.25% overnight and signalled two more hikes in 2027; US indices recovered to flat. Nifty +0.11% on Dec 9 (IT, PSU banks up; realty -1.5%). Brent ~$91 on Hormuz risk. Mild caution."
   }
+ ],
+ "daily_pnl": [
+  {
+   "date": "2026-12-10",
+   "status": "closed",
+   "profit": 2367.38,
+   "profit_pct": 0.46,
+   "intraday": 3226.32,
+   "longterm": -858.94,
+   "charges": 335.79,
+   "trades": 2,
+   "wins": 1,
+   "equity": 516543.52,
+   "profit_total": 16543.52
+  },
+  {
+   "date": "2026-12-09",
+   "status": "closed",
+   "profit": 5988.82,
+   "profit_pct": 1.18,
+   "intraday": 4725.03,
+   "longterm": 1263.79,
+   "charges": 657.27,
+   "trades": 4,
+   "wins": 1,
+   "equity": 514176.14,
+   "profit_total": 14176.14
+  },
+  {
+   "date": "2026-12-08",
+   "status": "closed",
+   "profit": -7520.95,
+   "profit_pct": -1.46,
+   "intraday": -8281.5,
+   "longterm": 760.55,
+   "charges": 1466.58,
+   "trades": 10,
+   "wins": 1,
+   "equity": 508187.32,
+   "profit_total": 8187.32
+  },
+  {
+   "date": "2026-12-07",
+   "status": "closed",
+   "profit": 9265.72,
+   "profit_pct": 1.83,
+   "intraday": 8496.12,
+   "longterm": 769.6,
+   "charges": 879.93,
+   "trades": 14,
+   "wins": 12,
+   "equity": 515708.27,
+   "profit_total": 15708.27
+  },
+  {
+   "date": "2026-12-04",
+   "status": "closed",
+   "profit": 6878.42,
+   "profit_pct": 1.38,
+   "intraday": 5282.02,
+   "longterm": 1596.4,
+   "charges": 688.18,
+   "trades": 5,
+   "wins": 5,
+   "equity": 506442.55,
+   "profit_total": 6442.55
+  },
+  {
+   "date": "2026-12-03",
+   "status": "closed",
+   "profit": -435.87,
+   "profit_pct": -0.09,
+   "intraday": -412.84,
+   "longterm": -23.03,
+   "charges": 168.08,
+   "trades": 2,
+   "wins": 0,
+   "equity": 499564.13,
+   "profit_total": -435.87
+  }
  ]
 }

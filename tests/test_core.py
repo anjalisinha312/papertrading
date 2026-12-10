@@ -200,3 +200,36 @@ def test_raising_capital_adds_a_deposit(tmp_path):
     assert PaperBroker(paths, s2).cash == 500000.0      # applied once, not on every load
     s3 = copy.deepcopy(s); s3["account"]["initial_capital"] = 50000.0
     assert PaperBroker(paths, s3).cash == 500000.0      # lowering it never withdraws
+
+
+def test_dashboard_daily_pnl_excludes_deposits(tmp_path):
+    import csv
+    import json
+    import sys
+    sys.path.insert(0, "tools")
+    import dashboard_export as DE
+    (tmp_path / "state").mkdir()
+    (tmp_path / "journal").mkdir()
+    (tmp_path / "state/portfolio.json").write_text(json.dumps(
+        {"initial_capital": 500000, "deposits": [{"date": "2026-12-04", "amount": 400000}]}))
+    (tmp_path / "state/status.json").write_text(json.dumps(
+        {"time": "2026-12-07T11:00:00+05:30", "equity": 510000, "cash": 0, "positions": []}))
+    cols = ["date", "equity", "cash", "intraday_realized", "longterm_realized", "longterm_value",
+            "charges_paid", "open_positions", "longterm_total"]
+    with open(tmp_path / "journal/equity.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        w.writerow(["2026-12-03", 99000, 0, -500, 0, 0, 100, 0, -500])
+        w.writerow(["2026-12-04", 506000, 0, 4500, 0, 0, 300, 0, 1500])
+    with open(tmp_path / "journal/trades.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["exit_ts", "book", "symbol", "direction", "qty", "entry_ts", "entry_exchange", "entry_price",
+                    "exit_exchange", "exit_price", "gross_pnl", "charges", "net_pnl", "return_pct", "reason"])
+        w.writerow(["2026-12-07T10:00:00+05:30", "intraday", "X", "LONG", 1, "", "NSE", 1, "NSE", 2, 0, 0, 3000, 1, "t"])
+    rows = DE.build(tmp_path)["daily_pnl"]
+    assert [r["date"] for r in rows] == ["2026-12-07", "2026-12-04", "2026-12-03"]
+    today, dec4, dec3 = rows
+    assert dec3["profit"] == -1000          # 99,000 + 400,000 later deposit vs 500,000 start
+    assert dec4["profit"] == 7000           # the 400,000 deposit is not profit
+    assert dec4["intraday"] == 5000 and dec4["intraday"] + dec4["longterm"] == dec4["profit"]
+    assert today["status"] == "so far" and today["profit"] == 4000 and today["intraday"] == 3000

@@ -1,16 +1,16 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-11 13:40",
+   "as_of": "2026-12-11 13:45",
    "start_capital": 500000.0,
-   "equity": 516332.78,
-   "profit_total": 16332.78,
-   "profit_total_pct": 3.267,
-   "profit_today": -210.74,
-   "profit_month": 16332.78,
+   "equity": 516168.54,
+   "profit_total": 16168.54,
+   "profit_total_pct": 3.234,
+   "profit_today": -374.98,
+   "profit_month": 16168.54,
    "cash": 261368.19,
-   "invested_longterm": 202322.39,
-   "unrealized": 4875.09,
+   "invested_longterm": 202360.65,
+   "unrealized": 4710.85,
    "realized": 11734.68,
    "holdings": 16,
    "trades_closed": 38,
@@ -60,8 +60,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-11T13:40",
-   "equity": 516332.78,
+   "date": "2026-12-11T13:45",
+   "equity": 516168.54,
    "point": "latest"
   }
  ],
@@ -73,10 +73,10 @@
    "exchange": "NSE",
    "qty": 75,
    "avg_price": 3435.13,
-   "price_now": 3450.0,
-   "value": 258750.0,
-   "gain": 1115.25,
-   "gain_pct": 0.43
+   "price_now": 3447.3,
+   "value": 258547.5,
+   "gain": 912.75,
+   "gain_pct": 0.35
   },
   {
    "symbol": "KOTAKBANK",
@@ -85,10 +85,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 518.7,
-   "value": 18154.5,
-   "gain": 42.08,
-   "gain_pct": 0.23
+   "price_now": 518.85,
+   "value": 18159.75,
+   "gain": 47.33,
+   "gain_pct": 0.26
   },
   {
    "symbol": "INDHOTEL",
@@ -97,22 +97,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 915.15,
-   "value": 17387.85,
-   "gain": 311.39,
-   "gain_pct": 1.82
-  },
-  {
-   "symbol": "ETERNAL",
-   "book": "Long-term",
-   "sector": "Consumer",
-   "exchange": "NSE",
-   "qty": 39,
-   "avg_price": 372.91,
-   "price_now": 407.3,
-   "value": 15884.7,
-   "gain": 1341.21,
-   "gain_pct": 9.22
+   "price_now": 915.25,
+   "value": 17389.75,
+   "gain": 313.29,
+   "gain_pct": 1.83
   },
   {
    "symbol": "DLF",
@@ -121,10 +109,22 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 792.2,
-   "value": 15844.0,
-   "gain": 47.3,
-   "gain_pct": 0.3
+   "price_now": 794.5,
+   "value": 15890.0,
+   "gain": 93.3,
+   "gain_pct": 0.59
+  },
+  {
+   "symbol": "ETERNAL",
+   "book": "Long-term",
+   "sector": "Consumer",
+   "exchange": "NSE",
+   "qty": 39,
+   "avg_price": 372.91,
+   "price_now": 407.35,
+   "value": 15886.65,
+   "gain": 1343.16,
+   "gain_pct": 9.24
   },
   {
    "symbol": "AUROPHARMA",
@@ -133,10 +133,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1904.4,
-   "value": 15235.2,
-   "gain": 63.44,
-   "gain_pct": 0.42
+   "price_now": 1902.5,
+   "value": 15220.0,
+   "gain": 48.24,
+   "gain_pct": 0.32
   },
   {
    "symbol": "ICICIBANK",
@@ -145,10 +145,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1675.0,
-   "value": 15075.0,
-   "gain": 202.59,
-   "gain_pct": 1.36
+   "price_now": 1676.0,
+   "value": 15084.0,
+   "gain": 211.59,
+   "gain_pct": 1.42
   },
   {
    "symbol": "PNB",
@@ -157,10 +157,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 149.81,
-   "value": 14082.14,
-   "gain": 349.87,
-   "gain_pct": 2.55
+   "price_now": 149.6,
+   "value": 14062.4,
+   "gain": 330.13,
+   "gain_pct": 2.4
   },
   {
    "symbol": "PHOENIXLTD",
@@ -169,9 +169,9 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2284.2,
-   "value": 13705.2,
-   "gain": 371.22,
+   "price_now": 2284.0,
+   "value": 13704.0,
+   "gain": 370.02,
    "gain_pct": 2.78
   },
   {
@@ -181,10 +181,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2724.2,
-   "value": 13621.0,
-   "gain": 888.85,
-   "gain_pct": 6.98
+   "price_now": 2725.4,
+   "value": 13627.0,
+   "gain": 894.85,
+   "gain_pct": 7.03
   },
   {
    "symbol": "SONACOMS",
@@ -193,10 +193,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 975.95,
-   "value": 12687.35,
-   "gain": 231.35,
-   "gain_pct": 1.86
+   "price_now": 975.0,
+   "value": 12675.0,
+   "gain": 219.0,
+   "gain_pct": 1.76
   },
   {
    "symbol": "DIVISLAB",
@@ -205,10 +205,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12656.0,
-   "value": 12656.0,
-   "gain": -132.97,
-   "gain_pct": -1.04
+   "price_now": 12660.0,
+   "value": 12660.0,
+   "gain": -128.97,
+   "gain_pct": -1.01
   },
   {
    "symbol": "HAL",
@@ -217,10 +217,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5495.5,
-   "value": 10991.0,
-   "gain": 60.44,
-   "gain_pct": 0.55
+   "price_now": 5494.5,
+   "value": 10989.0,
+   "gain": 58.44,
+   "gain_pct": 0.53
   },
   {
    "symbol": "PVRINOX",
@@ -229,10 +229,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1646.1,
-   "value": 9876.6,
-   "gain": -128.1,
-   "gain_pct": -1.28
+   "price_now": 1648.9,
+   "value": 9893.4,
+   "gain": -111.3,
+   "gain_pct": -1.11
   },
   {
    "symbol": "KALYANKJIL",
@@ -241,10 +241,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 686.45,
-   "value": 8923.85,
-   "gain": 35.41,
-   "gain_pct": 0.4
+   "price_now": 686.5,
+   "value": 8924.5,
+   "gain": 36.06,
+   "gain_pct": 0.41
   },
   {
    "symbol": "MCX",
@@ -253,10 +253,10 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 4099.0,
-   "value": 8198.0,
-   "gain": 75.76,
-   "gain_pct": 0.93
+   "price_now": 4097.6,
+   "value": 8195.2,
+   "gain": 72.96,
+   "gain_pct": 0.9
   }
  ],
  "orders": [
@@ -2087,15 +2087,15 @@
   {
    "date": "2026-12-11",
    "status": "so far",
-   "profit": -210.74,
-   "profit_pct": -0.04,
+   "profit": -374.98,
+   "profit_pct": -0.07,
    "intraday": -1938.37,
-   "longterm": 1727.63,
+   "longterm": 1563.39,
    "charges": null,
    "trades": 1,
    "wins": 0,
-   "equity": 516332.78,
-   "profit_total": 16332.78
+   "equity": 516168.54,
+   "profit_total": 16168.54
   },
   {
    "date": "2026-12-10",

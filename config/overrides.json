@@ -20,11 +20,13 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
+    "IT": -0.2,
+    "Metals": -0.1,
     "Realty": -0.1
   },
-  "risk_multiplier": 0.9,
+  "risk_multiplier": 0.7,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.0,
-  "note": "Fed hiked 25bp to 4.00-4.25% overnight and signalled two more hikes in 2027; US indices recovered to flat. Nifty +0.11% on Dec 9 (IT, PSU banks up; realty -1.5%). Brent ~$91 on Hormuz risk. Mild caution.",
-  "expires": "2026-12-10"
+  "intraday_bias": -0.2,
+  "note": "Risk-off: US stocks fell ~3% on Dec 10 (Dow -1,587, Nasdaq -3%, VIX 26) on sticky CPI, a hawkish Fed and AI-funding worries; Nifty already fell 0.94% on Dec 10. Expect a weak open; lean short, cut size, underweight IT/metals/realty. India CPI due Dec 14 (Oct was 6.09%).",
+  "expires": "2026-12-11"
 }

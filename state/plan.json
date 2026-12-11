@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "regime": "strong_risk_on",
-  "regime_score": 6.3,
+  "regime_score": 4.91,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.52,
-  "intraday_bias": 0.6,
+  "risk_multiplier": 0.4,
+  "intraday_bias": 0.4,
   "intraday_edge_scale": 0.5,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0199,
-    "longterm": 0.0088,
-    "tilt_to_longterm": -0.055
+    "intraday": 0.026,
+    "longterm": 0.0071,
+    "tilt_to_longterm": -0.095
   },
   "intraday_params": {
     "mode": "orb",
@@ -32,35 +32,35 @@
       "orb_minutes": 15,
       "volume_mult": 1.5,
       "target_r": 3.0,
-      "stop_atr": 1.5,
+      "stop_atr": 2.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": -7181.879579434661,
-      "trades": 112,
-      "win_rate": 0.375,
-      "profit_factor": 0.8812070140503506,
-      "avg": -64.12392481638089
+      "net": -8873.138445095161,
+      "trades": 107,
+      "win_rate": 0.40186915887850466,
+      "profit_factor": 0.8256208387275573,
+      "avg": -82.92652752425384
     },
     "current_test": {
-      "net": -4681.333436779999,
-      "trades": 68,
-      "win_rate": 0.3382352941176471,
-      "profit_factor": 0.8777283166171814,
-      "avg": -68.84313877617646
+      "net": -7733.006815154425,
+      "trades": 67,
+      "win_rate": 0.3283582089552239,
+      "profit_factor": 0.7971093922820284,
+      "avg": -115.41801216648395
     },
     "reason": null
   },
   "notes": [
-    "Regime: strong risk on (Nifty 25935.35, 20-EMA 25390.29, 50-EMA 24605.03, 200-SMA 24004.53).",
-    "India VIX 14.43 (-8.5% over 5 days).",
-    "Breadth: 71.6% of tracked stocks above 50-DMA, A/D 130/82, 33 near 52-week highs.",
-    "Global cue (US + Asia last session): +0.14%.",
-    "Leading sectors (relative strength): Media, Banks, Healthcare. Lagging: Power, ETF-Gold, ETF-Silver.",
-    "Brent crude: 87.85 (-7.85% 5d).",
-    "USD/INR: 92.43 (-0.60% 5d).",
-    "US 10Y yield: 4.94 (-2.74% 5d).",
-    "Override note: Fed hiked 25bp to 4.00-4.25% overnight and signalled two more hikes in 2027; US indices recovered to flat. Nifty +0.11% on Dec 9 (IT, PSU banks up; realty -1.5%). Brent ~$91 on Hormuz risk. Mild caution."
+    "Regime: strong risk on (Nifty 25963.35, 20-EMA 25444.87, 50-EMA 24658.29, 200-SMA 24006.99).",
+    "India VIX 14.45 (-10.2% over 5 days).",
+    "Breadth: 69.8% of tracked stocks above 50-DMA, A/D 91/121, 36 near 52-week highs.",
+    "Global cue (US + Asia last session): -2.13%.",
+    "Leading sectors (relative strength): Media, Healthcare, Banks. Lagging: Power, ETF-Gold, ETF-Silver.",
+    "Brent crude: 89.15 (-4.08% 5d).",
+    "USD/INR: 92.66 (+0.44% 5d).",
+    "US 10Y yield: 4.93 (-2.90% 5d).",
+    "Override note: Risk-off: US stocks fell ~3% on Dec 10 (Dow -1,587, Nasdaq -3%, VIX 26) on sticky CPI, a hawkish Fed and AI-funding worries; Nifty already fell 0.94% on Dec 10. Expect a weak open; lean short, cut size, underweight IT/metals/realty. India CPI due Dec 14 (Oct was 6.09%)."
   ]
 }

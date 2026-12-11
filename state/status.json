@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-11T09:35:01+05:30",
-  "equity": 516264.33,
-  "cash": 211750.71,
-  "pnl_total": 16264.33,
+  "time": "2026-12-11T09:40:00+05:30",
+  "equity": 514882.51,
+  "cash": 261368.19,
+  "pnl_total": 14882.51,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2738.1,
-      "unrealized": 958.35,
+      "mark": 2737.7,
+      "unrealized": 956.35,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 508.15,
-      "unrealized": -327.17,
+      "mark": 509.3,
+      "unrealized": -286.92,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1682.8,
-      "unrealized": 92.1,
+      "mark": 1686.4,
+      "unrealized": 113.7,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 981.25,
-      "unrealized": 300.25,
+      "mark": 979.2,
+      "unrealized": 273.6,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 917.7,
-      "unrealized": 359.84,
+      "mark": 918.25,
+      "unrealized": 370.29,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 150.07,
-      "unrealized": 374.31,
+      "mark": 150.23,
+      "unrealized": 389.35,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 679.5,
-      "unrealized": -54.94,
+      "mark": 677.85,
+      "unrealized": -76.39,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 787.75,
-      "unrealized": -41.7,
+      "mark": 786.5,
+      "unrealized": -66.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12814.0,
-      "unrealized": 25.03,
+      "mark": 12756.0,
+      "unrealized": -32.97,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 403.3,
-      "unrealized": 1185.21,
+      "mark": 403.4,
+      "unrealized": 1189.11,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1890.5,
-      "unrealized": -47.76,
+      "mark": 1891.0,
+      "unrealized": -43.76,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4011.0,
-      "unrealized": -100.24,
+      "mark": 4006.5,
+      "unrealized": -109.24,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1649.6,
-      "unrealized": -26.01,
+      "mark": 1650.0,
+      "unrealized": -22.41,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2272.9,
-      "unrealized": 303.42,
+      "mark": 2269.1,
+      "unrealized": 280.62,
       "stop": null
     },
     {
@@ -166,20 +166,9 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5496.5,
-      "unrealized": 62.44,
+      "mark": 5494.0,
+      "unrealized": 57.44,
       "stop": null
-    },
-    {
-      "key": "MIS:BHARATFORG",
-      "book": "intraday",
-      "symbol": "BHARATFORG",
-      "exchange": "NSE",
-      "qty": 135,
-      "avg": 1907.97,
-      "mark": 1907.4,
-      "unrealized": -76.95,
-      "stop": 1895.9556
     },
     {
       "key": "MIS:M&M",
@@ -188,13 +177,12 @@
       "exchange": "NSE",
       "qty": 75,
       "avg": 3435.13,
-      "mark": 3434.1,
-      "unrealized": -77.25,
+      "mark": 3440.9,
+      "unrealized": 432.75,
       "stop": 3413.4954
     }
   ],
   "events": [
-    "ENTRY LONG 135 BHARATFORG @ 1907.40 on NSE stop 1895.96 target 1941.73 (ORB long (OR 1877.40-1903.00, vol x4.4))",
-    "ENTRY LONG 75 M&M @ 3434.10 on NSE stop 3413.50 target 3495.91 (ORB long (OR 3368.80-3430.90, vol x3.9))"
+    "EXIT BHARATFORG stop (live) @ 1895.20 net -1938"
   ]
 }

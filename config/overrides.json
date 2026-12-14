@@ -17,16 +17,18 @@
     "note": "RBI policy on Friday: trim risk",
     "expires": "2026-12-31"
   },
-  "avoid": [],
+  "avoid": [
+    "VEDL",
+    "BHEL"
+  ],
   "add_symbols": [],
   "sector_tilt": {
-    "IT": -0.2,
     "Metals": -0.1,
     "Realty": -0.1
   },
-  "risk_multiplier": 0.7,
+  "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.2,
-  "note": "Risk-off: US stocks fell ~3% on Dec 10 (Dow -1,587, Nasdaq -3%, VIX 26) on sticky CPI, a hawkish Fed and AI-funding worries; Nifty already fell 0.94% on Dec 10. Expect a weak open; lean short, cut size, underweight IT/metals/realty. India CPI due Dec 14 (Oct was 6.09%).",
-  "expires": "2026-12-11"
+  "intraday_bias": 0.0,
+  "note": "Nifty rebounded +0.8% on Dec 11 to 25,922 (FII -444 Cr, DII +1,272 Cr); US mixed Friday (Nasdaq +1.1% on chips, Dow -0.3%), Brent down ~6% to ~$85. GIFT Nifty ~26,087 suggests a flat-to-positive open below the 26,000-26,100 resistance; India Nov CPI/WPI due today, so keep size slightly trimmed and stay neutral.",
+  "expires": "2026-12-14"
 }

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-15T09:40:00+05:30",
-  "equity": 524711.15,
-  "cash": 282189.38,
-  "pnl_total": 24711.15,
+  "time": "2026-12-15T09:45:01+05:30",
+  "equity": 524973.18,
+  "cash": 228857.26,
+  "pnl_total": 24973.18,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2766.9,
-      "unrealized": 1102.35,
+      "mark": 2771.5,
+      "unrealized": 1125.35,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 520.0,
-      "unrealized": 87.58,
+      "mark": 519.0,
+      "unrealized": 52.58,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1691.5,
-      "unrealized": 144.3,
+      "mark": 1688.0,
+      "unrealized": 123.3,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 999.25,
-      "unrealized": 534.25,
+      "mark": 996.9,
+      "unrealized": 503.7,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 914.3,
-      "unrealized": 295.24,
+      "mark": 912.65,
+      "unrealized": 263.89,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 145.84,
-      "unrealized": -23.31,
+      "mark": 145.95,
+      "unrealized": -12.97,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 695.15,
-      "unrealized": 148.51,
+      "mark": 692.35,
+      "unrealized": 112.11,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 794.85,
-      "unrealized": 100.3,
+      "mark": 793.85,
+      "unrealized": 80.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12861.0,
-      "unrealized": 72.03,
+      "mark": 12855.0,
+      "unrealized": 66.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 408.55,
-      "unrealized": 1389.96,
+      "mark": 406.85,
+      "unrealized": 1323.66,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1911.0,
-      "unrealized": 116.24,
+      "mark": 1907.6,
+      "unrealized": 89.04,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4070.4,
-      "unrealized": 18.56,
+      "mark": 4053.3,
+      "unrealized": -15.64,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1675.1,
-      "unrealized": 203.49,
+      "mark": 1672.4,
+      "unrealized": 179.19,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5453.0,
-      "unrealized": -24.56,
+      "mark": 5421.5,
+      "unrealized": -87.56,
       "stop": null
     },
     {
@@ -177,12 +177,23 @@
       "exchange": "BSE",
       "qty": -47,
       "avg": 4088.15,
-      "mark": 4070.4,
-      "unrealized": 834.25,
+      "mark": 4053.3,
+      "unrealized": 1637.95,
       "stop": 4126.122099668422
+    },
+    {
+      "key": "MIS:ADANIENT",
+      "book": "intraday",
+      "symbol": "ADANIENT",
+      "exchange": "NSE",
+      "qty": -108,
+      "avg": 2464.46,
+      "mark": 2465.2,
+      "unrealized": -79.92,
+      "stop": 2480.8723266589227
     }
   ],
   "events": [
-    "ENTRY SHORT 47 MCX @ 4090.60 on BSE stop 4126.12 target 4019.56 (ORB short (OR 4078.00-4159.80, vol x2.4))"
+    "ENTRY SHORT 108 ADANIENT @ 2465.20 on NSE stop 2480.87 target 2433.86 (ORB short (OR 2468.10-2489.00, vol x2.4))"
   ]
 }

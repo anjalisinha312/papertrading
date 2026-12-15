@@ -17,18 +17,17 @@
     "note": "RBI policy on Friday: trim risk",
     "expires": "2026-12-31"
   },
-  "avoid": [
-    "VEDL",
-    "BHEL"
-  ],
+  "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
+    "IT": -0.2,
+    "Banks": -0.1,
     "Metals": -0.1,
-    "Realty": -0.1
+    "Pharma": 0.1
   },
-  "risk_multiplier": 0.85,
+  "risk_multiplier": 0.75,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.0,
-  "note": "Nifty rebounded +0.8% on Dec 11 to 25,922 (FII -444 Cr, DII +1,272 Cr); US mixed Friday (Nasdaq +1.1% on chips, Dow -0.3%), Brent down ~6% to ~$85. GIFT Nifty ~26,087 suggests a flat-to-positive open below the 26,000-26,100 resistance; India Nov CPI/WPI due today, so keep size slightly trimmed and stay neutral.",
-  "expires": "2026-12-14"
+  "intraday_bias": -0.2,
+  "note": "US fell ~1.1-1.2% on Dec 14 (chip index -3%, AI-funding and Fed-hike worries) after an early rally faded; Nifty ended flat at 25,932 with PSU banks -2.6% and pharma/realty firm. India Nov CPI 6.17% (above 6% but below the 6.3% estimate), WPI eased to 11.92%. Expect a soft open: trim size, lean short, underweight IT/banks/metals, slight pharma tilt.",
+  "expires": "2026-12-15"
 }

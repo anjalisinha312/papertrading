@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "regime": "strong_risk_on",
-  "regime_score": 5.55,
+  "regime_score": 5.2,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.43,
-  "intraday_bias": 0.4,
+  "risk_multiplier": 0.4,
+  "intraday_bias": 0.35,
   "intraday_edge_scale": 0.5,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0368,
-    "longterm": 0.0092,
-    "tilt_to_longterm": -0.138
+    "intraday": 0.0454,
+    "longterm": 0.0108,
+    "tilt_to_longterm": -0.15
   },
   "intraday_params": {
     "mode": "orb",
     "orb_minutes": 15,
     "volume_mult": 1.5,
-    "target_r": 2.0,
+    "target_r": 3.0,
     "stop_atr": 2.5,
     "exit_mode": "fixed",
     "trail_atr": 1.5,
@@ -31,36 +31,36 @@
       "mode": "orb",
       "orb_minutes": 15,
       "volume_mult": 1.5,
-      "target_r": 2.0,
+      "target_r": 3.0,
       "stop_atr": 2.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": -10257.06501171336,
-      "trades": 103,
-      "win_rate": 0.4174757281553398,
-      "profit_factor": 0.7920776266830107,
-      "avg": -99.58315545352775
+      "net": -1307.2747246180165,
+      "trades": 97,
+      "win_rate": 0.44329896907216493,
+      "profit_factor": 0.9701832029201752,
+      "avg": -13.477059016680583
     },
     "current_test": {
-      "net": -10410.850175547323,
-      "trades": 103,
-      "win_rate": 0.3592233009708738,
-      "profit_factor": 0.8198178571863346,
-      "avg": -101.07621529657595
+      "net": -5706.935948076476,
+      "trades": 97,
+      "win_rate": 0.44329896907216493,
+      "profit_factor": 0.8698341305718473,
+      "avg": -58.83439121728326
     },
     "reason": null
   },
   "notes": [
-    "Regime: strong risk on (Nifty 25921.8, 20-EMA 25513.95, 50-EMA 24747.84, 200-SMA 24008.15).",
-    "India VIX 14.85 (-1.4% over 5 days).",
-    "Breadth: 67.0% of tracked stocks above 50-DMA, A/D 116/98, 32 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.50%.",
-    "Leading sectors (relative strength): Healthcare, Banks, Realty. Lagging: Metals, ETF-Gold, ETF-Silver.",
-    "Brent crude: 84.13 (-6.41% 5d).",
-    "USD/INR: 92.17 (-0.60% 5d).",
-    "US 10Y yield: 4.86 (-2.90% 5d).",
-    "Override note: US fell ~1.1-1.2% on Dec 14 (chip index -3%, AI-funding and Fed-hike worries) after an early rally faded; Nifty ended flat at 25,932 with PSU banks -2.6% and pharma/realty firm. India Nov CPI 6.17% (above 6% but below the 6.3% estimate), WPI eased to 11.92%. Expect a soft open: trim size, lean short, underweight IT/banks/metals, slight pharma tilt."
+    "Regime: strong risk on (Nifty 25931.5, 20-EMA 25553.72, 50-EMA 24794.26, 200-SMA 24008.71).",
+    "India VIX 14.97 (0.1% over 5 days).",
+    "Breadth: 66.5% of tracked stocks above 50-DMA, A/D 88/127, 32 near 52-week highs.",
+    "Global cue (US + Asia last session): -1.07%.",
+    "Leading sectors (relative strength): Healthcare, Pharma, IT. Lagging: Metals, ETF-Gold, ETF-Silver.",
+    "Brent crude: 81.72 (-9.95% 5d).",
+    "USD/INR: 92.18 (-0.59% 5d).",
+    "US 10Y yield: 4.84 (-3.30% 5d).",
+    "Override note: US fell again on Dec 15 (Dow -1.6% to 47,714, S&P -1.3%) on a hot core PPI; Jan Fed hike odds ~83%. Nifty slipped 0.12% to 25,901 after failing at 26,000 despite the India-US interim trade deal (FII +1,068 Cr, DII -2,476 Cr). Expect a weak open: trim size, lean short, underweight banks/energy/metals, slight pharma (trade-deal) tilt."
   ]
 }

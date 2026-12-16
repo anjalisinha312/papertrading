@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-16T09:35:01+05:30",
-  "equity": 529321.17,
-  "cash": 325424.21,
-  "pnl_total": 29321.17,
+  "time": "2026-12-16T09:40:00+05:30",
+  "equity": 528330.71,
+  "cash": 214359.18,
+  "pnl_total": 28330.71,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2828.0,
-      "unrealized": 1407.85,
+      "mark": 2830.0,
+      "unrealized": 1417.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 516.15,
-      "unrealized": -47.17,
+      "mark": 514.85,
+      "unrealized": -92.67,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1724.0,
-      "unrealized": 339.3,
+      "mark": 1711.2,
+      "unrealized": 262.5,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 983.35,
-      "unrealized": 327.55,
+      "mark": 982.0,
+      "unrealized": 310.0,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 914.75,
-      "unrealized": 303.79,
+      "mark": 914.15,
+      "unrealized": 292.39,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 144.94,
-      "unrealized": -107.91,
+      "mark": 144.34,
+      "unrealized": -164.31,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 707.15,
-      "unrealized": 304.51,
+      "mark": 704.7,
+      "unrealized": 272.66,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 809.5,
-      "unrealized": 393.3,
+      "mark": 805.15,
+      "unrealized": 306.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12932.0,
-      "unrealized": 143.03,
+      "mark": 12919.0,
+      "unrealized": 130.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 413.3,
-      "unrealized": 1575.21,
+      "mark": 412.8,
+      "unrealized": 1555.71,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1915.3,
-      "unrealized": 150.64,
+      "mark": 1912.3,
+      "unrealized": 126.64,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3953.7,
-      "unrealized": -214.84,
+      "mark": 3951.2,
+      "unrealized": -219.84,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1650.1,
-      "unrealized": -21.51,
+      "mark": 1645.7,
+      "unrealized": -61.11,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2330.2,
-      "unrealized": 647.22,
+      "mark": 2316.1,
+      "unrealized": 562.62,
       "stop": null
     },
     {
@@ -166,10 +166,47 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5532.0,
-      "unrealized": 133.44,
+      "mark": 5520.5,
+      "unrealized": 110.44,
       "stop": null
+    },
+    {
+      "key": "MIS:PNB",
+      "book": "intraday",
+      "symbol": "PNB",
+      "exchange": "NSE",
+      "qty": -1761,
+      "avg": 144.31,
+      "mark": 144.34,
+      "unrealized": -52.83,
+      "stop": 145.25121807479604
+    },
+    {
+      "key": "MIS:HCLTECH",
+      "book": "intraday",
+      "symbol": "HCLTECH",
+      "exchange": "BSE",
+      "qty": -98,
+      "avg": 1494.3,
+      "mark": 1495.2,
+      "unrealized": -88.2,
+      "stop": 1511.3146070143223
+    },
+    {
+      "key": "MIS:TVSMOTOR",
+      "book": "intraday",
+      "symbol": "TVSMOTOR",
+      "exchange": "BSE",
+      "qty": -35,
+      "avg": 4388.37,
+      "mark": 4391.0,
+      "unrealized": -92.05,
+      "stop": 4435.257267710428
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY SHORT 1761 PNB @ 144.35 on NSE stop 145.25 target 141.65 (ORB short (OR 144.40-145.80, vol x4.8))",
+    "ENTRY SHORT 98 HCLTECH @ 1495.20 on BSE stop 1511.31 target 1446.86 (ORB short (OR 1487.00-1511.40, vol x2.5))",
+    "ENTRY SHORT 35 TVSMOTOR @ 4391.00 on BSE stop 4435.26 target 4258.23 (ORB short (OR 4373.70-4428.50, vol x1.6))"
+  ]
 }

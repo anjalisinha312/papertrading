@@ -20,14 +20,14 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "IT": -0.2,
     "Banks": -0.1,
+    "Energy": -0.1,
     "Metals": -0.1,
     "Pharma": 0.1
   },
-  "risk_multiplier": 0.75,
+  "risk_multiplier": 0.7,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.2,
-  "note": "US fell ~1.1-1.2% on Dec 14 (chip index -3%, AI-funding and Fed-hike worries) after an early rally faded; Nifty ended flat at 25,932 with PSU banks -2.6% and pharma/realty firm. India Nov CPI 6.17% (above 6% but below the 6.3% estimate), WPI eased to 11.92%. Expect a soft open: trim size, lean short, underweight IT/banks/metals, slight pharma tilt.",
-  "expires": "2026-12-15"
+  "intraday_bias": -0.25,
+  "note": "US fell again on Dec 15 (Dow -1.6% to 47,714, S&P -1.3%) on a hot core PPI; Jan Fed hike odds ~83%. Nifty slipped 0.12% to 25,901 after failing at 26,000 despite the India-US interim trade deal (FII +1,068 Cr, DII -2,476 Cr). Expect a weak open: trim size, lean short, underweight banks/energy/metals, slight pharma (trade-deal) tilt.",
+  "expires": "2026-12-16"
 }

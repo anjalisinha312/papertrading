@@ -1,16 +1,16 @@
 # Paper trading dashboard
 
-_Updated 2026-12-16 15:30 IST_
+_Updated 2026-12-17 15:30 IST_
 
-- Starting capital: ₹500,000 · Equity: **₹533,508** (+6.70%)
-- Max drawdown: -80.09% · Total charges: ₹6,071
+- Starting capital: ₹500,000 · Equity: **₹531,685** (+6.34%)
+- Max drawdown: -80.09% · Total charges: ₹7,076
 - Open positions: 15
 
 ## Monthly results
 
 | Month | Start equity | End equity | Return % | Intraday net ₹ | Long-term realized ₹ | Trades | Win % |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 500,000 | 533,508 | +6.70 | +30,740 | +638 | 51 | 61 |
+| 2026-12 | 500,000 | 531,685 | +6.34 | +26,847 | +638 | 58 | 57 |
 
 ## Equity curve (EOD)
 
@@ -26,5 +26,6 @@ _Updated 2026-12-16 15:30 IST_
 | 2026-12-14 | 523,507 | 320,698 | 202,809 | 15 |
 | 2026-12-15 | 529,108 | 325,424 | 203,683 | 15 |
 | 2026-12-16 | 533,508 | 332,579 | 200,930 | 15 |
+| 2026-12-17 | 531,685 | 328,686 | 202,999 | 15 |
 
 Daily reports: `reports/daily/`, research notes: `research/`, journals: `journal/`.

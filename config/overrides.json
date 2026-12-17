@@ -21,13 +21,12 @@
   "add_symbols": [],
   "sector_tilt": {
     "Banks": -0.1,
-    "Energy": -0.1,
     "Metals": -0.1,
     "Pharma": 0.1
   },
-  "risk_multiplier": 0.7,
+  "risk_multiplier": 0.8,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.25,
-  "note": "US fell again on Dec 15 (Dow -1.6% to 47,714, S&P -1.3%) on a hot core PPI; Jan Fed hike odds ~83%. Nifty slipped 0.12% to 25,901 after failing at 26,000 despite the India-US interim trade deal (FII +1,068 Cr, DII -2,476 Cr). Expect a weak open: trim size, lean short, underweight banks/energy/metals, slight pharma (trade-deal) tilt.",
-  "expires": "2026-12-16"
+  "intraday_bias": -0.1,
+  "note": "Nifty fell 0.9% to ~25,667 on Dec 16 (IT -2.8%, Bank -1.3%), breaking below 25,700; US rebounded overnight (S&P +1.2%, Nasdaq +1.5%, chips +6%) so a firmer open is possible. Mixed cues: modestly trimmed size, slight short lean, underweight banks/metals, slight pharma tilt.",
+  "expires": "2026-12-17"
 }

@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-17 15:10",
+   "as_of": "2026-12-17 15:15",
    "start_capital": 500000.0,
-   "equity": 532479.13,
-   "profit_total": 32479.13,
-   "profit_total_pct": 6.496,
-   "profit_today": -1029.22,
-   "profit_month": 32479.13,
-   "cash": 123633.62,
-   "invested_longterm": 202733.51,
-   "unrealized": 8725.57,
-   "realized": 24265.49,
-   "holdings": 19,
-   "trades_closed": 54,
-   "win_rate_pct": 57.4,
-   "charges_paid": 6800.96,
+   "equity": 531523.15,
+   "profit_total": 31523.15,
+   "profit_total_pct": 6.305,
+   "profit_today": -1985.2,
+   "profit_month": 31523.15,
+   "cash": 328685.6,
+   "invested_longterm": 202837.55,
+   "unrealized": 4275.0,
+   "realized": 27484.49,
+   "holdings": 15,
+   "trades_closed": 58,
+   "win_rate_pct": 56.9,
+   "charges_paid": 7075.8,
    "max_drawdown_pct": -1.46,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -80,36 +80,12 @@
    "point": "close"
   },
   {
-   "date": "2026-12-17T15:10",
-   "equity": 532479.13,
+   "date": "2026-12-17T15:15",
+   "equity": 531523.15,
    "point": "latest"
   }
  ],
  "holdings": [
-  {
-   "symbol": "BANKINDIA",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "NSE",
-   "qty": 1696,
-   "avg_price": 166.57,
-   "price_now": 165.3,
-   "value": 280348.8,
-   "gain": -2153.92,
-   "gain_pct": -0.76
-  },
-  {
-   "symbol": "BIOCON",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 518,
-   "avg_price": 423.75,
-   "price_now": 430.2,
-   "value": 222843.6,
-   "gain": 3341.1,
-   "gain_pct": 1.52
-  },
   {
    "symbol": "KOTAKBANK",
    "book": "Long-term",
@@ -117,10 +93,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 518.85,
-   "value": 18159.75,
-   "gain": 47.33,
-   "gain_pct": 0.26
+   "price_now": 519.25,
+   "value": 18173.75,
+   "gain": 61.33,
+   "gain_pct": 0.34
   },
   {
    "symbol": "INDHOTEL",
@@ -129,10 +105,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 887.05,
-   "value": 16853.95,
-   "gain": -222.51,
-   "gain_pct": -1.3
+   "price_now": 887.9,
+   "value": 16870.1,
+   "gain": -206.36,
+   "gain_pct": -1.21
   },
   {
    "symbol": "DLF",
@@ -141,10 +117,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 807.1,
-   "value": 16142.0,
-   "gain": 345.3,
-   "gain_pct": 2.19
+   "price_now": 807.25,
+   "value": 16145.0,
+   "gain": 348.3,
+   "gain_pct": 2.2
   },
   {
    "symbol": "ETERNAL",
@@ -153,10 +129,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 410.5,
-   "value": 16009.5,
-   "gain": 1466.01,
-   "gain_pct": 10.08
+   "price_now": 411.05,
+   "value": 16030.95,
+   "gain": 1487.46,
+   "gain_pct": 10.23
   },
   {
    "symbol": "AUROPHARMA",
@@ -165,10 +141,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1917.3,
-   "value": 15338.4,
-   "gain": 166.64,
-   "gain_pct": 1.1
+   "price_now": 1917.0,
+   "value": 15336.0,
+   "gain": 164.24,
+   "gain_pct": 1.08
   },
   {
    "symbol": "ICICIBANK",
@@ -177,10 +153,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1654.4,
-   "value": 14889.6,
-   "gain": 17.19,
-   "gain_pct": 0.12
+   "price_now": 1655.7,
+   "value": 14901.3,
+   "gain": 28.89,
+   "gain_pct": 0.19
   },
   {
    "symbol": "PHOENIXLTD",
@@ -189,10 +165,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2311.7,
-   "value": 13870.2,
-   "gain": 536.22,
-   "gain_pct": 4.02
+   "price_now": 2311.8,
+   "value": 13870.8,
+   "gain": 536.82,
+   "gain_pct": 4.03
   },
   {
    "symbol": "LAURUSLABS",
@@ -201,10 +177,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2732.1,
-   "value": 13660.5,
-   "gain": 928.35,
-   "gain_pct": 7.29
+   "price_now": 2732.6,
+   "value": 13663.0,
+   "gain": 930.85,
+   "gain_pct": 7.31
   },
   {
    "symbol": "PNB",
@@ -213,10 +189,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 144.14,
-   "value": 13549.16,
-   "gain": -183.11,
-   "gain_pct": -1.33
+   "price_now": 144.3,
+   "value": 13564.2,
+   "gain": -168.07,
+   "gain_pct": -1.22
   },
   {
    "symbol": "SONACOMS",
@@ -225,10 +201,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 996.9,
-   "value": 12959.7,
-   "gain": 503.7,
-   "gain_pct": 4.04
+   "price_now": 997.05,
+   "value": 12961.65,
+   "gain": 505.65,
+   "gain_pct": 4.06
   },
   {
    "symbol": "DIVISLAB",
@@ -237,10 +213,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12747.0,
-   "value": 12747.0,
-   "gain": -41.97,
-   "gain_pct": -0.33
+   "price_now": 12750.0,
+   "value": 12750.0,
+   "gain": -38.97,
+   "gain_pct": -0.3
   },
   {
    "symbol": "HAL",
@@ -249,10 +225,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5412.0,
-   "value": 10824.0,
-   "gain": -106.56,
-   "gain_pct": -0.97
+   "price_now": 5420.0,
+   "value": 10840.0,
+   "gain": -90.56,
+   "gain_pct": -0.83
   },
   {
    "symbol": "PVRINOX",
@@ -261,10 +237,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1740.1,
-   "value": 10440.6,
-   "gain": 435.9,
-   "gain_pct": 4.36
+   "price_now": 1739.8,
+   "value": 10438.8,
+   "gain": 434.1,
+   "gain_pct": 4.34
   },
   {
    "symbol": "KALYANKJIL",
@@ -273,10 +249,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 707.15,
-   "value": 9192.95,
-   "gain": 304.51,
-   "gain_pct": 3.43
+   "price_now": 708.0,
+   "value": 9204.0,
+   "gain": 315.56,
+   "gain_pct": 3.55
   },
   {
    "symbol": "MCX",
@@ -285,37 +261,65 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 4048.1,
-   "value": 8096.2,
-   "gain": -26.04,
-   "gain_pct": -0.32
-  },
-  {
-   "symbol": "SHRIRAMFIN",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": -146,
-   "avg_price": 873.68,
-   "price_now": 872.55,
-   "value": -127392.3,
-   "gain": 164.98,
-   "gain_pct": 0.13
-  },
-  {
-   "symbol": "BSE",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "NSE",
-   "qty": -95,
-   "avg_price": 3981.31,
-   "price_now": 3947.6,
-   "value": -375022.0,
-   "gain": 3202.45,
-   "gain_pct": 0.85
+   "price_now": 4044.0,
+   "value": 8088.0,
+   "gain": -34.24,
+   "gain_pct": -0.42
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000130",
+   "time": "2026-12-17 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "BIOCON",
+   "exchange": "BSE",
+   "qty": 518,
+   "price": 429.69,
+   "value": 222579.42,
+   "charges": 89.36,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000129",
+   "time": "2026-12-17 15:15",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "SHRIRAMFIN",
+   "exchange": "BSE",
+   "qty": 146,
+   "price": 873.12,
+   "value": 127475.52,
+   "charges": 33.22,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000128",
+   "time": "2026-12-17 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "BANKINDIA",
+   "exchange": "NSE",
+   "qty": 1696,
+   "price": 165.22,
+   "value": 280213.12,
+   "charges": 103.8,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000127",
+   "time": "2026-12-17 15:15",
+   "book": "Intraday",
+   "action": "Buy",
+   "symbol": "BSE",
+   "exchange": "NSE",
+   "qty": 95,
+   "price": 3950.78,
+   "value": 375324.1,
+   "charges": 48.46,
+   "why": "time square-off"
+  },
   {
    "order_no": "PT000126",
    "time": "2026-12-17 13:05",
@@ -1957,6 +1961,70 @@
  ],
  "closed_trades": [
   {
+   "closed_at": "2026-12-17 15:15",
+   "book": "Intraday",
+   "symbol": "BIOCON",
+   "direction": "Long",
+   "qty": 518,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 423.75,
+   "exit_price": 429.69,
+   "charges": 129.51,
+   "profit": 2947.41,
+   "return_pct": 1.34,
+   "why": "time square-off",
+   "trade_no": 58
+  },
+  {
+   "closed_at": "2026-12-17 15:15",
+   "book": "Intraday",
+   "symbol": "SHRIRAMFIN",
+   "direction": "Short",
+   "qty": 146,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 873.68,
+   "exit_price": 873.12,
+   "charges": 94.5,
+   "profit": -12.74,
+   "return_pct": -0.01,
+   "why": "time square-off",
+   "trade_no": 57
+  },
+  {
+   "closed_at": "2026-12-17 15:15",
+   "book": "Intraday",
+   "symbol": "BANKINDIA",
+   "direction": "Long",
+   "qty": 1696,
+   "buy_on": "NSE",
+   "sell_on": "NSE",
+   "entry_price": 166.57,
+   "exit_price": 165.22,
+   "charges": 146.11,
+   "profit": -2435.71,
+   "return_pct": -0.86,
+   "why": "time square-off",
+   "trade_no": 56
+  },
+  {
+   "closed_at": "2026-12-17 15:15",
+   "book": "Intraday",
+   "symbol": "BSE",
+   "direction": "Short",
+   "qty": 95,
+   "buy_on": "NSE",
+   "sell_on": "NSE",
+   "entry_price": 3981.31,
+   "exit_price": 3950.78,
+   "charges": 180.31,
+   "profit": 2720.04,
+   "return_pct": 0.72,
+   "why": "time square-off",
+   "trade_no": 55
+  },
+  {
    "closed_at": "2026-12-17 13:05",
    "book": "Intraday",
    "symbol": "POLYCAB",
@@ -2854,15 +2922,15 @@
   {
    "date": "2026-12-17",
    "status": "so far",
-   "profit": -1029.22,
-   "profit_pct": -0.19,
-   "intraday": -7112.0,
-   "longterm": 6082.78,
+   "profit": -1985.2,
+   "profit_pct": -0.37,
+   "intraday": -3893.0,
+   "longterm": 1907.8,
    "charges": null,
-   "trades": 3,
-   "wins": 0,
-   "equity": 532479.13,
-   "profit_total": 32479.13
+   "trades": 7,
+   "wins": 2,
+   "equity": 531523.15,
+   "profit_total": 31523.15
   },
   {
    "date": "2026-12-16",

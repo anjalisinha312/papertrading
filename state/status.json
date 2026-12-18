@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-18T09:45:00+05:30",
-  "equity": 531463.77,
-  "cash": 298687.97,
-  "pnl_total": 31463.77,
+  "time": "2026-12-18T09:50:01+05:30",
+  "equity": 530717.81,
+  "cash": 254464.28,
+  "pnl_total": 30717.81,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2752.9,
-      "unrealized": 1032.35,
+      "mark": 2754.4,
+      "unrealized": 1039.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 517.95,
-      "unrealized": 15.83,
+      "mark": 518.9,
+      "unrealized": 49.08,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1713.0,
-      "unrealized": 273.3,
+      "mark": 1717.0,
+      "unrealized": 297.3,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 995.75,
-      "unrealized": 488.75,
+      "mark": 996.95,
+      "unrealized": 504.35,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 883.05,
-      "unrealized": -298.51,
+      "mark": 885.65,
+      "unrealized": -249.11,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 143.46,
-      "unrealized": -247.03,
+      "mark": 143.7,
+      "unrealized": -224.47,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 703.3,
-      "unrealized": 254.46,
+      "mark": 704.85,
+      "unrealized": 274.61,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 795.2,
-      "unrealized": 107.3,
+      "mark": 797.15,
+      "unrealized": 146.3,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12741.0,
-      "unrealized": -47.97,
+      "mark": 12750.0,
+      "unrealized": -38.97,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 409.0,
-      "unrealized": 1407.51,
+      "mark": 409.5,
+      "unrealized": 1427.01,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1915.8,
-      "unrealized": 154.64,
+      "mark": 1918.7,
+      "unrealized": 177.84,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4015.3,
-      "unrealized": -91.64,
+      "mark": 4043.0,
+      "unrealized": -36.24,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1645.8,
-      "unrealized": -60.21,
+      "mark": 1649.4,
+      "unrealized": -27.81,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2279.7,
-      "unrealized": 344.22,
+      "mark": 2286.1,
+      "unrealized": 382.62,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5399.0,
-      "unrealized": -132.56,
+      "mark": 5429.5,
+      "unrealized": -71.56,
       "stop": null
     },
     {
@@ -177,10 +177,23 @@
       "exchange": "BSE",
       "qty": -37,
       "avg": 4044.57,
-      "mark": 4015.3,
-      "unrealized": 1082.99,
+      "mark": 4043.0,
+      "unrealized": 58.09,
       "stop": 4099.340194585235
+    },
+    {
+      "key": "MIS:UNIONBANK",
+      "book": "intraday",
+      "symbol": "UNIONBANK",
+      "exchange": "BSE",
+      "qty": 1093,
+      "avg": 202.12,
+      "mark": 202.0,
+      "unrealized": -131.16,
+      "stop": 200.21752851634997
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY LONG 1093 UNIONBANK @ 202.00 on BSE stop 200.22 target 207.35 (ORB long (OR 200.90-202.82, vol x2.4))"
+  ]
 }

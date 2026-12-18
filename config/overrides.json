@@ -20,13 +20,12 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Banks": -0.1,
-    "Metals": -0.1,
-    "Pharma": 0.1
+    "Pharma": 0.1,
+    "Metals": -0.1
   },
-  "risk_multiplier": 0.8,
+  "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.1,
-  "note": "Nifty fell 0.9% to ~25,667 on Dec 16 (IT -2.8%, Bank -1.3%), breaking below 25,700; US rebounded overnight (S&P +1.2%, Nasdaq +1.5%, chips +6%) so a firmer open is possible. Mixed cues: modestly trimmed size, slight short lean, underweight banks/metals, slight pharma tilt.",
-  "expires": "2026-12-17"
+  "intraday_bias": 0.0,
+  "note": "Nifty flat at 25,660 on Dec 17 after recovering ~200 pts from the low (IT -2.1%, Pharma +1.4%); FIIs and DIIs both net buyers. US surged overnight (S&P +3.2%, Nasdaq +4.1%) but Nasdaq futures slipped after Micron's post-earnings drop: neutral bias, near-normal size, slight pharma tilt.",
+  "expires": "2026-12-18"
 }

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "regime": "strong_risk_on",
-  "regime_score": 5.55,
+  "regime_score": 6.18,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.69,
-  "intraday_bias": 0.5,
-  "intraday_edge_scale": 0.75,
+  "risk_multiplier": 0.49,
+  "intraday_bias": 0.6,
+  "intraday_edge_scale": 0.5,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0584,
-    "longterm": 0.0055,
+    "intraday": 0.0513,
+    "longterm": 0.0094,
     "tilt_to_longterm": -0.15
   },
   "intraday_params": {
@@ -37,30 +37,30 @@
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": 3955.938311251776,
+      "net": -3249.1849374435865,
       "trades": 94,
-      "win_rate": 0.44680851063829785,
-      "profit_factor": 1.0974732410408043,
-      "avg": 42.084450119699746
+      "win_rate": 0.425531914893617,
+      "profit_factor": 0.9211889044684181,
+      "avg": -34.56579720684667
     },
     "current_test": {
-      "net": 3955.938311251776,
+      "net": -3249.1849374435865,
       "trades": 94,
-      "win_rate": 0.44680851063829785,
-      "profit_factor": 1.0974732410408043,
-      "avg": 42.084450119699746
+      "win_rate": 0.425531914893617,
+      "profit_factor": 0.9211889044684181,
+      "avg": -34.56579720684667
     },
     "reason": null
   },
   "notes": [
-    "Regime: strong risk on (Nifty 25900.6, 20-EMA 25586.76, 50-EMA 24837.63, 200-SMA 24010.95).",
-    "India VIX 14.25 (-1.2% over 5 days).",
-    "Breadth: 66.5% of tracked stocks above 50-DMA, A/D 106/107, 30 near 52-week highs.",
-    "Global cue (US + Asia last session): +0.20%.",
-    "Leading sectors (relative strength): Healthcare, Pharma, IT. Lagging: Metals, ETF-Gold, ETF-Silver.",
-    "Brent crude: 85.28 (-4.93% 5d).",
-    "USD/INR: 92.01 (-0.58% 5d).",
-    "US 10Y yield: 4.89 (-0.85% 5d).",
-    "Override note: Nifty fell 0.9% to ~25,667 on Dec 16 (IT -2.8%, Bank -1.3%), breaking below 25,700; US rebounded overnight (S&P +1.2%, Nasdaq +1.5%, chips +6%) so a firmer open is possible. Mixed cues: modestly trimmed size, slight short lean, underweight banks/metals, slight pharma tilt."
+    "Regime: strong risk on (Nifty 25666.7, 20-EMA 25594.37, 50-EMA 24870.14, 200-SMA 24011.42).",
+    "India VIX 14.58 (0.9% over 5 days).",
+    "Breadth: 61.9% of tracked stocks above 50-DMA, A/D 54/161, 26 near 52-week highs.",
+    "Global cue (US + Asia last session): +2.83%.",
+    "Leading sectors (relative strength): Pharma, Healthcare, Realty. Lagging: Metals, ETF-Gold, ETF-Silver.",
+    "Brent crude: 87.18 (-3.33% 5d).",
+    "USD/INR: 92.28 (-0.50% 5d).",
+    "US 10Y yield: 4.97 (+0.85% 5d).",
+    "Override note: Nifty flat at 25,660 on Dec 17 after recovering ~200 pts from the low (IT -2.1%, Pharma +1.4%); FIIs and DIIs both net buyers. US surged overnight (S&P +3.2%, Nasdaq +4.1%) but Nasdaq futures slipped after Micron's post-earnings drop: neutral bias, near-normal size, slight pharma tilt."
   ]
 }

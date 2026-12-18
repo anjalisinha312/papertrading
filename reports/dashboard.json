@@ -1,21 +1,21 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-18 15:10",
+   "as_of": "2026-12-18 15:15",
    "start_capital": 500000.0,
-   "equity": 547007.77,
-   "profit_total": 47007.77,
-   "profit_total_pct": 9.402,
-   "profit_today": 15322.96,
-   "profit_month": 47007.77,
-   "cash": 138778.45,
-   "invested_longterm": 203609.13,
-   "unrealized": 16588.43,
-   "realized": 30822.9,
-   "holdings": 19,
-   "trades_closed": 60,
-   "win_rate_pct": 56.7,
-   "charges_paid": 7481.76,
+   "equity": 546944.93,
+   "profit_total": 46944.93,
+   "profit_total_pct": 9.389,
+   "profit_today": 15260.12,
+   "profit_month": 46944.93,
+   "cash": 343300.84,
+   "invested_longterm": 203644.09,
+   "unrealized": 5081.54,
+   "realized": 42099.72,
+   "holdings": 15,
+   "trades_closed": 64,
+   "win_rate_pct": 59.4,
+   "charges_paid": 7864.86,
    "max_drawdown_pct": -1.46,
    "market_mood": "strong risk on",
    "longterm_share_pct": 40.0,
@@ -85,60 +85,12 @@
    "point": "close"
   },
   {
-   "date": "2026-12-18T15:10",
-   "equity": 547007.77,
+   "date": "2026-12-18T15:15",
+   "equity": 546944.93,
    "point": "latest"
   }
  ],
  "holdings": [
-  {
-   "symbol": "HINDALCO",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 287,
-   "avg_price": 923.9,
-   "price_now": 938.95,
-   "value": 269478.65,
-   "gain": 4319.35,
-   "gain_pct": 1.63
-  },
-  {
-   "symbol": "HEROMOTOCO",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 46,
-   "avg_price": 5271.06,
-   "price_now": 5314.0,
-   "value": 244444.0,
-   "gain": 1975.24,
-   "gain_pct": 0.81
-  },
-  {
-   "symbol": "COFORGE",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 104,
-   "avg_price": 2277.37,
-   "price_now": 2290.2,
-   "value": 238180.8,
-   "gain": 1334.32,
-   "gain_pct": 0.56
-  },
-  {
-   "symbol": "UNIONBANK",
-   "book": "Intraday",
-   "sector": "",
-   "exchange": "BSE",
-   "qty": 1093,
-   "avg_price": 202.12,
-   "price_now": 205.7,
-   "value": 224830.1,
-   "gain": 3912.94,
-   "gain_pct": 1.77
-  },
   {
    "symbol": "KOTAKBANK",
    "book": "Long-term",
@@ -146,10 +98,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 525.15,
-   "value": 18380.25,
-   "gain": 267.83,
-   "gain_pct": 1.48
+   "price_now": 525.0,
+   "value": 18375.0,
+   "gain": 262.58,
+   "gain_pct": 1.45
   },
   {
    "symbol": "INDHOTEL",
@@ -158,10 +110,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 899.85,
-   "value": 17097.15,
-   "gain": 20.69,
-   "gain_pct": 0.12
+   "price_now": 901.15,
+   "value": 17121.85,
+   "gain": 45.39,
+   "gain_pct": 0.27
   },
   {
    "symbol": "ETERNAL",
@@ -170,10 +122,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 412.55,
-   "value": 16089.45,
-   "gain": 1545.96,
-   "gain_pct": 10.63
+   "price_now": 412.75,
+   "value": 16097.25,
+   "gain": 1553.76,
+   "gain_pct": 10.68
   },
   {
    "symbol": "DLF",
@@ -182,10 +134,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 790.2,
-   "value": 15804.0,
-   "gain": 7.3,
-   "gain_pct": 0.05
+   "price_now": 789.9,
+   "value": 15798.0,
+   "gain": 1.3,
+   "gain_pct": 0.01
   },
   {
    "symbol": "AUROPHARMA",
@@ -194,10 +146,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1940.1,
-   "value": 15520.8,
-   "gain": 349.04,
-   "gain_pct": 2.3
+   "price_now": 1942.7,
+   "value": 15541.6,
+   "gain": 369.84,
+   "gain_pct": 2.44
   },
   {
    "symbol": "ICICIBANK",
@@ -206,10 +158,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1645.5,
-   "value": 14809.5,
-   "gain": -62.91,
-   "gain_pct": -0.42
+   "price_now": 1644.6,
+   "value": 14801.4,
+   "gain": -71.01,
+   "gain_pct": -0.48
   },
   {
    "symbol": "PNB",
@@ -218,10 +170,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 147.92,
-   "value": 13904.48,
-   "gain": 172.21,
-   "gain_pct": 1.25
+   "price_now": 148.11,
+   "value": 13922.34,
+   "gain": 190.07,
+   "gain_pct": 1.38
   },
   {
    "symbol": "LAURUSLABS",
@@ -230,10 +182,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2737.2,
-   "value": 13686.0,
-   "gain": 953.85,
-   "gain_pct": 7.49
+   "price_now": 2733.0,
+   "value": 13665.0,
+   "gain": 932.85,
+   "gain_pct": 7.33
   },
   {
    "symbol": "PHOENIXLTD",
@@ -242,10 +194,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2275.3,
-   "value": 13651.8,
-   "gain": 317.82,
-   "gain_pct": 2.38
+   "price_now": 2273.6,
+   "value": 13641.6,
+   "gain": 307.62,
+   "gain_pct": 2.31
   },
   {
    "symbol": "SONACOMS",
@@ -254,10 +206,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 988.75,
-   "value": 12853.75,
-   "gain": 397.75,
-   "gain_pct": 3.19
+   "price_now": 989.25,
+   "value": 12860.25,
+   "gain": 404.25,
+   "gain_pct": 3.25
   },
   {
    "symbol": "DIVISLAB",
@@ -266,10 +218,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12788.0,
-   "value": 12788.0,
-   "gain": -0.97,
-   "gain_pct": -0.01
+   "price_now": 12777.0,
+   "value": 12777.0,
+   "gain": -11.97,
+   "gain_pct": -0.09
   },
   {
    "symbol": "HAL",
@@ -278,10 +230,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5538.0,
-   "value": 11076.0,
-   "gain": 145.44,
-   "gain_pct": 1.33
+   "price_now": 5543.0,
+   "value": 11086.0,
+   "gain": 155.44,
+   "gain_pct": 1.42
   },
   {
    "symbol": "PVRINOX",
@@ -290,10 +242,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1711.2,
-   "value": 10267.2,
-   "gain": 262.5,
-   "gain_pct": 2.62
+   "price_now": 1713.3,
+   "value": 10279.8,
+   "gain": 275.1,
+   "gain_pct": 2.75
   },
   {
    "symbol": "KALYANKJIL",
@@ -302,10 +254,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 725.95,
-   "value": 9437.35,
-   "gain": 548.91,
-   "gain_pct": 6.18
+   "price_now": 725.8,
+   "value": 9435.4,
+   "gain": 546.96,
+   "gain_pct": 6.15
   },
   {
    "symbol": "MCX",
@@ -314,13 +266,65 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 4121.7,
-   "value": 8243.4,
-   "gain": 121.16,
-   "gain_pct": 1.49
+   "price_now": 4120.8,
+   "value": 8241.6,
+   "gain": 119.36,
+   "gain_pct": 1.47
   }
  ],
  "orders": [
+  {
+   "order_no": "PT000142",
+   "time": "2026-12-18 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "HEROMOTOCO",
+   "exchange": "BSE",
+   "qty": 46,
+   "price": 5320.81,
+   "value": 244757.26,
+   "charges": 95.91,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000141",
+   "time": "2026-12-18 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "COFORGE",
+   "exchange": "BSE",
+   "qty": 104,
+   "price": 2287.43,
+   "value": 237892.72,
+   "charges": 93.88,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000140",
+   "time": "2026-12-18 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "HINDALCO",
+   "exchange": "BSE",
+   "qty": 287,
+   "price": 938.79,
+   "value": 269432.73,
+   "charges": 103.2,
+   "why": "time square-off"
+  },
+  {
+   "order_no": "PT000139",
+   "time": "2026-12-18 15:15",
+   "book": "Intraday",
+   "action": "Sell",
+   "symbol": "UNIONBANK",
+   "exchange": "BSE",
+   "qty": 1093,
+   "price": 205.98,
+   "value": 225136.14,
+   "charges": 90.11,
+   "why": "time square-off"
+  },
   {
    "order_no": "PT000138",
    "time": "2026-12-18 11:20",
@@ -2118,6 +2122,70 @@
  ],
  "closed_trades": [
   {
+   "closed_at": "2026-12-18 15:15",
+   "book": "Intraday",
+   "symbol": "HEROMOTOCO",
+   "direction": "Long",
+   "qty": 46,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 5271.06,
+   "exit_price": 5320.81,
+   "charges": 137.8,
+   "profit": 2150.7,
+   "return_pct": 0.89,
+   "why": "time square-off",
+   "trade_no": 64
+  },
+  {
+   "closed_at": "2026-12-18 15:15",
+   "book": "Intraday",
+   "symbol": "COFORGE",
+   "direction": "Long",
+   "qty": 104,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 2277.37,
+   "exit_price": 2287.43,
+   "charges": 135.35,
+   "profit": 910.89,
+   "return_pct": 0.39,
+   "why": "time square-off",
+   "trade_no": 63
+  },
+  {
+   "closed_at": "2026-12-18 15:15",
+   "book": "Intraday",
+   "symbol": "HINDALCO",
+   "direction": "Long",
+   "qty": 287,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 923.9,
+   "exit_price": 938.79,
+   "charges": 146.8,
+   "profit": 4126.63,
+   "return_pct": 1.56,
+   "why": "time square-off",
+   "trade_no": 62
+  },
+  {
+   "closed_at": "2026-12-18 15:15",
+   "book": "Intraday",
+   "symbol": "UNIONBANK",
+   "direction": "Long",
+   "qty": 1093,
+   "buy_on": "BSE",
+   "sell_on": "BSE",
+   "entry_price": 202.12,
+   "exit_price": 205.98,
+   "charges": 130.38,
+   "profit": 4088.6,
+   "return_pct": 1.85,
+   "why": "time square-off",
+   "trade_no": 61
+  },
+  {
    "closed_at": "2026-12-18 11:20",
    "book": "Intraday",
    "symbol": "PNB",
@@ -3111,15 +3179,15 @@
   {
    "date": "2026-12-18",
    "status": "so far",
-   "profit": 15322.96,
-   "profit_pct": 2.88,
-   "intraday": 3338.41,
-   "longterm": 11984.55,
+   "profit": 15260.12,
+   "profit_pct": 2.87,
+   "intraday": 14615.23,
+   "longterm": 644.89,
    "charges": null,
-   "trades": 2,
-   "wins": 1,
-   "equity": 547007.77,
-   "profit_total": 47007.77
+   "trades": 6,
+   "wins": 5,
+   "equity": 546944.93,
+   "profit_total": 46944.93
   },
   {
    "date": "2026-12-17",

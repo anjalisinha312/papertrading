@@ -233,3 +233,15 @@ def test_dashboard_daily_pnl_excludes_deposits(tmp_path):
     assert dec4["profit"] == 7000           # the 400,000 deposit is not profit
     assert dec4["intraday"] == 5000 and dec4["intraday"] + dec4["longterm"] == dec4["profit"]
     assert today["status"] == "so far" and today["profit"] == 4000 and today["intraday"] == 3000
+
+
+def test_tuner_switches_params_only_on_a_clear_win():
+    from papertrader.tuner import clearly_better
+    tcfg = {"adopt_min_test_trades": 15, "adopt_min_gain_abs": 1000.0, "adopt_min_gain_frac": 0.10}
+    cur = {"net": 4000.0, "trades": 90, "profit_factor": 1.10}
+    assert not clearly_better({"net": 4300.0, "trades": 90, "profit_factor": 1.12}, cur, tcfg)[0]  # noise
+    assert not clearly_better({"net": 9000.0, "trades": 8, "profit_factor": 1.5}, cur, tcfg)[0]    # too few trades
+    assert not clearly_better({"net": 6000.0, "trades": 90, "profit_factor": 1.05}, cur, tcfg)[0]  # worse PF
+    assert not clearly_better({"net": -10.0, "trades": 90, "profit_factor": 0.9},
+                              {"net": -5000.0, "trades": 90, "profit_factor": 0.7}, tcfg)[0]     # still losing
+    assert clearly_better({"net": 6000.0, "trades": 90, "profit_factor": 1.20}, cur, tcfg)[0]

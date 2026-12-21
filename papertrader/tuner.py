@@ -3,7 +3,8 @@
 Fetches ~55 days of 5-minute bars for the current intraday universe, simulates
 the exact live entry/exit rules for a grid of parameters with full Indian
 charges, picks the best set on the training window and adopts it only if it
-also beats the current parameters out-of-sample (validation window).
+clearly beats the current parameters out-of-sample (validation window): enough
+trades, profitable, a meaningful margin over current and no worse profit factor.
 """
 from __future__ import annotations
 
@@ -131,6 +132,22 @@ def edge_scale(test: dict, train: dict) -> float:
     return 0.25
 
 
+def clearly_better(cand: dict, cur: dict, tcfg: dict) -> tuple[bool, str]:
+    """A candidate replaces the live params only on a clear out-of-sample win, not on noise."""
+    min_trades = int(tcfg.get("adopt_min_test_trades", 15))
+    if cand["trades"] < min_trades:
+        return False, f"candidate had only {cand['trades']} validation trades (< {min_trades})"
+    if cand["net"] <= 0:
+        return False, "candidate lost money in validation"
+    margin = max(float(tcfg.get("adopt_min_gain_abs", 1000.0)),
+                 float(tcfg.get("adopt_min_gain_frac", 0.10)) * abs(cur["net"]))
+    if cand["net"] < cur["net"] + margin:
+        return False, f"validation gain {cand['net'] - cur['net']:+.0f} below the {margin:.0f} needed to switch"
+    if cand["profit_factor"] < cur["profit_factor"]:
+        return False, "candidate profit factor below current"
+    return True, "candidate clearly beat current params in validation"
+
+
 def tune(md: MarketData, symbols: list[str], current: dict, settings: dict) -> dict:
     tcfg, icfg = settings["tuner"], settings["intraday"]
     costs = CostModel(settings["costs"])
@@ -163,11 +180,14 @@ def tune(md: MarketData, symbols: list[str], current: dict, settings: dict) -> d
         if best is None or t["net"] > best[2]["net"]:
             best = (p, r, t)
     p, r_train, r_test = best
-    adopted = r_test["net"] > cur_test["net"] and p != current
+    if p == current:
+        adopted, reason = False, "current params are already the best"
+    else:
+        adopted, reason = clearly_better(r_test, cur_test, tcfg)
     chosen_train, chosen_test = (r_train, r_test) if adopted else (cur_train, cur_test)
     pick = lambda d: {k: d.get(k) for k in KEYS}
     return {
-        "adopted": adopted, "train_days": cut, "test_days": len(all_days) - cut, "symbols": len(frames),
+        "adopted": adopted, "reason": reason, "train_days": cut, "test_days": len(all_days) - cut, "symbols": len(frames),
         "candidate": pick(p), "candidate_train": r_train, "candidate_test": r_test,
         "current": pick(current), "current_train": cur_train, "current_test": cur_test,
         "top_train": [{**pick(pp), "net": round(n, 0), "trades": rr["trades"]} for n, pp, rr in results[:6]],

@@ -402,7 +402,20 @@ class Agent:
         lt_used = self.broker.book_capital_used("longterm")
         reserved_lt = max(0.0, lt_target - lt_used) if not self._flag("lt_rebalanced") else 0.0
         buffer = equity * self.settings["allocation"]["cash_buffer"]
-        for sig in signals[:slots]:
+        # diversification: at most max_trades_per_sector intraday entries per sector per day
+        sector_of = {r["symbol"]: r.get("sector") or "" for r in uni.get("intraday", [])}
+        sector_cap = int(icfg.get("max_trades_per_sector", 0) or 0)
+        per_sector: dict[str, int] = {}
+        for sym in traded[today]:
+            sec = sector_of.get(sym, "")
+            per_sector[sec] = per_sector.get(sec, 0) + 1
+        opened = 0
+        for sig in signals:
+            if opened >= slots or len(traded[today]) >= icfg["max_trades_per_day"]:
+                break
+            sec = sector_of.get(sig.symbol, "")
+            if sector_cap and sec and per_sector.get(sec, 0) >= sector_cap:
+                continue
             margin_avail = self.broker.cash - reserved_lt - buffer
             if margin_avail <= 0:
                 ev.append("intraday: no free margin")
@@ -428,6 +441,8 @@ class Agent:
                 ev.append(f"skip {sig.symbol}: {e}")
                 continue
             traded[today].append(sig.symbol)
+            per_sector[sec] = per_sector.get(sec, 0) + 1
+            opened += 1
             ev.append(f"ENTRY {sig.direction} {qty} {sig.symbol} @ {ref:.2f} on {exch} stop {sig.stop + shift:.2f} "
                       f"target {sig.target + shift:.2f} ({sig.reason})")
         return ev

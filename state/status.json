@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-21T15:10:00+05:30",
-  "equity": 564844.66,
-  "cash": 180773.99,
-  "pnl_total": 64844.66,
+  "time": "2026-12-21T15:15:00+05:30",
+  "equity": 564834.07,
+  "cash": 364226.22,
+  "pnl_total": 64834.07,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2679.7,
-      "unrealized": 666.35,
+      "mark": 2671.8,
+      "unrealized": 626.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 519.8,
-      "unrealized": 80.58,
+      "mark": 519.9,
+      "unrealized": 84.08,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1674.2,
-      "unrealized": 40.5,
+      "mark": 1671.3,
+      "unrealized": 23.1,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 984.0,
-      "unrealized": 336.0,
+      "mark": 983.95,
+      "unrealized": 335.35,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 896.35,
-      "unrealized": -45.81,
+      "mark": 895.2,
+      "unrealized": -67.66,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 140.77,
-      "unrealized": -499.89,
+      "mark": 140.65,
+      "unrealized": -511.17,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 686.45,
-      "unrealized": 35.41,
+      "mark": 683.7,
+      "unrealized": -0.34,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 786.75,
-      "unrealized": -61.7,
+      "mark": 785.65,
+      "unrealized": -83.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12582.0,
-      "unrealized": -206.97,
+      "mark": 12565.0,
+      "unrealized": -223.97,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 402.3,
-      "unrealized": 1146.21,
+      "mark": 402.2,
+      "unrealized": 1142.31,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1950.4,
-      "unrealized": 431.44,
+      "mark": 1941.0,
+      "unrealized": 356.24,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4050.1,
-      "unrealized": -22.04,
+      "mark": 4050.7,
+      "unrealized": -20.84,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1623.4,
-      "unrealized": -261.81,
+      "mark": 1623.8,
+      "unrealized": -258.21,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2239.0,
-      "unrealized": 100.02,
+      "mark": 2233.8,
+      "unrealized": 68.82,
       "stop": null
     },
     {
@@ -166,32 +166,13 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5765.0,
-      "unrealized": 599.44,
+      "mark": 5752.5,
+      "unrealized": 574.44,
       "stop": null
-    },
-    {
-      "key": "MIS:CANBK",
-      "book": "intraday",
-      "symbol": "CANBK",
-      "exchange": "BSE",
-      "qty": -2739,
-      "avg": 126.77,
-      "mark": 124.18,
-      "unrealized": 7094.01,
-      "stop": 128.07433181990984
-    },
-    {
-      "key": "MIS:ADANIPOWER",
-      "book": "intraday",
-      "symbol": "ADANIPOWER",
-      "exchange": "BSE",
-      "qty": -2599,
-      "avg": 189.69,
-      "mark": 186.6,
-      "unrealized": 8030.91,
-      "stop": 191.05825374439075
     }
   ],
-  "events": []
+  "events": [
+    "SQUAREOFF CANBK @ 124.10 net +6946",
+    "SQUAREOFF ADANIPOWER @ 186.35 net +8165"
+  ]
 }

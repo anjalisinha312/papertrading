@@ -90,9 +90,9 @@
    "point": "close"
   },
   {
-   "date": "2026-12-21T15:25",
-   "equity": 564894.84,
-   "point": "latest"
+   "date": "2026-12-21T15:30",
+   "equity": 565057.37,
+   "point": "close"
   }
  ],
  "holdings": [
@@ -3309,16 +3309,16 @@
  "daily_pnl": [
   {
    "date": "2026-12-21",
-   "status": "so far",
-   "profit": 17962.83,
-   "profit_pct": 3.28,
-   "intraday": 20925.39,
-   "longterm": -2962.56,
-   "charges": null,
+   "status": "closed",
+   "profit": 18125.36,
+   "profit_pct": 3.31,
+   "intraday": 20925.38,
+   "longterm": -2800.02,
+   "charges": 573.14,
    "trades": 3,
    "wins": 3,
-   "equity": 564894.84,
-   "profit_total": 64894.84
+   "equity": 565057.37,
+   "profit_total": 65057.37
   },
   {
    "date": "2026-12-18",

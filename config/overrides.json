@@ -20,12 +20,13 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
+    "Banks": 0.1,
     "Pharma": 0.1,
-    "Metals": -0.1
+    "Realty": -0.1
   },
-  "risk_multiplier": 0.85,
+  "risk_multiplier": 0.95,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.0,
-  "note": "Nifty flat at 25,660 on Dec 17 after recovering ~200 pts from the low (IT -2.1%, Pharma +1.4%); FIIs and DIIs both net buyers. US surged overnight (S&P +3.2%, Nasdaq +4.1%) but Nasdaq futures slipped after Micron's post-earnings drop: neutral bias, near-normal size, slight pharma tilt.",
-  "expires": "2026-12-18"
+  "intraday_bias": 0.1,
+  "note": "Nifty +0.3% to 25,729 on Dec 18 (PSU banks +3%, pharma up, realty weak) with FIIs buying ₹4,126 cr; US rose a third day (S&P +1.5%, +3.3% on the week) and GIFT Nifty ~25,820 points to a firmer open. Constructive: near-normal size, slight long lean; Nifty expiry Tue, market shut Fri (Christmas).",
+  "expires": "2026-12-21"
 }

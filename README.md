@@ -1,7 +1,7 @@
 # NSE + BSE paper-trading agent
 
 An autonomous **paper**-trading agent for Indian equities. It trades two books from
-₹1,00,000 of starting capital:
+₹5,00,000 of capital (₹1L at the start, ₹4L added on Dec 4):
 
 | Book | Product | Universe | Style |
 |---|---|---|---|

@@ -124,3 +124,18 @@ def test_market_filter_keeps_longterm_in_cash(agent, monkeypatch):
         events += agent.tick().get("events", [])
     assert not any(e.startswith("LT BUY") for e in events), events
     assert not agent.broker.book_positions("longterm")
+
+
+def test_intraday_sector_cap_limits_same_sector_entries(agent, monkeypatch):
+    import json
+    agent.premarket()
+    uni = json.load(open(agent.paths.universe))
+    for r in uni["intraday"]:
+        r["sector"] = "Banks"  # every candidate in one sector
+    json.dump(uni, open(agent.paths.universe, "w"))
+    entries = []
+    for t in ("09:40", "09:50", "10:05", "11:00"):
+        monkeypatch.setenv("PAPERTRADER_NOW", f"{DAY}T{t}")
+        entries += [e for e in agent.tick().get("events", []) if e.startswith("ENTRY")]
+    cap = agent.settings["intraday"]["max_trades_per_sector"]
+    assert 1 <= len(entries) <= cap, entries

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "regime": "strong_risk_on",
-  "regime_score": 6.55,
+  "regime_score": 5.55,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.82,
-  "intraday_bias": 0.7,
+  "risk_multiplier": 0.69,
+  "intraday_bias": 0.5,
   "intraday_edge_scale": 0.75,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0669,
-    "longterm": 0.0071,
+    "intraday": 0.0868,
+    "longterm": 0.0006,
     "tilt_to_longterm": -0.15
   },
   "intraday_params": {
@@ -32,35 +32,35 @@
       "orb_minutes": 15,
       "volume_mult": 1.5,
       "target_r": 3.0,
-      "stop_atr": 2.5,
+      "stop_atr": 1.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": 57.033412764092304,
+      "net": 6220.627695614687,
       "trades": 98,
-      "win_rate": 0.4489795918367347,
-      "profit_factor": 1.001293933569451,
-      "avg": 0.581973599633595
+      "win_rate": 0.40816326530612246,
+      "profit_factor": 1.1245317643040225,
+      "avg": 63.475792812394765
     },
     "current_test": {
-      "net": 57.033412764092304,
+      "net": 5782.404996020431,
       "trades": 98,
-      "win_rate": 0.4489795918367347,
-      "profit_factor": 1.001293933569451,
-      "avg": 0.581973599633595
+      "win_rate": 0.47959183673469385,
+      "profit_factor": 1.1397077955463777,
+      "avg": 59.004132612453375
     },
-    "reason": null
+    "reason": "validation gain +438 below the 1000 needed to switch"
   },
   "notes": [
-    "Regime: strong risk on (Nifty 25728.55, 20-EMA 25612.82, 50-EMA 24933.58, 200-SMA 24012.68).",
+    "Regime: strong risk on (Nifty 25728.55, 20-EMA 25612.82, 50-EMA 24933.6, 200-SMA 24012.68).",
     "India VIX 13.39 (-9.8% over 5 days).",
     "Breadth: 63.7% of tracked stocks above 50-DMA, A/D 124/90, 28 near 52-week highs.",
-    "Global cue (US + Asia last session): +1.17%.",
+    "Global cue (US + Asia last session): +0.77%.",
     "Leading sectors (relative strength): Pharma, Healthcare, IT. Lagging: Power, ETF-Gold, ETF-Silver.",
-    "Brent crude: 88.13 (+3.95% 5d).",
-    "USD/INR: 92.29 (-0.09% 5d).",
-    "US 10Y yield: 4.98 (+1.97% 5d).",
-    "Override note: Nifty +0.3% to 25,729 on Dec 18 (PSU banks +3%, pharma up, realty weak) with FIIs buying \u20b94,126 cr; US rose a third day (S&P +1.5%, +3.3% on the week) and GIFT Nifty ~25,820 points to a firmer open. Constructive: near-normal size, slight long lean; Nifty expiry Tue, market shut Fri (Christmas)."
+    "Brent crude: 88.78 (+4.72% 5d).",
+    "USD/INR: 92.3 (-0.08% 5d).",
+    "US 10Y yield: 5.01 (+3.11% 5d).",
+    "Override note: Nifty -0.65% to ~25,562 on Dec 21 (PSU Bank -4.3%, pharma -1.5%, defence +1.4%) as FIIs sold \u20b99,430 cr and Brent topped $90 on Middle East supply worries; GIFT Nifty ~25,620 (flat). Nifty weekly expiry today: trim size, slight short lean."
   ]
 }

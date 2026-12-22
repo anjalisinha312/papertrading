@@ -20,13 +20,13 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Banks": 0.1,
-    "Pharma": 0.1,
+    "Banks": -0.1,
+    "Defence": 0.1,
     "Realty": -0.1
   },
-  "risk_multiplier": 0.95,
+  "risk_multiplier": 0.8,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.1,
-  "note": "Nifty +0.3% to 25,729 on Dec 18 (PSU banks +3%, pharma up, realty weak) with FIIs buying ₹4,126 cr; US rose a third day (S&P +1.5%, +3.3% on the week) and GIFT Nifty ~25,820 points to a firmer open. Constructive: near-normal size, slight long lean; Nifty expiry Tue, market shut Fri (Christmas).",
-  "expires": "2026-12-21"
+  "intraday_bias": -0.1,
+  "note": "Nifty -0.65% to ~25,562 on Dec 21 (PSU Bank -4.3%, pharma -1.5%, defence +1.4%) as FIIs sold ₹9,430 cr and Brent topped $90 on Middle East supply worries; GIFT Nifty ~25,620 (flat). Nifty weekly expiry today: trim size, slight short lean.",
+  "expires": "2026-12-22"
 }

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-22T13:55:01+05:30",
-  "equity": 563608.47,
-  "cash": 168608.47,
-  "pnl_total": 63608.47,
+  "time": "2026-12-22T14:00:00+05:30",
+  "equity": 562868.55,
+  "cash": 263062.22,
+  "pnl_total": 62868.55,
   "regime": "strong_risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2836.7,
-      "unrealized": 1451.35,
+      "mark": 2841.0,
+      "unrealized": 1472.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 515.1,
-      "unrealized": -83.92,
+      "mark": 514.8,
+      "unrealized": -94.42,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1648.2,
-      "unrealized": -115.5,
+      "mark": 1647.9,
+      "unrealized": -117.3,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 970.5,
-      "unrealized": 160.5,
+      "mark": 970.05,
+      "unrealized": 154.65,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 885.0,
-      "unrealized": -261.46,
+      "mark": 885.55,
+      "unrealized": -251.01,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 139.35,
-      "unrealized": -633.37,
+      "mark": 139.09,
+      "unrealized": -657.81,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 698.45,
-      "unrealized": 191.41,
+      "mark": 697.55,
+      "unrealized": 179.71,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 779.85,
-      "unrealized": -199.7,
+      "mark": 781.15,
+      "unrealized": -173.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12872.0,
-      "unrealized": 83.03,
+      "mark": 12889.0,
+      "unrealized": 100.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 398.55,
-      "unrealized": 999.96,
+      "mark": 399.05,
+      "unrealized": 1019.46,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1950.8,
-      "unrealized": 434.64,
+      "mark": 1958.7,
+      "unrealized": 497.84,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3988.8,
-      "unrealized": -144.64,
+      "mark": 3995.1,
+      "unrealized": -132.04,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1624.5,
-      "unrealized": -251.91,
+      "mark": 1624.2,
+      "unrealized": -254.61,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2207.5,
-      "unrealized": -88.98,
+      "mark": 2205.9,
+      "unrealized": -98.58,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5732.0,
-      "unrealized": 533.44,
+      "mark": 5730.5,
+      "unrealized": 530.44,
       "stop": null
     },
     {
@@ -177,21 +177,12 @@
       "exchange": "NSE",
       "qty": -299,
       "avg": 1628.61,
-      "mark": 1623.9,
-      "unrealized": 1408.29,
+      "mark": 1623.0,
+      "unrealized": 1677.39,
       "stop": 1638.8745999999999
-    },
-    {
-      "key": "MIS:ETERNAL",
-      "book": "intraday",
-      "symbol": "ETERNAL",
-      "exchange": "BSE",
-      "qty": -1234,
-      "avg": 396.66,
-      "mark": 398.55,
-      "unrealized": -2332.26,
-      "stop": 399.2781
     }
   ],
-  "events": []
+  "events": [
+    "EXIT ETERNAL stop @ 399.28 net -3610"
+  ]
 }

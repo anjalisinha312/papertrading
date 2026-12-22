@@ -1,16 +1,16 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-22 12:15",
+   "as_of": "2026-12-22 12:20",
    "start_capital": 500000.0,
-   "equity": 565787.77,
-   "profit_total": 65787.77,
-   "profit_total_pct": 13.158,
-   "profit_today": 730.4,
-   "profit_month": 65787.77,
+   "equity": 567529.39,
+   "profit_total": 67529.39,
+   "profit_total_pct": 13.506,
+   "profit_today": 2472.02,
+   "profit_month": 67529.39,
    "cash": 168608.47,
-   "invested_longterm": 199493.5,
-   "unrealized": 3330.18,
+   "invested_longterm": 199371.32,
+   "unrealized": 5071.8,
    "realized": 63025.11,
    "holdings": 17,
    "trades_closed": 67,
@@ -95,8 +95,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-22T12:15",
-   "equity": 565787.77,
+   "date": "2026-12-22T12:20",
+   "equity": 567529.39,
    "point": "latest"
   }
  ],
@@ -120,10 +120,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 881.75,
-   "value": 16753.25,
-   "gain": -323.21,
-   "gain_pct": -1.89
+   "price_now": 881.5,
+   "value": 16748.5,
+   "gain": -327.96,
+   "gain_pct": -1.92
   },
   {
    "symbol": "AUROPHARMA",
@@ -132,10 +132,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1946.2,
-   "value": 15569.6,
-   "gain": 397.84,
-   "gain_pct": 2.62
+   "price_now": 1944.4,
+   "value": 15555.2,
+   "gain": 383.44,
+   "gain_pct": 2.53
   },
   {
    "symbol": "DLF",
@@ -144,10 +144,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 776.15,
-   "value": 15523.0,
-   "gain": -273.7,
-   "gain_pct": -1.73
+   "price_now": 775.4,
+   "value": 15508.0,
+   "gain": -288.7,
+   "gain_pct": -1.83
   },
   {
    "symbol": "ETERNAL",
@@ -156,10 +156,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 397.65,
-   "value": 15508.35,
-   "gain": 964.86,
-   "gain_pct": 6.63
+   "price_now": 396.6,
+   "value": 15467.4,
+   "gain": 923.91,
+   "gain_pct": 6.35
   },
   {
    "symbol": "ICICIBANK",
@@ -168,10 +168,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1614.7,
-   "value": 14532.3,
-   "gain": -340.11,
-   "gain_pct": -2.29
+   "price_now": 1615.3,
+   "value": 14537.7,
+   "gain": -334.71,
+   "gain_pct": -2.25
   },
   {
    "symbol": "LAURUSLABS",
@@ -180,10 +180,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2813.0,
-   "value": 14065.0,
-   "gain": 1332.85,
-   "gain_pct": 10.47
+   "price_now": 2815.6,
+   "value": 14078.0,
+   "gain": 1345.85,
+   "gain_pct": 10.57
   },
   {
    "symbol": "PHOENIXLTD",
@@ -192,10 +192,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2185.6,
-   "value": 13113.6,
-   "gain": -220.38,
-   "gain_pct": -1.65
+   "price_now": 2186.2,
+   "value": 13117.2,
+   "gain": -216.78,
+   "gain_pct": -1.63
   },
   {
    "symbol": "PNB",
@@ -204,10 +204,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 138.35,
-   "value": 13004.9,
-   "gain": -727.37,
-   "gain_pct": -5.3
+   "price_now": 138.28,
+   "value": 12998.32,
+   "gain": -733.95,
+   "gain_pct": -5.34
   },
   {
    "symbol": "DIVISLAB",
@@ -216,10 +216,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12718.0,
-   "value": 12718.0,
-   "gain": -70.97,
-   "gain_pct": -0.55
+   "price_now": 12715.0,
+   "value": 12715.0,
+   "gain": -73.97,
+   "gain_pct": -0.58
   },
   {
    "symbol": "SONACOMS",
@@ -228,10 +228,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 967.2,
-   "value": 12573.6,
-   "gain": 117.6,
-   "gain_pct": 0.94
+   "price_now": 965.65,
+   "value": 12553.45,
+   "gain": 97.45,
+   "gain_pct": 0.78
   },
   {
    "symbol": "HAL",
@@ -240,10 +240,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5705.0,
-   "value": 11410.0,
-   "gain": 479.44,
-   "gain_pct": 4.39
+   "price_now": 5701.0,
+   "value": 11402.0,
+   "gain": 471.44,
+   "gain_pct": 4.31
   },
   {
    "symbol": "PVRINOX",
@@ -264,10 +264,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 690.35,
-   "value": 8974.55,
-   "gain": 86.11,
-   "gain_pct": 0.97
+   "price_now": 688.4,
+   "value": 8949.2,
+   "gain": 60.76,
+   "gain_pct": 0.68
   },
   {
    "symbol": "MCX",
@@ -276,10 +276,10 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 3949.0,
-   "value": 7898.0,
-   "gain": -224.24,
-   "gain_pct": -2.76
+   "price_now": 3946.0,
+   "value": 7892.0,
+   "gain": -230.24,
+   "gain_pct": -2.83
   },
   {
    "symbol": "PAYTM",
@@ -288,10 +288,10 @@
    "exchange": "NSE",
    "qty": -299,
    "avg_price": 1628.61,
-   "price_now": 1616.5,
-   "value": -483333.5,
-   "gain": 3620.89,
-   "gain_pct": 0.74
+   "price_now": 1614.6,
+   "value": -482765.4,
+   "gain": 4188.99,
+   "gain_pct": 0.86
   },
   {
    "symbol": "ETERNAL",
@@ -300,10 +300,10 @@
    "exchange": "BSE",
    "qty": -1234,
    "avg_price": 396.66,
-   "price_now": 397.65,
-   "value": -490700.1,
-   "gain": -1221.66,
-   "gain_pct": -0.25
+   "price_now": 396.6,
+   "value": -489404.4,
+   "gain": 74.04,
+   "gain_pct": 0.02
   }
  ],
  "orders": [
@@ -3365,15 +3365,15 @@
   {
    "date": "2026-12-22",
    "status": "so far",
-   "profit": 730.4,
-   "profit_pct": 0.13,
+   "profit": 2472.02,
+   "profit_pct": 0.44,
    "intraday": 0.0,
-   "longterm": 730.4,
+   "longterm": 2472.02,
    "charges": null,
    "trades": 0,
    "wins": 0,
-   "equity": 565787.77,
-   "profit_total": 65787.77
+   "equity": 567529.39,
+   "profit_total": 67529.39
   },
   {
    "date": "2026-12-21",

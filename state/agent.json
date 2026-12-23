@@ -1,14 +1,17 @@
 {
   "premarket": "2026-12-23",
   "day_start": {
-    "date": "2026-12-22",
-    "intraday_realized": 62387.20814540399,
-    "equity": 565028.1836789179
+    "date": "2026-12-23",
+    "intraday_realized": 59939.708564854416,
+    "equity": 563509.8140983684
   },
   "lt_rebalanced": "2026-12-22",
-  "last_tick": "2026-12-23T09:25:00+05:30",
+  "last_tick": "2026-12-23T09:30:01+05:30",
   "eod": "2026-12-22",
   "eod_day": "2026-12-22",
   "lt_last_full": "2026-12-07",
-  "lt_version": 2
+  "lt_version": 2,
+  "traded_today": {
+    "2026-12-23": []
+  }
 }

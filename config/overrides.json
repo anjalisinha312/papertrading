@@ -20,14 +20,11 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Banks": -0.1,
-    "IT": -0.1,
-    "Media": -0.1,
-    "Realty": -0.1
+    "Auto": 0.1
   },
-  "risk_multiplier": 0.8,
+  "risk_multiplier": 0.9,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.1,
-  "note": "Nifty -0.38% to 25,465 on Dec 22 (second fall; Sensex was -1,100 intraday before recovering) with FIIs selling ₹2,534 cr, Brent ~$90; US fell overnight (Nasdaq -1.1%, chips -4.6% on a China chip-export bill). Stay cautious: trimmed size, slight short lean; market shut Fri (Christmas).",
-  "expires": "2026-12-23"
+  "intraday_bias": 0.0,
+  "note": "Nifty +0.24% to 25,526 on Dec 23, ending a two-day fall (banks, realty, auto up; IT -1.4%); FII flows flat (+₹14 cr). US rallied overnight (Dow above 50,000, Nasdaq +1.1%) on falling oil and a 6-month US-China trade-truce extension. Pre-holiday session (market shut Fri): near-normal size, no lean.",
+  "expires": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-24T11:20:01+05:30",
-  "equity": 569841.83,
+  "time": "2026-12-24T11:25:00+05:30",
+  "equity": 569255.5,
   "cash": 235891.37,
-  "pnl_total": 69841.83,
+  "pnl_total": 69255.5,
   "regime": "risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2919.0,
-      "unrealized": 1862.85,
+      "mark": 2924.5,
+      "unrealized": 1890.35,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 510.85,
-      "unrealized": -232.67,
+      "mark": 510.25,
+      "unrealized": -253.67,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1643.6,
-      "unrealized": -143.1,
+      "mark": 1644.2,
+      "unrealized": -139.5,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 979.1,
-      "unrealized": 272.3,
+      "mark": 980.4,
+      "unrealized": 289.2,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 879.5,
-      "unrealized": -365.96,
+      "mark": 879.05,
+      "unrealized": -374.51,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 143.6,
-      "unrealized": -233.87,
+      "mark": 143.53,
+      "unrealized": -240.45,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 723.35,
-      "unrealized": 515.11,
+      "mark": 724.3,
+      "unrealized": 527.46,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 785.55,
-      "unrealized": -85.7,
+      "mark": 786.1,
+      "unrealized": -74.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12845.0,
-      "unrealized": 56.03,
+      "mark": 12850.0,
+      "unrealized": 61.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 405.9,
-      "unrealized": 1286.61,
+      "mark": 406.05,
+      "unrealized": 1292.46,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1930.0,
-      "unrealized": 268.24,
+      "mark": 1927.5,
+      "unrealized": 248.24,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3978.3,
-      "unrealized": -165.64,
+      "mark": 3976.8,
+      "unrealized": -168.64,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1629.1,
-      "unrealized": -210.51,
+      "mark": 1629.2,
+      "unrealized": -209.61,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2283.8,
-      "unrealized": 368.82,
+      "mark": 2287.7,
+      "unrealized": 392.22,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5721.5,
-      "unrealized": 512.44,
+      "mark": 5718.5,
+      "unrealized": 506.44,
       "stop": null
     },
     {
@@ -177,8 +177,8 @@
       "exchange": "BSE",
       "qty": -163,
       "avg": 1958.82,
-      "mark": 1934.6,
-      "unrealized": 3947.86,
+      "mark": 1935.9,
+      "unrealized": 3735.96,
       "stop": 1971.7066
     },
     {
@@ -188,12 +188,10 @@
       "exchange": "NSE",
       "qty": -297,
       "avg": 1076.98,
-      "mark": 1077.3,
-      "unrealized": -95.04,
+      "mark": 1078.7,
+      "unrealized": -510.84,
       "stop": 1083.7638
     }
   ],
-  "events": [
-    "ENTRY SHORT 297 BAJFINANCE @ 1077.30 on NSE stop 1083.76 target 1057.91 (ORB short (OR 1077.70-1085.80, vol x3.2))"
-  ]
+  "events": []
 }

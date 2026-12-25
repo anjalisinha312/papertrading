@@ -13,35 +13,35 @@
   },
   "scale": 0.5,
   "version": 2,
-  "tuned_on": "2026-12-24",
+  "tuned_on": "2026-12-25",
   "last_result": {
     "adopted": false,
-    "reason": "current params are already the best",
+    "reason": "candidate lost money in validation",
     "train_days": 35,
     "test_days": 20,
     "symbols": 40,
     "candidate": {
       "mode": "orb",
       "orb_minutes": 15,
-      "volume_mult": 1.5,
+      "volume_mult": 2.0,
       "target_r": 3.0,
       "stop_atr": 1.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_train": {
-      "net": 53975.142941096536,
-      "trades": 163,
-      "win_rate": 0.5460122699386503,
-      "profit_factor": 1.8880450324679998,
-      "avg": 331.1358462643959
+      "net": 32897.461133636076,
+      "trades": 102,
+      "win_rate": 0.49019607843137253,
+      "profit_factor": 1.77080938989987,
+      "avg": 322.524128761138
     },
     "candidate_test": {
-      "net": -4789.8512551152,
-      "trades": 82,
-      "win_rate": 0.35365853658536583,
-      "profit_factor": 0.8929684806150872,
-      "avg": -58.41282018433171
+      "net": -241.48983612692183,
+      "trades": 52,
+      "win_rate": 0.40384615384615385,
+      "profit_factor": 0.9908431954219835,
+      "avg": -4.644035310133112
     },
     "current": {
       "mode": "orb",
@@ -53,18 +53,18 @@
       "exit_mode": "fixed"
     },
     "current_train": {
-      "net": 53975.142941096536,
-      "trades": 163,
-      "win_rate": 0.5460122699386503,
-      "profit_factor": 1.8880450324679998,
-      "avg": 331.1358462643959
+      "net": 52519.82317759174,
+      "trades": 168,
+      "win_rate": 0.5238095238095238,
+      "profit_factor": 1.8033558835974814,
+      "avg": 312.61799510471275
     },
     "current_test": {
-      "net": -4789.8512551152,
-      "trades": 82,
-      "win_rate": 0.35365853658536583,
-      "profit_factor": 0.8929684806150872,
-      "avg": -58.41282018433171
+      "net": -11225.528300079251,
+      "trades": 83,
+      "win_rate": 0.3493975903614458,
+      "profit_factor": 0.7621521817939589,
+      "avg": -135.24732891661748
     },
     "top_train": [
       {
@@ -75,8 +75,8 @@
         "stop_atr": 1.5,
         "min_risk_pct": 0.006,
         "exit_mode": "fixed",
-        "net": 53975.0,
-        "trades": 163
+        "net": 52520.0,
+        "trades": 168
       },
       {
         "mode": "orb",
@@ -86,8 +86,8 @@
         "stop_atr": 2.5,
         "min_risk_pct": 0.006,
         "exit_mode": "fixed",
-        "net": 46823.0,
-        "trades": 163
+        "net": 42664.0,
+        "trades": 168
       },
       {
         "mode": "orb",
@@ -97,8 +97,8 @@
         "stop_atr": 1.5,
         "min_risk_pct": 0.006,
         "exit_mode": "fixed",
-        "net": 45911.0,
-        "trades": 163
+        "net": 40263.0,
+        "trades": 168
       },
       {
         "mode": "orb",
@@ -108,19 +108,19 @@
         "stop_atr": 2.5,
         "min_risk_pct": 0.006,
         "exit_mode": "fixed",
-        "net": 41991.0,
-        "trades": 163
+        "net": 35036.0,
+        "trades": 168
       },
       {
         "mode": "orb",
         "orb_minutes": 15,
-        "volume_mult": 1.5,
+        "volume_mult": 2.0,
         "target_r": 3.0,
-        "stop_atr": 2.5,
-        "min_risk_pct": 0.01,
+        "stop_atr": 1.5,
+        "min_risk_pct": 0.006,
         "exit_mode": "fixed",
-        "net": 38270.0,
-        "trades": 163
+        "net": 32897.0,
+        "trades": 102
       },
       {
         "mode": "orb",
@@ -130,8 +130,8 @@
         "stop_atr": 1.5,
         "min_risk_pct": 0.01,
         "exit_mode": "fixed",
-        "net": 36806.0,
-        "trades": 163
+        "net": 32554.0,
+        "trades": 168
       }
     ],
     "params": {
@@ -576,6 +576,33 @@
         "win_rate": 0.35365853658536583,
         "profit_factor": 0.8929684806150872,
         "avg": -58.41282018433171
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "adopted": false,
+      "candidate": {
+        "mode": "orb",
+        "orb_minutes": 15,
+        "volume_mult": 2.0,
+        "target_r": 3.0,
+        "stop_atr": 1.5,
+        "min_risk_pct": 0.006,
+        "exit_mode": "fixed"
+      },
+      "test": {
+        "net": -241.48983612692183,
+        "trades": 52,
+        "win_rate": 0.40384615384615385,
+        "profit_factor": 0.9908431954219835,
+        "avg": -4.644035310133112
+      },
+      "current_test": {
+        "net": -11225.528300079251,
+        "trades": 83,
+        "win_rate": 0.3493975903614458,
+        "profit_factor": 0.7621521817939589,
+        "avg": -135.24732891661748
       }
     }
   ]

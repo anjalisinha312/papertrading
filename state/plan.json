@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "regime": "risk_on",
   "regime_score": 2.53,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.5,
-  "intraday_bias": 0.3,
+  "risk_multiplier": 0.42,
+  "intraday_bias": 0.2,
   "intraday_edge_scale": 0.5,
   "nifty_above_200dma": true,
   "performance": {
@@ -30,25 +30,25 @@
     "candidate": {
       "mode": "orb",
       "orb_minutes": 15,
-      "volume_mult": 2.0,
-      "target_r": 3.0,
-      "stop_atr": 1.5,
+      "volume_mult": 1.5,
+      "target_r": 2.0,
+      "stop_atr": 2.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": -241.48983612692183,
-      "trades": 52,
-      "win_rate": 0.40384615384615385,
-      "profit_factor": 0.9908431954219835,
-      "avg": -4.644035310133112
+      "net": -3947.8005040809603,
+      "trades": 78,
+      "win_rate": 0.4358974358974359,
+      "profit_factor": 0.8864169798512037,
+      "avg": -50.61282697539693
     },
     "current_test": {
-      "net": -11225.528300079251,
-      "trades": 83,
-      "win_rate": 0.3493975903614458,
-      "profit_factor": 0.7621521817939589,
-      "avg": -135.24732891661748
+      "net": -9917.804834771032,
+      "trades": 78,
+      "win_rate": 0.358974358974359,
+      "profit_factor": 0.7631424160481125,
+      "avg": -127.15134403552605
     },
     "reason": "candidate lost money in validation"
   },
@@ -56,10 +56,11 @@
     "Regime: risk on (Nifty 25280.4, 20-EMA 25558.63, 50-EMA 25010.63, 200-SMA 24016.73).",
     "India VIX 12.66 (-10.6% over 5 days).",
     "Breadth: 45.1% of tracked stocks above 50-DMA, A/D 43/172, 13 near 52-week highs.",
-    "Global cue (US + Asia last session): +0.30%.",
+    "Global cue (US + Asia last session): +0.38%.",
     "Leading sectors (relative strength): Pharma, Defence, Healthcare. Lagging: ETF-Global, Cement, ETF-Silver.",
-    "Brent crude: 90.8 (+1.27% 5d).",
+    "Brent crude: 87.17 (-3.17% 5d).",
     "USD/INR: 92.93 (+0.69% 5d).",
-    "US 10Y yield: 5.03 (+1.15% 5d)."
+    "US 10Y yield: 5.03 (+1.15% 5d).",
+    "Override note: Nifty -0.96% to 25,280 on Dec 24 (one-month low; IT and FMCG led the fall on US rate worries); FIIs sold \u20b91,855 cr, DIIs bought \u20b92,211 cr; VIX low at 12.7. GIFT Nifty roughly flat; thin year-end week with weekly expiry Tue: slightly smaller size, mild short lean."
   ]
 }

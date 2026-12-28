@@ -20,11 +20,12 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Auto": 0.1
+    "IT": -0.1,
+    "FMCG": -0.1
   },
-  "risk_multiplier": 0.9,
+  "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.0,
-  "note": "Nifty +0.24% to 25,526 on Dec 23, ending a two-day fall (banks, realty, auto up; IT -1.4%); FII flows flat (+₹14 cr). US rallied overnight (Dow above 50,000, Nasdaq +1.1%) on falling oil and a 6-month US-China trade-truce extension. Pre-holiday session (market shut Fri): near-normal size, no lean.",
-  "expires": "2026-12-24"
+  "intraday_bias": -0.1,
+  "note": "Nifty -0.96% to 25,280 on Dec 24 (one-month low; IT and FMCG led the fall on US rate worries); FIIs sold ₹1,855 cr, DIIs bought ₹2,211 cr; VIX low at 12.7. GIFT Nifty roughly flat; thin year-end week with weekly expiry Tue: slightly smaller size, mild short lean.",
+  "expires": "2026-12-28"
 }

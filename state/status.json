@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-28T10:25:00+05:30",
-  "equity": 566974.81,
+  "time": "2026-12-28T10:30:01+05:30",
+  "equity": 567019.52,
   "cash": 255161.51,
-  "pnl_total": 66974.81,
+  "pnl_total": 67019.52,
   "regime": "risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2826.3,
-      "unrealized": 1399.35,
+      "mark": 2821.0,
+      "unrealized": 1372.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 512.1,
-      "unrealized": -188.92,
+      "mark": 511.75,
+      "unrealized": -201.17,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1589.1,
-      "unrealized": -470.1,
+      "mark": 1585.1,
+      "unrealized": -494.1,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 985.0,
-      "unrealized": 349.0,
+      "mark": 986.25,
+      "unrealized": 365.25,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 890.45,
-      "unrealized": -157.91,
+      "mark": 894.0,
+      "unrealized": -90.46,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 143.67,
-      "unrealized": -227.29,
+      "mark": 143.71,
+      "unrealized": -223.53,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 709.55,
-      "unrealized": 335.71,
+      "mark": 710.05,
+      "unrealized": 342.21,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 785.25,
-      "unrealized": -91.7,
+      "mark": 784.35,
+      "unrealized": -109.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12891.0,
-      "unrealized": 102.03,
+      "mark": 12877.0,
+      "unrealized": 88.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 407.75,
-      "unrealized": 1358.76,
+      "mark": 409.05,
+      "unrealized": 1409.46,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1920.7,
-      "unrealized": 193.84,
+      "mark": 1920.6,
+      "unrealized": 193.04,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3872.0,
-      "unrealized": -378.24,
+      "mark": 3850.0,
+      "unrealized": -422.24,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1635.5,
-      "unrealized": -152.91,
+      "mark": 1633.6,
+      "unrealized": -170.01,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2302.9,
-      "unrealized": 483.42,
+      "mark": 2301.7,
+      "unrealized": 476.22,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5621.5,
-      "unrealized": 312.44,
+      "mark": 5627.0,
+      "unrealized": 323.44,
       "stop": null
     },
     {
@@ -177,8 +177,8 @@
       "exchange": "BSE",
       "qty": -132,
       "avg": 2261.89,
-      "mark": 2269.4,
-      "unrealized": -991.32,
+      "mark": 2270.9,
+      "unrealized": -1189.32,
       "stop": 2276.7524
     },
     {
@@ -188,12 +188,10 @@
       "exchange": "BSE",
       "qty": 193,
       "avg": 1349.66,
-      "mark": 1347.4,
-      "unrealized": -436.18,
+      "mark": 1348.7,
+      "unrealized": -185.28,
       "stop": 1339.5601814418533
     }
   ],
-  "events": [
-    "EXIT APLAPOLLO stop @ 1602.56 net -2131"
-  ]
+  "events": []
 }

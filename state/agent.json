@@ -5,14 +5,17 @@
     "intraday_realized": 61718.784879144274,
     "equity": 565807.1104126583
   },
-  "lt_rebalanced": "2026-12-28",
-  "last_tick": "2026-12-29T09:40:01+05:30",
+  "lt_rebalanced": "2026-12-29",
+  "last_tick": "2026-12-29T09:45:00+05:30",
   "eod": "2026-12-28",
   "eod_day": "2026-12-28",
   "lt_last_full": "2026-12-07",
   "lt_version": 2,
   "holiday": "2026-12-25",
   "traded_today": {
-    "2026-12-29": []
+    "2026-12-29": [
+      "TVSMOTOR",
+      "INDIGO"
+    ]
   }
 }

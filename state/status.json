@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-29T09:40:01+05:30",
-  "equity": 566696.63,
-  "cash": 363557.8,
-  "pnl_total": 66696.63,
+  "time": "2026-12-29T09:45:00+05:30",
+  "equity": 566121.57,
+  "cash": 183541.82,
+  "pnl_total": 66121.57,
   "regime": "risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2861.6,
-      "unrealized": 1575.85,
+      "mark": 2856.0,
+      "unrealized": 1547.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 516.9,
-      "unrealized": -20.92,
+      "mark": 517.45,
+      "unrealized": -1.67,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1589.4,
-      "unrealized": -468.3,
+      "mark": 1587.5,
+      "unrealized": -479.7,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 1012.9,
-      "unrealized": 711.7,
+      "mark": 1011.4,
+      "unrealized": 692.2,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 907.0,
-      "unrealized": 156.54,
+      "mark": 907.15,
+      "unrealized": 159.39,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 142.47,
-      "unrealized": -340.09,
+      "mark": 142.58,
+      "unrealized": -329.75,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 718.15,
-      "unrealized": 447.51,
+      "mark": 717.85,
+      "unrealized": 443.61,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 784.35,
-      "unrealized": -109.7,
+      "mark": 784.15,
+      "unrealized": -113.7,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 412.6,
-      "unrealized": 1547.91,
+      "mark": 411.6,
+      "unrealized": 1508.91,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1941.2,
-      "unrealized": 357.84,
+      "mark": 1941.9,
+      "unrealized": 363.44,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3850.8,
-      "unrealized": -420.64,
+      "mark": 3845.4,
+      "unrealized": -431.44,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1654.5,
-      "unrealized": 18.09,
+      "mark": 1654.1,
+      "unrealized": 14.49,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2348.0,
-      "unrealized": 754.02,
+      "mark": 2358.0,
+      "unrealized": 814.02,
       "stop": null
     },
     {
@@ -166,10 +166,35 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5500.0,
-      "unrealized": 69.44,
+      "mark": 5481.0,
+      "unrealized": 31.44,
       "stop": null
+    },
+    {
+      "key": "MIS:TVSMOTOR",
+      "book": "intraday",
+      "symbol": "TVSMOTOR",
+      "exchange": "NSE",
+      "qty": 104,
+      "avg": 4335.6,
+      "mark": 4334.3,
+      "unrealized": -135.2,
+      "stop": 4308.2942
+    },
+    {
+      "key": "MIS:INDIGO",
+      "book": "intraday",
+      "symbol": "INDIGO",
+      "exchange": "BSE",
+      "qty": 84,
+      "avg": 5340.75,
+      "mark": 5337.55,
+      "unrealized": -268.8,
+      "stop": 5305.375
     }
   ],
-  "events": []
+  "events": [
+    "ENTRY LONG 104 TVSMOTOR @ 4334.30 on NSE stop 4308.29 target 4412.32 (ORB long (OR 4234.00-4324.10, vol x2.0))",
+    "ENTRY LONG 84 INDIGO @ 5337.55 on BSE stop 5305.38 target 5434.07 (ORB long (OR 5312.50-5352.50, vol x3.1))"
+  ]
 }

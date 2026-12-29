@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-29T14:10:01+05:30",
-  "equity": 557129.78,
-  "cash": 267279.78,
-  "pnl_total": 57129.78,
+  "time": "2026-12-29T14:15:01+05:30",
+  "equity": 556490.6,
+  "cash": 353743.68,
+  "pnl_total": 56490.6,
   "regime": "risk_on",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2864.5,
-      "unrealized": 1590.35,
+      "mark": 2863.8,
+      "unrealized": 1586.85,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 514.75,
-      "unrealized": -96.17,
+      "mark": 514.55,
+      "unrealized": -103.17,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1589.5,
-      "unrealized": -467.7,
+      "mark": 1586.8,
+      "unrealized": -483.9,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 1006.65,
-      "unrealized": 630.45,
+      "mark": 1006.5,
+      "unrealized": 628.5,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 908.7,
-      "unrealized": 188.84,
+      "mark": 908.85,
+      "unrealized": 191.69,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 140.5,
-      "unrealized": -525.27,
+      "mark": 140.58,
+      "unrealized": -517.75,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 726.65,
-      "unrealized": 558.01,
+      "mark": 725.45,
+      "unrealized": 542.41,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 13193.0,
-      "unrealized": 404.03,
+      "mark": 13200.0,
+      "unrealized": 411.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 409.65,
-      "unrealized": 1432.86,
+      "mark": 409.85,
+      "unrealized": 1440.66,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3842.6,
-      "unrealized": -437.04,
+      "mark": 3840.1,
+      "unrealized": -442.04,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1644.3,
-      "unrealized": -73.71,
+      "mark": 1643.3,
+      "unrealized": -82.71,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2354.3,
-      "unrealized": 791.82,
+      "mark": 2352.9,
+      "unrealized": 783.42,
       "stop": null
     },
     {
@@ -166,21 +166,12 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5468.5,
-      "unrealized": 6.44,
+      "mark": 5466.5,
+      "unrealized": 2.44,
       "stop": null
-    },
-    {
-      "key": "MIS:INDIGO",
-      "book": "intraday",
-      "symbol": "INDIGO",
-      "exchange": "BSE",
-      "qty": 84,
-      "avg": 5340.75,
-      "mark": 5309.0,
-      "unrealized": -2667.0,
-      "stop": 5305.375
     }
   ],
-  "events": []
+  "events": [
+    "EXIT INDIGO stop @ 5305.38 net -3318"
+  ]
 }

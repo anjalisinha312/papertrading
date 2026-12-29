@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "regime": "risk_on",
-  "regime_score": 2.53,
+  "regime_score": 2.63,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.42,
-  "intraday_bias": 0.2,
-  "intraday_edge_scale": 0.5,
+  "risk_multiplier": 0.64,
+  "intraday_bias": 0.3,
+  "intraday_edge_scale": 0.75,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0952,
-    "longterm": 0.0003,
+    "intraday": 0.0844,
+    "longterm": -0.0009,
     "tilt_to_longterm": -0.15
   },
   "intraday_params": {
     "mode": "orb",
     "orb_minutes": 15,
-    "volume_mult": 1.5,
+    "volume_mult": 2.0,
     "target_r": 3.0,
     "stop_atr": 1.5,
     "exit_mode": "fixed",
@@ -26,41 +26,41 @@
     "max_risk_pct": 0.02
   },
   "tuning": {
-    "adopted": false,
+    "adopted": true,
     "candidate": {
       "mode": "orb",
       "orb_minutes": 15,
-      "volume_mult": 1.5,
-      "target_r": 2.0,
-      "stop_atr": 2.5,
+      "volume_mult": 2.0,
+      "target_r": 3.0,
+      "stop_atr": 1.5,
       "min_risk_pct": 0.006,
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": -3947.8005040809603,
-      "trades": 78,
-      "win_rate": 0.4358974358974359,
-      "profit_factor": 0.8864169798512037,
-      "avg": -50.61282697539693
+      "net": 1827.0129898802797,
+      "trades": 48,
+      "win_rate": 0.4166666666666667,
+      "profit_factor": 1.077277087693798,
+      "avg": 38.06277062250583
     },
     "current_test": {
-      "net": -9917.804834771032,
-      "trades": 78,
-      "win_rate": 0.358974358974359,
-      "profit_factor": 0.7631424160481125,
-      "avg": -127.15134403552605
+      "net": -7549.326033092651,
+      "trades": 79,
+      "win_rate": 0.3670886075949367,
+      "profit_factor": 0.8235765923803146,
+      "avg": -95.56108902648926
     },
-    "reason": "candidate lost money in validation"
+    "reason": "candidate clearly beat current params in validation"
   },
   "notes": [
-    "Regime: risk on (Nifty 25280.4, 20-EMA 25558.63, 50-EMA 25010.63, 200-SMA 24016.73).",
+    "Regime: risk on (Nifty 25280.4, 20-EMA 25558.63, 50-EMA 25010.62, 200-SMA 24016.73).",
     "India VIX 12.66 (-10.6% over 5 days).",
-    "Breadth: 45.1% of tracked stocks above 50-DMA, A/D 43/172, 13 near 52-week highs.",
-    "Global cue (US + Asia last session): +0.38%.",
-    "Leading sectors (relative strength): Pharma, Defence, Healthcare. Lagging: ETF-Global, Cement, ETF-Silver.",
-    "Brent crude: 87.17 (-3.17% 5d).",
-    "USD/INR: 92.93 (+0.69% 5d).",
-    "US 10Y yield: 5.03 (+1.15% 5d).",
-    "Override note: Nifty -0.96% to 25,280 on Dec 24 (one-month low; IT and FMCG led the fall on US rate worries); FIIs sold \u20b91,855 cr, DIIs bought \u20b92,211 cr; VIX low at 12.7. GIFT Nifty roughly flat; thin year-end week with weekly expiry Tue: slightly smaller size, mild short lean."
+    "Breadth: 45.1% of tracked stocks above 50-DMA, A/D 42/173, 13 near 52-week highs.",
+    "Global cue (US + Asia last session): +0.04%.",
+    "Leading sectors (relative strength): Pharma, Defence, Healthcare. Lagging: Infra, ETF-Silver, Cement.",
+    "Brent crude: 88.64 (-1.53% 5d).",
+    "USD/INR: 92.84 (+0.59% 5d).",
+    "US 10Y yield: 5.04 (+1.14% 5d).",
+    "Override note: Nifty +0.44% to 25,391 on Dec 28, rebounding 227 pts off the low (IT, realty and private banks led; media weakest). FII selling reported heavy (one source, about \u20b99,700 cr) against DII buying. Weekly expiry today in a thin year-end week: slightly smaller size, no lean."
   ]
 }

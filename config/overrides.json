@@ -20,12 +20,11 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "IT": -0.1,
-    "FMCG": -0.1
+    "Media": -0.1
   },
   "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.1,
-  "note": "Nifty -0.96% to 25,280 on Dec 24 (one-month low; IT and FMCG led the fall on US rate worries); FIIs sold ₹1,855 cr, DIIs bought ₹2,211 cr; VIX low at 12.7. GIFT Nifty roughly flat; thin year-end week with weekly expiry Tue: slightly smaller size, mild short lean.",
-  "expires": "2026-12-28"
+  "intraday_bias": 0.0,
+  "note": "Nifty +0.44% to 25,391 on Dec 28, rebounding 227 pts off the low (IT, realty and private banks led; media weakest). FII selling reported heavy (one source, about ₹9,700 cr) against DII buying. Weekly expiry today in a thin year-end week: slightly smaller size, no lean.",
+  "expires": "2026-12-29"
 }

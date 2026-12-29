@@ -16,7 +16,7 @@
    "trades_closed": 85,
    "win_rate_pct": 58.8,
    "charges_paid": 11582.19,
-   "max_drawdown_pct": -2.58,
+   "max_drawdown_pct": -2.55,
    "market_mood": "risk on",
    "longterm_share_pct": 40.0,
    "intraday_share_pct": 58.0,
@@ -115,9 +115,9 @@
    "point": "close"
   },
   {
-   "date": "2026-12-29T15:25",
-   "equity": 556353.09,
-   "point": "latest"
+   "date": "2026-12-29T15:30",
+   "equity": 556502.47,
+   "point": "close"
   }
  ],
  "holdings": [
@@ -4090,16 +4090,16 @@
  "daily_pnl": [
   {
    "date": "2026-12-29",
-   "status": "so far",
-   "profit": -9706.25,
-   "profit_pct": -1.71,
-   "intraday": -9814.12,
-   "longterm": 107.87,
-   "charges": null,
+   "status": "closed",
+   "profit": -9556.87,
+   "profit_pct": -1.69,
+   "intraday": -9814.11,
+   "longterm": 257.24,
+   "charges": 632.02,
    "trades": 3,
    "wins": 0,
-   "equity": 556353.09,
-   "profit_total": 56353.09
+   "equity": 556502.47,
+   "profit_total": 56502.47
   },
   {
    "date": "2026-12-28",

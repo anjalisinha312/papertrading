@@ -1,22 +1,22 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-30 11:50",
+   "as_of": "2026-12-30 11:55",
    "start_capital": 500000.0,
-   "equity": 553995.86,
-   "profit_total": 53995.86,
-   "profit_total_pct": 10.799,
-   "profit_today": -2506.61,
-   "profit_month": 53995.86,
+   "equity": 553148.01,
+   "profit_total": 53148.01,
+   "profit_total_pct": 10.63,
+   "profit_today": -3354.46,
+   "profit_month": 53148.01,
    "cash": 294353.32,
-   "invested_longterm": 202768.94,
-   "unrealized": 5690.39,
+   "invested_longterm": 202579.09,
+   "unrealized": 4842.54,
    "realized": 48586.3,
    "holdings": 16,
    "trades_closed": 87,
    "win_rate_pct": 57.5,
    "charges_paid": 11916.0,
-   "max_drawdown_pct": -2.99,
+   "max_drawdown_pct": -3.14,
    "market_mood": "risk on",
    "longterm_share_pct": 40.0,
    "intraday_share_pct": 58.0,
@@ -120,8 +120,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-30T11:50",
-   "equity": 553995.86,
+   "date": "2026-12-30T11:55",
+   "equity": 553148.01,
    "point": "latest"
   }
  ],
@@ -133,10 +133,10 @@
    "exchange": "BSE",
    "qty": 1400,
    "avg_price": 197.82,
-   "price_now": 198.88,
-   "value": 278432.0,
-   "gain": 1484.0,
-   "gain_pct": 0.54
+   "price_now": 198.41,
+   "value": 277774.0,
+   "gain": 826.0,
+   "gain_pct": 0.3
   },
   {
    "symbol": "KOTAKBANK",
@@ -145,10 +145,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 522.25,
-   "value": 18278.75,
-   "gain": 166.33,
-   "gain_pct": 0.92
+   "price_now": 521.35,
+   "value": 18247.25,
+   "gain": 134.83,
+   "gain_pct": 0.74
   },
   {
    "symbol": "INDHOTEL",
@@ -169,10 +169,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 413.3,
-   "value": 16118.7,
-   "gain": 1575.21,
-   "gain_pct": 10.83
+   "price_now": 413.0,
+   "value": 16107.0,
+   "gain": 1563.51,
+   "gain_pct": 10.75
   },
   {
    "symbol": "DLF",
@@ -181,10 +181,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 784.45,
-   "value": 15689.0,
-   "gain": -107.7,
-   "gain_pct": -0.68
+   "price_now": 783.15,
+   "value": 15663.0,
+   "gain": -133.7,
+   "gain_pct": -0.85
   },
   {
    "symbol": "AUROPHARMA",
@@ -193,10 +193,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1946.3,
-   "value": 15570.4,
-   "gain": 398.64,
-   "gain_pct": 2.63
+   "price_now": 1942.5,
+   "value": 15540.0,
+   "gain": 368.24,
+   "gain_pct": 2.43
   },
   {
    "symbol": "ICICIBANK",
@@ -205,10 +205,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1643.8,
-   "value": 14794.2,
-   "gain": -78.21,
-   "gain_pct": -0.53
+   "price_now": 1642.9,
+   "value": 14786.1,
+   "gain": -86.31,
+   "gain_pct": -0.58
   },
   {
    "symbol": "PHOENIXLTD",
@@ -217,10 +217,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2385.0,
-   "value": 14310.0,
-   "gain": 976.02,
-   "gain_pct": 7.32
+   "price_now": 2389.2,
+   "value": 14335.2,
+   "gain": 1001.22,
+   "gain_pct": 7.51
   },
   {
    "symbol": "PNB",
@@ -229,10 +229,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 142.66,
-   "value": 13410.04,
-   "gain": -322.23,
-   "gain_pct": -2.35
+   "price_now": 142.51,
+   "value": 13395.94,
+   "gain": -336.33,
+   "gain_pct": -2.45
   },
   {
    "symbol": "SONACOMS",
@@ -241,22 +241,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 1018.0,
-   "value": 13234.0,
-   "gain": 778.0,
-   "gain_pct": 6.25
-  },
-  {
-   "symbol": "DIVISLAB",
-   "book": "Long-term",
-   "sector": "Pharma",
-   "exchange": "BSE",
-   "qty": 1,
-   "avg_price": 12788.97,
-   "price_now": 13089.0,
-   "value": 13089.0,
-   "gain": 300.03,
-   "gain_pct": 2.35
+   "price_now": 1015.4,
+   "value": 13200.2,
+   "gain": 744.2,
+   "gain_pct": 5.97
   },
   {
    "symbol": "LAURUSLABS",
@@ -265,10 +253,22 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2613.0,
-   "value": 13065.0,
-   "gain": 332.85,
-   "gain_pct": 2.61
+   "price_now": 2607.5,
+   "value": 13037.5,
+   "gain": 305.35,
+   "gain_pct": 2.4
+  },
+  {
+   "symbol": "DIVISLAB",
+   "book": "Long-term",
+   "sector": "Pharma",
+   "exchange": "BSE",
+   "qty": 1,
+   "avg_price": 12788.97,
+   "price_now": 13036.0,
+   "value": 13036.0,
+   "gain": 247.03,
+   "gain_pct": 1.93
   },
   {
    "symbol": "HAL",
@@ -277,10 +277,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5433.5,
-   "value": 10867.0,
-   "gain": -63.56,
-   "gain_pct": -0.58
+   "price_now": 5434.0,
+   "value": 10868.0,
+   "gain": -62.56,
+   "gain_pct": -0.57
   },
   {
    "symbol": "PVRINOX",
@@ -289,10 +289,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1609.2,
-   "value": 9655.2,
-   "gain": -349.5,
-   "gain_pct": -3.49
+   "price_now": 1617.3,
+   "value": 9703.8,
+   "gain": -300.9,
+   "gain_pct": -3.01
   },
   {
    "symbol": "KALYANKJIL",
@@ -301,10 +301,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 727.05,
-   "value": 9451.65,
-   "gain": 563.21,
-   "gain_pct": 6.34
+   "price_now": 727.7,
+   "value": 9460.1,
+   "gain": 571.66,
+   "gain_pct": 6.43
   },
   {
    "symbol": "MCX",
@@ -313,10 +313,10 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 3821.0,
-   "value": 7642.0,
-   "gain": -480.24,
-   "gain_pct": -5.91
+   "price_now": 3802.5,
+   "value": 7605.0,
+   "gain": -517.24,
+   "gain_pct": -6.37
   }
  ],
  "orders": [
@@ -4205,15 +4205,15 @@
   {
    "date": "2026-12-30",
    "status": "so far",
-   "profit": -2506.61,
-   "profit_pct": -0.45,
+   "profit": -3354.46,
+   "profit_pct": -0.6,
    "intraday": -3956.27,
-   "longterm": 1449.66,
+   "longterm": 601.81,
    "charges": null,
    "trades": 2,
    "wins": 0,
-   "equity": 553995.86,
-   "profit_total": 53995.86
+   "equity": 553148.01,
+   "profit_total": 53148.01
   },
   {
    "date": "2026-12-29",

@@ -20,11 +20,14 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Media": -0.1
+    "Banks": -0.1,
+    "Media": -0.1,
+    "Realty": -0.1,
+    "Pharma": 0.1
   },
-  "risk_multiplier": 0.85,
+  "risk_multiplier": 0.8,
   "longterm_tilt": 0.0,
-  "intraday_bias": 0.0,
-  "note": "Nifty +0.44% to 25,391 on Dec 28, rebounding 227 pts off the low (IT, realty and private banks led; media weakest). FII selling reported heavy (one source, about ₹9,700 cr) against DII buying. Weekly expiry today in a thin year-end week: slightly smaller size, no lean.",
-  "expires": "2026-12-29"
+  "intraday_bias": -0.1,
+  "note": "Nifty -0.46% to 25,275 on Dec 29 (lowest in over a month) as crude rose on fresh Strait of Hormuz shipping attacks; PSU banks, media and realty weakest, pharma the only gainer. Oil risk and a soft tape: smaller size, mild short lean.",
+  "expires": "2026-12-30"
 }

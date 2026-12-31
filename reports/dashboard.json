@@ -1,22 +1,22 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-31 11:10",
+   "as_of": "2026-12-31 11:15",
    "start_capital": 500000.0,
-   "equity": 550430.41,
-   "profit_total": 50430.41,
-   "profit_total_pct": 10.086,
-   "profit_today": -824.82,
-   "profit_month": 50430.41,
+   "equity": 551403.49,
+   "profit_total": 51403.49,
+   "profit_total_pct": 10.281,
+   "profit_today": 148.26,
+   "profit_month": 51403.49,
    "cash": 256077.31,
-   "invested_longterm": 200850.45,
-   "unrealized": 4276.88,
+   "invested_longterm": 200677.93,
+   "unrealized": 5249.96,
    "realized": 46518.96,
    "holdings": 17,
    "trades_closed": 88,
    "win_rate_pct": 56.8,
    "charges_paid": 12149.94,
-   "max_drawdown_pct": -3.62,
+   "max_drawdown_pct": -3.47,
    "market_mood": "neutral",
    "longterm_share_pct": 40.0,
    "intraday_share_pct": 58.0,
@@ -125,8 +125,8 @@
    "point": "close"
   },
   {
-   "date": "2026-12-31T11:10",
-   "equity": 550430.41,
+   "date": "2026-12-31T11:15",
+   "equity": 551403.49,
    "point": "latest"
   }
  ],
@@ -138,10 +138,10 @@
    "exchange": "NSE",
    "qty": 276,
    "avg_price": 842.45,
-   "price_now": 842.5,
-   "value": 232530.0,
-   "gain": 13.8,
-   "gain_pct": 0.01
+   "price_now": 844.75,
+   "value": 233151.0,
+   "gain": 634.8,
+   "gain_pct": 0.27
   },
   {
    "symbol": "KOTAKBANK",
@@ -150,10 +150,10 @@
    "exchange": "NSE",
    "qty": 35,
    "avg_price": 517.5,
-   "price_now": 512.75,
-   "value": 17946.25,
-   "gain": -166.17,
-   "gain_pct": -0.92
+   "price_now": 512.1,
+   "value": 17923.5,
+   "gain": -188.92,
+   "gain_pct": -1.04
   },
   {
    "symbol": "INDHOTEL",
@@ -162,10 +162,10 @@
    "exchange": "NSE",
    "qty": 19,
    "avg_price": 898.76,
-   "price_now": 914.95,
-   "value": 17384.05,
-   "gain": 307.59,
-   "gain_pct": 1.8
+   "price_now": 913.85,
+   "value": 17363.15,
+   "gain": 286.69,
+   "gain_pct": 1.68
   },
   {
    "symbol": "ETERNAL",
@@ -174,10 +174,10 @@
    "exchange": "NSE",
    "qty": 39,
    "avg_price": 372.91,
-   "price_now": 409.35,
-   "value": 15964.65,
-   "gain": 1421.16,
-   "gain_pct": 9.77
+   "price_now": 409.4,
+   "value": 15966.6,
+   "gain": 1423.11,
+   "gain_pct": 9.79
   },
   {
    "symbol": "DLF",
@@ -186,10 +186,10 @@
    "exchange": "NSE",
    "qty": 20,
    "avg_price": 789.83,
-   "price_now": 773.75,
-   "value": 15475.0,
-   "gain": -321.7,
-   "gain_pct": -2.04
+   "price_now": 773.8,
+   "value": 15476.0,
+   "gain": -320.7,
+   "gain_pct": -2.03
   },
   {
    "symbol": "AUROPHARMA",
@@ -198,10 +198,10 @@
    "exchange": "NSE",
    "qty": 8,
    "avg_price": 1896.47,
-   "price_now": 1917.7,
-   "value": 15341.6,
-   "gain": 169.84,
-   "gain_pct": 1.12
+   "price_now": 1914.9,
+   "value": 15319.2,
+   "gain": 147.44,
+   "gain_pct": 0.97
   },
   {
    "symbol": "ICICIBANK",
@@ -210,10 +210,10 @@
    "exchange": "BSE",
    "qty": 9,
    "avg_price": 1652.49,
-   "price_now": 1627.1,
-   "value": 14643.9,
-   "gain": -228.51,
-   "gain_pct": -1.54
+   "price_now": 1626.8,
+   "value": 14641.2,
+   "gain": -231.21,
+   "gain_pct": -1.55
   },
   {
    "symbol": "PHOENIXLTD",
@@ -222,10 +222,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 2222.33,
-   "price_now": 2395.3,
-   "value": 14371.8,
-   "gain": 1037.82,
-   "gain_pct": 7.78
+   "price_now": 2393.0,
+   "value": 14358.0,
+   "gain": 1024.02,
+   "gain_pct": 7.68
   },
   {
    "symbol": "PNB",
@@ -234,10 +234,10 @@
    "exchange": "NSE",
    "qty": 94,
    "avg_price": 146.09,
-   "price_now": 142.95,
-   "value": 13437.3,
-   "gain": -294.97,
-   "gain_pct": -2.15
+   "price_now": 142.37,
+   "value": 13382.78,
+   "gain": -349.49,
+   "gain_pct": -2.54
   },
   {
    "symbol": "LAURUSLABS",
@@ -246,10 +246,10 @@
    "exchange": "BSE",
    "qty": 5,
    "avg_price": 2546.43,
-   "price_now": 2632.0,
-   "value": 13160.0,
-   "gain": 427.85,
-   "gain_pct": 3.36
+   "price_now": 2628.7,
+   "value": 13143.5,
+   "gain": 411.35,
+   "gain_pct": 3.23
   },
   {
    "symbol": "SONACOMS",
@@ -258,10 +258,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 958.15,
-   "price_now": 1003.0,
-   "value": 13039.0,
-   "gain": 583.0,
-   "gain_pct": 4.68
+   "price_now": 1004.85,
+   "value": 13063.05,
+   "gain": 607.05,
+   "gain_pct": 4.87
   },
   {
    "symbol": "DIVISLAB",
@@ -270,10 +270,10 @@
    "exchange": "BSE",
    "qty": 1,
    "avg_price": 12788.97,
-   "price_now": 12979.0,
-   "value": 12979.0,
-   "gain": 190.03,
-   "gain_pct": 1.49
+   "price_now": 12949.0,
+   "value": 12949.0,
+   "gain": 160.03,
+   "gain_pct": 1.25
   },
   {
    "symbol": "HAL",
@@ -282,10 +282,10 @@
    "exchange": "BSE",
    "qty": 2,
    "avg_price": 5465.28,
-   "price_now": 5348.5,
-   "value": 10697.0,
-   "gain": -233.56,
-   "gain_pct": -2.14
+   "price_now": 5347.5,
+   "value": 10695.0,
+   "gain": -235.56,
+   "gain_pct": -2.16
   },
   {
    "symbol": "PVRINOX",
@@ -294,10 +294,10 @@
    "exchange": "BSE",
    "qty": 6,
    "avg_price": 1667.45,
-   "price_now": 1593.2,
-   "value": 9559.2,
-   "gain": -445.5,
-   "gain_pct": -4.45
+   "price_now": 1592.0,
+   "value": 9552.0,
+   "gain": -452.7,
+   "gain_pct": -4.52
   },
   {
    "symbol": "KALYANKJIL",
@@ -306,10 +306,10 @@
    "exchange": "BSE",
    "qty": 13,
    "avg_price": 683.73,
-   "price_now": 697.5,
-   "value": 9067.5,
-   "gain": 179.06,
-   "gain_pct": 2.01
+   "price_now": 697.35,
+   "value": 9065.55,
+   "gain": 177.11,
+   "gain_pct": 1.99
   },
   {
    "symbol": "MCX",
@@ -318,10 +318,10 @@
    "exchange": "NSE",
    "qty": 2,
    "avg_price": 4061.12,
-   "price_now": 3892.1,
-   "value": 7784.2,
-   "gain": -338.04,
-   "gain_pct": -4.16
+   "price_now": 3889.7,
+   "value": 7779.4,
+   "gain": -342.84,
+   "gain_pct": -4.22
   },
   {
    "symbol": "WAAREEENER",
@@ -330,10 +330,10 @@
    "exchange": "BSE",
    "qty": -122,
    "avg_price": 1844.69,
-   "price_now": 1828.5,
-   "value": -223077.0,
-   "gain": 1975.18,
-   "gain_pct": 0.88
+   "price_now": 1824.2,
+   "value": -222552.4,
+   "gain": 2499.78,
+   "gain_pct": 1.11
   }
  ],
  "orders": [
@@ -4277,15 +4277,15 @@
   {
    "date": "2026-12-31",
    "status": "so far",
-   "profit": -824.82,
-   "profit_pct": -0.15,
+   "profit": 148.26,
+   "profit_pct": 0.03,
    "intraday": 0.0,
-   "longterm": -824.82,
+   "longterm": 148.26,
    "charges": null,
    "trades": 0,
    "wins": 0,
-   "equity": 550430.41,
-   "profit_total": 50430.41
+   "equity": 551403.49,
+   "profit_total": 51403.49
   },
   {
    "date": "2026-12-30",

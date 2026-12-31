@@ -1,0 +1,787 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:52:42+05:30",
+  "regime": {
+    "label": "neutral",
+    "score": 0.7,
+    "risk_multiplier": 0.85,
+    "longterm_tilt": 0.0,
+    "intraday_bias": 0.0,
+    "trend_score": 1.64,
+    "nifty": 25274.85,
+    "ema20": 25517.13,
+    "ema50": 25035.3,
+    "sma200": 24023.83,
+    "slope20_5d_pct": -0.36,
+    "vix": 13.1,
+    "vix_5d_chg_pct": -3.8,
+    "realized_vol_20d": 9.1
+  },
+  "global_cue_pct": 0.05,
+  "market_news_sentiment": -0.12,
+  "breadth": {
+    "stocks": 215,
+    "pct_above_50dma": 45.1,
+    "pct_above_200dma": 44.2,
+    "advances": 78,
+    "declines": 134,
+    "ad_ratio": 0.58,
+    "near_52w_high": 17
+  },
+  "sectors": {
+    "Pharma": {
+      "rs_1m": 10.13,
+      "rs_3m": 3.53,
+      "ret_5d": 0.56,
+      "score": 2.26,
+      "members": 13
+    },
+    "Healthcare": {
+      "rs_1m": 4.94,
+      "rs_3m": -3.58,
+      "ret_5d": -1.42,
+      "score": 0.75,
+      "members": 3
+    },
+    "Defence": {
+      "rs_1m": 1.58,
+      "rs_3m": -7.55,
+      "ret_5d": -2.65,
+      "score": -0.19,
+      "members": 9
+    },
+    "Banks": {
+      "rs_1m": -1.18,
+      "rs_3m": -0.35,
+      "ret_5d": -0.45,
+      "score": -0.26,
+      "members": 17
+    },
+    "IT": {
+      "rs_1m": -2.36,
+      "rs_3m": 2.66,
+      "ret_5d": -3.45,
+      "score": -0.29,
+      "members": 14
+    },
+    "ETF-Equity": {
+      "rs_1m": -1.04,
+      "rs_3m": -1.54,
+      "ret_5d": -1.35,
+      "score": -0.31,
+      "members": 6
+    },
+    "Auto": {
+      "rs_1m": 1.17,
+      "rs_3m": -8.69,
+      "ret_5d": -0.17,
+      "score": -0.34,
+      "members": 14
+    },
+    "Consumer": {
+      "rs_1m": -0.47,
+      "rs_3m": -8.65,
+      "ret_5d": -2.52,
+      "score": -0.67,
+      "members": 16
+    },
+    "Energy": {
+      "rs_1m": -0.88,
+      "rs_3m": -9.44,
+      "ret_5d": -0.4,
+      "score": -0.81,
+      "members": 9
+    },
+    "CapitalGoods": {
+      "rs_1m": 3.21,
+      "rs_3m": -22.51,
+      "ret_5d": -2.74,
+      "score": -0.86,
+      "members": 11
+    },
+    "Realty": {
+      "rs_1m": -4.91,
+      "rs_3m": -1.58,
+      "ret_5d": -2.69,
+      "score": -1.09,
+      "members": 6
+    },
+    "Financials": {
+      "rs_1m": -2.5,
+      "rs_3m": -10.26,
+      "ret_5d": -0.59,
+      "score": -1.18,
+      "members": 28
+    },
+    "ETF-Gold": {
+      "rs_1m": 2.84,
+      "rs_3m": -27.4,
+      "ret_5d": 0.12,
+      "score": -1.26,
+      "members": 1
+    },
+    "Telecom": {
+      "rs_1m": -4.21,
+      "rs_3m": -8.43,
+      "ret_5d": -3.66,
+      "score": -1.4,
+      "members": 3
+    },
+    "Power": {
+      "rs_1m": -2.25,
+      "rs_3m": -15.8,
+      "ret_5d": 0.02,
+      "score": -1.5,
+      "members": 14
+    },
+    "Chemicals": {
+      "rs_1m": -3.22,
+      "rs_3m": -12.9,
+      "ret_5d": -3.15,
+      "score": -1.5,
+      "members": 8
+    },
+    "FMCG": {
+      "rs_1m": -3.83,
+      "rs_3m": -12.7,
+      "ret_5d": -2.55,
+      "score": -1.61,
+      "members": 11
+    },
+    "Infra": {
+      "rs_1m": -5.06,
+      "rs_3m": -17.08,
+      "ret_5d": -1.15,
+      "score": -2.15,
+      "members": 11
+    },
+    "Metals": {
+      "rs_1m": -3.1,
+      "rs_3m": -25.9,
+      "ret_5d": -1.91,
+      "score": -2.35,
+      "members": 10
+    },
+    "Cement": {
+      "rs_1m": -6.68,
+      "rs_3m": -17.87,
+      "ret_5d": 0.61,
+      "score": -2.53,
+      "members": 6
+    },
+    "ETF-Global": {
+      "rs_1m": -5.3,
+      "rs_3m": -23.5,
+      "ret_5d": -2.83,
+      "score": -2.63,
+      "members": 1
+    },
+    "ETF-Silver": {
+      "rs_1m": 1.67,
+      "rs_3m": -45.12,
+      "ret_5d": 0.79,
+      "score": -2.67,
+      "members": 1
+    },
+    "Media": {
+      "rs_1m": -12.7,
+      "rs_3m": -4.38,
+      "ret_5d": -6.09,
+      "score": -2.83,
+      "members": 3
+    }
+  },
+  "quotes": {
+    "^GSPC": {
+      "name": "S&P 500",
+      "last": 7331.44,
+      "date": "2026-12-30",
+      "chg_1d": -0.84,
+      "chg_5d": 0.18,
+      "chg_1m": -0.18
+    },
+    "^IXIC": {
+      "name": "Nasdaq",
+      "last": 24729.82,
+      "date": "2026-12-30",
+      "chg_1d": -0.83,
+      "chg_5d": -0.07,
+      "chg_1m": 1.02
+    },
+    "^DJI": {
+      "name": "Dow Jones",
+      "last": 49962.51,
+      "date": "2026-12-30",
+      "chg_1d": -0.98,
+      "chg_5d": 0.36,
+      "chg_1m": -1.69
+    },
+    "^N225": {
+      "name": "Nikkei 225",
+      "last": 60755.81,
+      "date": "2026-12-29",
+      "chg_1d": 1.35,
+      "chg_5d": -0.42,
+      "chg_1m": 1.14
+    },
+    "^HSI": {
+      "name": "Hang Seng",
+      "last": 22496.09,
+      "date": "2026-12-29",
+      "chg_1d": 0.5,
+      "chg_5d": 1.27,
+      "chg_1m": -0.88
+    },
+    "^FTSE": {
+      "name": "FTSE 100",
+      "last": 10945.5,
+      "date": "2026-12-29",
+      "chg_1d": 0.07,
+      "chg_5d": 2.44,
+      "chg_1m": 3.17
+    },
+    "BZ=F": {
+      "name": "Brent crude",
+      "last": 85.87,
+      "date": "2026-12-31",
+      "chg_1d": -3.92,
+      "chg_5d": -8.55,
+      "chg_1m": -10.23
+    },
+    "GC=F": {
+      "name": "Gold",
+      "last": 3521.6,
+      "date": "2026-12-31",
+      "chg_1d": -1.2,
+      "chg_5d": -2.38,
+      "chg_1m": -3.93
+    },
+    "INR=X": {
+      "name": "USD/INR",
+      "last": 93.57,
+      "date": "2026-12-30",
+      "chg_1d": 0.08,
+      "chg_5d": 1.29,
+      "chg_1m": 0.63
+    },
+    "^TNX": {
+      "name": "US 10Y yield",
+      "last": 5.06,
+      "date": "2026-12-30",
+      "chg_1d": -0.16,
+      "chg_5d": 0.9,
+      "chg_1m": 2.7
+    },
+    "^NSEI": {
+      "name": "Nifty 50",
+      "last": 25274.85,
+      "date": "2026-12-29",
+      "chg_1d": -0.46,
+      "chg_5d": -1.13,
+      "chg_1m": -1.3
+    },
+    "^BSESN": {
+      "name": "Sensex",
+      "last": 82181.98,
+      "date": "2026-12-29",
+      "chg_1d": -0.41,
+      "chg_5d": -1.32,
+      "chg_1m": -1.39
+    },
+    "^NSEBANK": {
+      "name": "Bank Nifty",
+      "last": 62849.75,
+      "date": "2026-12-29",
+      "chg_1d": -0.86,
+      "chg_5d": -0.09,
+      "chg_1m": -0.3
+    },
+    "^CNXIT": {
+      "name": "Nifty IT",
+      "last": 31752.1,
+      "date": "2026-12-29",
+      "chg_1d": -0.37,
+      "chg_5d": -3.02,
+      "chg_1m": -3.07
+    },
+    "^NSMIDCP": {
+      "name": "Nifty Next 50",
+      "last": 71583.45,
+      "date": "2026-12-29",
+      "chg_1d": -0.24,
+      "chg_5d": -0.97,
+      "chg_1m": -1.48
+    },
+    "^INDIAVIX": {
+      "name": "India VIX",
+      "last": 13.1,
+      "date": "2026-12-29",
+      "chg_1d": 1.16,
+      "chg_5d": -3.82,
+      "chg_1m": -20.85
+    }
+  },
+  "stock_news": {
+    "SONACOMS": {
+      "buzz": 1,
+      "sentiment": 1.0,
+      "headlines": [
+        "Sona BLW Precision Forgings Share Price Gains 113% on Capex - Multibagg AI"
+      ]
+    },
+    "PVRINOX": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "PVR Inox promoter Ajay Kumar Bijli sells 2.05 lakh shares - scanx.trade"
+      ]
+    },
+    "AUROPHARMA": {
+      "buzz": 3,
+      "sentiment": 0.333,
+      "headlines": [
+        "Aurobindo Pharma Limited (AUROPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "AUROPHARMA Share Price Today - Aurobindo Pharma on NSE/BSE - scanx.trade",
+        "Aurobindo Pharma Extinguishes 54,23,728 Equity Shares Under \u20b9800 Crore Buyback Programme - scanx.trade"
+      ]
+    },
+    "INDHOTEL": {
+      "buzz": 2,
+      "sentiment": 0.0,
+      "headlines": [
+        "IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/",
+        "Nifty indices rejig 30 December: expected inflows, outflows - Business Upturn"
+      ]
+    },
+    "COFORGE": {
+      "buzz": 2,
+      "sentiment": 0.0,
+      "headlines": [
+        "Coforge Share Price - Upstox",
+        "Coforge Expands CXNova With Hyperspecialized AI Agents to Accelerate Digital Experience Design | EquityBulls - Howl.Link"
+      ]
+    },
+    "NYKAA": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "FSN E-Commerce Ventures Limited (NSE:NYKAA) Approves Dot & Key Founders Agreement - Kalkine India"
+      ]
+    },
+    "TORNTPHARM": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "TORNTPHARM Share Price Today - Torrent Pharmaceuticals on NSE/BSE - scanx.trade"
+      ]
+    },
+    "ICICIBANK": {
+      "buzz": 3,
+      "sentiment": 0.667,
+      "headlines": [
+        "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart - Upstox",
+        "ICICI Bank Limited Shares Gain 22.38% in 2026, Beat Nifty 50 - Multibagg AI",
+        "Top 12 Bank Stocks To Buy In India December 2026 - Samco"
+      ]
+    },
+    "ANGELONE": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "Angel One schedules analyst meetings in Hong Kong and Mumbai for August 2026 - scanx.trade"
+      ]
+    },
+    "PNB": {
+      "buzz": 4,
+      "sentiment": 0.0,
+      "headlines": [
+        "Punjab National Bank completes investor meet at JM Financial Xchange - scanx.trade",
+        "Punjab National Bank Share Price Update: Today\u2019s Decline - Univest",
+        "PNB AGM approves \u20b93 dividend, appoints directors - scanx.trade"
+      ]
+    },
+    "HAL": {
+      "buzz": 2,
+      "sentiment": 0.5,
+      "headlines": [
+        "President of India confirms HAL shares are free from encumbrance - scanx.trade",
+        "Hindustan Aeronautics Share Price Target at Rs 5,836: Analyst Consensus Price Estimates - TopNews"
+      ]
+    },
+    "BSE": {
+      "buzz": 3,
+      "sentiment": -0.333,
+      "headlines": [
+        "BSE Limited shares fall 6.30% as year-end selling deepens - Multibagg AI",
+        "BSE Limited falls 6.3% to \u20b93,966 amid profit booking - Multibagg AI",
+        "Marg Techno Projects Limited keeps BSE listing after MSEI exit - Multibagg AI"
+      ]
+    },
+    "BHEL": {
+      "buzz": 1,
+      "sentiment": 1.0,
+      "headlines": [
+        "BHEL receives order from Odisha Power Generation Corporation Ltd - Howl.Link"
+      ]
+    },
+    "SOLARINDS": {
+      "buzz": 6,
+      "sentiment": 0.833,
+      "headlines": [
+        "Solar Industries releases Omnia acquisition call transcript with FY28 outlook - scanx.trade",
+        "Solar Industries bags \u20b93,400 crore export orders for defence products over five years - IndiaIPO",
+        "Solar Industries and Subsidiary Bag \u20b93,400 Cr Defence Export Orders Over Five Years, Expanding Global Footprint - Defence.in"
+      ]
+    },
+    "TECHM": {
+      "buzz": 2,
+      "sentiment": 0.0,
+      "headlines": [
+        "Tech Mahindra Share Price - Live NSE: TECHM Stock Price & Chart - Upstox",
+        "Tech Mahindra: Jefferies Hold at Rs 770; JPM Overweight, Nomura Neutral - scanx.trade"
+      ]
+    },
+    "UNIONBANK": {
+      "buzz": 4,
+      "sentiment": 0.5,
+      "headlines": [
+        "Union Bank of India holds \u20b916,083 crore in debt securities as of Sep 2026 - scanx.trade",
+        "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say - bfsi.economictimes.indiatimes.com",
+        "HDFC Bank vs Union Bank of India Share: P/E and Profit - Univest"
+      ]
+    },
+    "JSWSTEEL": {
+      "buzz": 5,
+      "sentiment": 0.0,
+      "headlines": [
+        "JSW Steel Limited Allots 6.54 Crore Shares for Piombino Merger - Multibagg AI",
+        "JSW Steel fixes December 29, 2026 as record date for Piombino Steel merger - scanx.trade",
+        "JSW Steel JSWSTEEL Piombino Steel Amalgamation Share Allotment - Kalkine India"
+      ]
+    },
+    "ASHOKLEY": {
+      "buzz": 5,
+      "sentiment": -0.2,
+      "headlines": [
+        "Ashok Leyland Completes Hinduja Leyland Finance Merger With NDL Ventures - ACKO Drive",
+        "Ashok Leyland Completes Hinduja Leyland Finance Merger With NDL Ventures; Shares Fall 1.34% - HDFC Sky",
+        "Ashok Leyland Limited (NSE:ASHOKLEY) Says Hinduja Leyland Finance Merger Into NDL Ventures Effective - Kalkine India"
+      ]
+    },
+    "INFY": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "Infosys INFY Physical Share Demat Window Closing Feb 2027 - Kalkine India"
+      ]
+    },
+    "SHRIRAMFIN": {
+      "buzz": 2,
+      "sentiment": -1.0,
+      "headlines": [
+        "Shriram Finance shares drop 4.06% as financial services counter weakens - \uc7ac\uacbd\uc77c\ubcf4",
+        "Shriram Finance Shares Decline Over 1% Amid Broad Market Weakness - \uc7ac\uacbd\uc77c\ubcf4"
+      ]
+    },
+    "DRREDDY": {
+      "buzz": 2,
+      "sentiment": -0.5,
+      "headlines": [
+        "Dr. Reddy's Laboratories (NSE:DRREDDY): What Does the Lost Share Certificate Notice Mean? - Kalkine India",
+        "Dr. Reddy's Laboratories Shares Fall Over 2% Amid Broader Market Decline - \uc7ac\uacbd\uc77c\ubcf4"
+      ]
+    },
+    "TCS": {
+      "buzz": 1,
+      "sentiment": -1.0,
+      "headlines": [
+        "Tata Consultancy Services Shares Fall Over 1.5% as IT Stock Settles at Rs 2,432.40 - \uc7ac\uacbd\uc77c\ubcf4"
+      ]
+    },
+    "HDFCBANK": {
+      "buzz": 2,
+      "sentiment": 0.0,
+      "headlines": [
+        "HDFC Bank Shares Fall Over 2% Amid Broader Market Decline - \uc7ac\uacbd\uc77c\ubcf4",
+        "Top 12 Bank Stocks To Buy In India December 2026 - Samco"
+      ]
+    },
+    "RELIANCE": {
+      "buzz": 2,
+      "sentiment": 1.0,
+      "headlines": [
+        "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy? - Livemint",
+        "Reliance Industries Limited takes direct 50.94% Network18 stake - Multibagg AI"
+      ]
+    },
+    "ADANIPOWER": {
+      "buzz": 2,
+      "sentiment": 0.5,
+      "headlines": [
+        "Top 10 Adani Shares List To Watch Out For In December 2026 - Samco",
+        "Jaiprakash Power Q1 net profit rises to \u20b9468.84 crore - scanx.trade"
+      ]
+    },
+    "CANBK": {
+      "buzz": 4,
+      "sentiment": 0.0,
+      "headlines": [
+        "Nifty PSU Bank tanks 2% amid cybersecurity woes; PNB, Canara Bank down 3% - Business Standard",
+        "SBI, Canara Bank and Bank of Baroda in Focus as 49% FDI Proposal Could Attract Foreign Fund Inflows - Kotak Neo",
+        "Canara Bank CANBK Trading Window Closed Q3 FY27 - Kalkine India"
+      ]
+    },
+    "SAIL": {
+      "buzz": 1,
+      "sentiment": 0.0,
+      "headlines": [
+        "SAIL NSE:SAIL Trading Window Closed Q3 FY27 - Kalkine India"
+      ]
+    },
+    "SBIN": {
+      "buzz": 8,
+      "sentiment": 0.25,
+      "headlines": [
+        "Cyber Risks Are Testing State Bank Of India Stock And Global Bank Leaders - Simply Wall St",
+        "Japan\u2019s SMBC to take control of Yes Bank in $5.7 billion deal - PRESS Insider",
+        "Japan's SMBC to acquire 62% stake in Yes Bank with \u20b953,180-crore investment, set FDI record - The Economic Times"
+      ]
+    },
+    "NAUKRI": {
+      "buzz": 4,
+      "sentiment": -0.5,
+      "headlines": [
+        "Info Edge (India) Share Price - Live NSE: NAUKRI Stock Price & Chart - Upstox",
+        "CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity... - Moneycontrol.com",
+        "Info Edge Reports Cybersecurity Incidents; Shares Fall 0.33% - HDFC Sky"
+      ]
+    },
+    "TATACONSUM": {
+      "buzz": 2,
+      "sentiment": -1.0,
+      "headlines": [
+        "Tata Consumer Products Shares Drop Over 3% as Broader Market Declines - \uc7ac\uacbd\uc77c\ubcf4",
+        "Tata Consumer Products Shares Fall 2.58% Amid Broader Market Decline - \uc7ac\uacbd\uc77c\ubcf4"
+      ]
+    },
+    "CDSL": {
+      "buzz": 1,
+      "sentiment": 1.0,
+      "headlines": [
+        "CDSL consolidated profit rises 47% to \u20b9117.67 crore in Q1FY26 - scanx.trade"
+      ]
+    },
+    "ADANIENT": {
+      "buzz": 2,
+      "sentiment": 0.5,
+      "headlines": [
+        "Adani Enterprises Limited (NSE:ADANIENT) Receives \u20b941.32 Crore GST Demand Order From Gujarat State Tax Authority - Kalkine India",
+        "Adani Enterprises Limited (NSE:ADANIENT) Approves Conversion of Partly Paid-Up Rights Equity Shares After Receipt of Call Monies - Kalkine India"
+      ]
+    },
+    "BAJFINANCE": {
+      "buzz": 3,
+      "sentiment": 0.333,
+      "headlines": [
+        "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
+        "Smiti Holding pledges 4.03 Cr Asian Paints shares to Bajaj Finance - scanx.trade",
+        "Bajaj Finance Shares Gain Over 2% Defying Broad Market Weakness - \uc7ac\uacbd\uc77c\ubcf4"
+      ]
+    },
+    "INDUSINDBK": {
+      "buzz": 2,
+      "sentiment": 0.0,
+      "headlines": [
+        "IndusInd Bank Share Price - Live NSE: INDUSINDBK Stock Price & Chart - Upstox",
+        "IndusInd Bank Appoints Four Directors Including Two Independent and Two Executive Directors - scanx.trade"
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "title": "Sensex and Nifty pre-opening: Trading setup for the day - The Economic Times",
+      "published": "2026-12-31T06:00+05:30",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLUJhcFFWQ0dWTDBXR1dFT3FrWDJ0SDlWU3hSUTQ1MmhUTDIzN0RQQ3o2ZnBDWXdYMkF1a1R2c3pnY09uME9jdkJuTV9hckJ3Sk1FSWZRMWR4eU9qTzNWZXc3OHZCekR4aTFmRG5lbUxEUHBQUlFTRWZCbkV5NThVbnZTRXFWVDNXV0U5ZFNuTGFJeTFkLV9ocVFoVWtBR0EtSGhoZ0g2b25ONW53Wkl2OEtXNWU5b1Qyc0xsc2xMQWhTTUo3dE1J0gHMAUFVX3lxTFA1RTV5SzhJdXk5eDRFTWZvcU9JOW9qSF9zVjFjNnRrOXBzZjRtOXJHeXY0M3NZdm1UNXVTT2V3QVpTcVdhUGUtOEIwclV4RExhU1JlMGJZbjNldkYtWGVuTEttNm5Pemc3WXpVZm9Ldm5UZG1aYjFQcGswbnVuTVVRRWtBamstdTJFRnBuZUVIS25Ob0s5bUtTcG5rQnhwcGpQQmxOU2U0WlBuazdfWm1RRUhRdy1UNk9YWVZOelZtS0F1NWV3UzVZem84NA?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stock Market Today: Sensex Falls 636 Points, Nifty Slips Below 25,100 as Selling Intensifies - APAC Media",
+      "published": "2026-12-31T03:01+05:30",
+      "source": "APAC Media",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNFF2b2hxeUZmbm1UNUN1RnR6Ql9FUEcyb0dyU2dQT3J0Q3h3SjVTdzBQd2haLXVzM0U3OWQ3LThRTXdSTHVoaGUtNElZa2VEUkNBYWF6bFIteFpUYWVQRndrcVZLZTM5YlRYZ2RVZmtGbTNTTFZTNUlSZnIzNjkyVGNtZnVJYkFfVjIwTzF5RW9EWVAyV0ZEWjFONTJ0QQ?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "US stocks end lower as AI uncertainty weighs on sentiment - The Economic Times",
+      "published": "2026-12-31T02:51+05:30",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX21FTjYtdzFROGFTX0RscFgzZkJhNHcyZm9OUHhJSkNmZDY5UHBGY056akt4V2pFUDdyMS1xbDEyY2xDV3Fpc05lOTNYV0IzdEVWd1Z3SkpYaW1mMTNWNEt3eklEc0ZPa0VqQVFVZjZLd2p5T3R6ZmZRcjNESnlHN3ZSYVpCM2FmWTExaG53YUVkMlhSbV8tYndUbVk0Z1RzRGl2a3k3N1Q0UUstdWwxb2pVeWt5d1NwTG1fMm91QjlqdzZMNURiMnpWNlA4TzVBWjlOaU9INVhFSF9PVnVWddIB5gFBVV95cUxQenVvZlJiTGJTTENJWVYzS09BSzV5NXNlMWVSVTgxQ0swOXNiLURGWlJsS2JmMHVmLVZTUURhTWlKaldwU1pQNUpaakVEQzNkdlpiZ2o1dzBsMFBZS2Y3RGN1ZGNMVzdQaExmUTAyamNDOTlSbHlOSlBpa2poc2NyN2dkRG1hQjVYVnFQTTZvZGdSXzBxT2NtMTF6bW9XaTR1eURFaUNiRTRJMTA1cW5xUkpuMWl6THREMVREa1FTNDJEdDdUYnhUbDRFNEstU0otV1ozTG5UMTd6QkNLRTFJQ2JyYUltdw?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+      "published": "2026-12-31T00:42+05:30",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick - Livemint",
+      "published": "2026-12-30T21:40+05:30",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONmNWVVFIVGtNVXV4V3J5SHNPb1hFNll0VjdRcEJBSV9Fb0t4RWMtUUZxMDJpS2VJYmhRRXpKYzJaYXVvZ1R2LURjbjVwWWVFMFQzdEpQajBiVl9VMWExampBUlMyYl9xbWtQQWRJTnlNWVFtZ2x2eU1QMnRMck1yTm5FRUdUcHZyZjZiVWR2VGctb1FsaHRWaENlc2RmamhhcnhnRzhLV3hrdGlHUE5Zc3BmYU1GZHBBUjFyRGtNMzEzMVVvYWsxMWl5S3p6T0d6NjZ6ajA3S2ZlNUFUMDE5WEE5dDZMb0lTSFBDcHVtOEZSUHNCMDA1NzZKWUlGZGFlcjc1bjZuM1FvVW80UXppbC1R0gGXAkFVX3lxTE41R1hTQlFDb0k2N29kVVB0QklRZHlKbHg2Y3pKZDJzOUl0MWZrT0NRcHVzOG5jRzlvTTg1anpYQm13aHl2WE1KNmoxY0w2WnhybEdvUEFnVHJNTHJtZFQ2ZE0yTkk3cDZwNkhYVzZjcTY4dGFFcXpfZWhLdHdLZVIzNnJwMjVtNUNFSzBvUHRKZmJyMm01N21VNU5VT0FsUTR6aVBieXhUbzFxMVdaN2tGd1RzZi1Cd3c2TncxMDRLWVliMXVBaFBGMXFCaFNhLWRuaXh0RXU1VHcyX0hOVnl3NC16akZXY29LLTlOdll6WXRSS2dFdnp1UVduY2dFNTBQQ25kTjR2bzQwTmZiVkR6YUQyTTh1cw?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Short-term market rates outpace repo rate amid uneven policy transmission - Business Standard",
+      "published": "2026-12-30T18:58+05:30",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYl9COW1KdUxHR3REbmZqcU5sSElJa0V2ZnlSQWs4VTJhRjIxNWMxS29mOUE5d0JDNGNKUkdjZzZDcXRpMmlSMG1lZ0xHZFFUR2NiMkQwMzM3R1FQY2V0bmthSE8xaTNiWDVlU1lPOXV6Y0t2TVlUdlYza1BqZ0NESWZxQldKclNuY0lnQkZpVDl3Y1A4UFliTmZRSGI3YWNVakxyNVVIZWViU3JVOXB1Ukc1SmpjU0FzN0RpNFFsRGtCQkEyYm9TcHRyXzgwRHRfeGVLM0NGb9IB3AFBVV95cUxQNzBFQVRrZE5yX3ByYjREajh3UkJvYnJQTzVWdnE0cWZCQjBfYVRjZzdSV1BPWkpBbWEtejZBQ1gtTnhqWDZSZzlNc2VZRzlXLUxuc0ZFNUJRNWVucDZfci1vRWhhVXFIemZIeDJoNzR3STl6MGRaRVptU0c0RE56UEZodUhlR1E0eUN6Yk1TTHRXcUd1ajg3SXlEUHlTRUpyakhRTGZKaTdEb3dLUzEtT0N6czJua0NZcXMzc3RqU014bU8wZ3dIa2pFNGdwNlg4ZnR4aGxkZjVZa3Bz?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Short-term rates rise as money markets price in prolonged monetary tightening: RBI - Moneycontrol.com",
+      "published": "2026-12-30T18:57+05:30",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdWVZUnRMUVg2LTdjaWVwbkd1RmpkeVBYQzI3dFVpN0xaZzBXRmJ5bVBfS0lBa1h6cTIwY0gtU25Vbk4xNm0ybzcxci0zZGh4Y1d3QWJyLWZiazUtelZFT2UwaW55UGlDQUtEZU5xaFdfdXBfOU9kdkF5ZGNRUzExZlhmT1VZLVE1QVJWSEpDN2xnTG9nT0ZTeTN2X1ZBaDAxakQ5aWJtSVNzNFllbDdVd0dRaXVEVERYdUdMQXoyNUhpbTJqejdvOUFxdFlHZlp3MU5Fbm5oQ1QwLVp10gHiAUFVX3lxTE5vV1RRUV9kNjN2T3JjMXlPdjlrVnNJNWlVWmF6Wlg1QVF5TGl1b1l4dnNfR1ZYT2l1TlpvSldyZlowMXRYRHlNVzV6cTdXVC1jWGxham1SZTJGS0J6cWYwdFF1UzBHU0FPU3NzMmVNdE9FTFpvVU1UczRRUzc4OHJvU0ZmX2ZGLWh4eEltaFhuSEtxdktqYXhuLW1BZ2lMem9saWd5X1I0dTcwRndIVU1GcTR6Z2NiZEw5cWlVLWhQSHU3VkkxcWd4eUp2OHlrRnphSGlOcHZRVnpaMkxmTHZwNXc?oc=5",
+      "score": 1.0
+    },
+    {
+      "title": "Stocks to Watch for December 31: YES Bank, Adani Group stocks, BHEL, ICICI Bank and more - CNBC TV18",
+      "published": "2026-12-30T18:45+05:30",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTFuallSUXNITlZBOEMwN2g2a1ltMm4wczQzWGJNZlJ2T1BkMUJjS0ZqMFNUTTd0b0RyN1FPa2NzYTl3Z3Z5Vm9BeXpSWTA3NFZCNmI0MnR3REs5S3FsUUxpT0VLeWZkU0FpYlJWWk5LSHBFLWpHcThDLUlJU1Q4Z3gtUVVTQWF0cFVDOWxnVkJVNUtjTG9MX19pWVE1T2xoRTA2c2ZrU0tKRzRCbS02RnA0ZkRhT1VWeTJMZFYtV3F3d19I0gHKAUFVX3lxTE9Ncmk4ZDRiNzFtcnJLY3BhdGpQRlZrRFFuWXloR0xEWEV0UDg1dWdra0QycXJidXNSZGI4b2lBNjFtQk5nSXNEY05jSHpyczZLeVRWVDB2cjNlZmNVRE5DTFFVWWJtVUNvVUUySWpJMFVORWhzY2FaN3UydTBnX0t3NTYzU0llNGUzYVdmdUVYd2oxeVhLNGhwZldJcW5LT2tjdnlWckFfbUJlMEdPQ21HQ1ZWTVk3U000MGN2UHpIazd4MWRoU0pJMnc?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Budget, RBI policy to 8th Pay Commission: 7 big events to watch in 2027 - The Financial Express",
+      "published": "2026-12-30T18:01+05:30",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzJDWWhYd2xWc0FDMC1uYXVsTThFUWpBbWtHTDlpVnRwbV9oVHQzLVBrNndSOGJGTG5aNUFsYi1sQUdncjhKVmh0MkpRcUtsOXNsTjlzSzZnX0FuWWZTYkVYMmdDVnk3T1RRdkNTcC1oN2wwRE1DRFlwM3hCLUxfMm51RTFVczBlZlZqN0NZMjc3STdUWFBaRC1GYkNKWnAzNldQOG1pd2JPQ1dBcExhVDFTMGZvWVFmR0ZCdFloXzUwcjk20gHLAUFVX3lxTE1GSVBFcWZuMDhXU0p4cmVDankwRHZEcFFDUkZNZUdNTVc1a3ZqdXJ1dnFXOUZhUXhmNUpDRm10SDVqc2VPbVNMODU2YXc4WXFZdW1yR0ZmdkRNUVpRaExqMEhUdHM0N2wwdTBxTjNiWG1pSXZzbGxHRDRBSWV4aEdjVEFKQXpuQllPdUFSQmZscTU3Z1J6XzVSYWRqVlZldFFEX1hJREdFRlprRTFxMHJaUnFNU1p2dlpydm1pTFUxT1YwSlBzWmVXUkdZ?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "From Orbit to Battlefield: 4 Indian Aerospace Stocks to Watch in 2027 - Equitymaster",
+      "published": "2026-12-30T17:13+05:30",
+      "source": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ09Ma2l0ZXAtazM1NkZyU19GR0pYbnV5Ti16Z2lyaFBVbmF0WWhGT0Z1N2h2S2hiZjBqY3FIZXpFcEpsVVA5eVZoS09DVVZ4b2lpRnRLYzhGN21CX2Jmd2RrUFFhYXlvQS0zRnhXNFdWczFiTkZlaE5HQzJUS2FzaGtMQ3FmYW9TZk9qRFpTeDdYZjZ0YWJoY01ibGtzNUFPT19SMUYtN052SFFpV3hvRXNadncxOGZSQnhjTkN2Sk9xZHlia0dwWG53N2VCVjAzQnpsNQ?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "RBI Guv: Monetary Policy, Govt Measures to Ease Inflation - Rediff Money",
+      "published": "2026-12-30T17:03+05:30",
+      "source": "Rediff Money",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGFsYkNDWDNzTF9fY05JTXRzQi1JTmRsWndaZkJSVmhlYm9nRXhkMF9sbGRXTFUyTEZzbVVaVDNVSVhYX1N6MEZ2RjVEak9uckhuTmgzSVczbEFYbGlDbHFSbEhKeVlkWFFDUU8wS3RwdmhkNmdxZFhjRUFIcGNaeC1Ga1IzWldId2txbFRpOHVEU3FtQ1FLT2ZGN2YyU1pRSnpzR3NxQWVwTE3SAbABQVVfeXFMT2hkYnZWYlJZT013ajBDRmRvaFNSMGdJMUZ3U3hMUHhySFZ4TDNpUTJKMTQwYUJKVXpNTUlPemlDbkdDSmwybm5BYk9qODE2b0MwUTNqZmN3SFFyWHZuRno3OWlMVnBJQ21GZzFRcHgwYlZWVjdaeUxPZ1NEUXFURHVsQVFuNS01dEJVX2pzYmMtdUNwcmhtYW9iZEJFSlJsNHpHTFJ2OHlXN25lZi12NnM?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Closing Bell, 30 December 2026: BSE Sensex and Nifty 50 End in the Red After Witnessing Volatile Trade - Kotak Neo",
+      "published": "2026-12-30T16:42+05:30",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa3QzQmljRkFuaUpmUDV3UHZld3NKSGJ1d2QtZ1hMNmtUZW82NXRBUkU5V1YyQzVZcnc4N01VNnNXMEJBZm1hSjVXSldNcXpfN1Q5ekVqRVhERW9QOUpYYzFva3lBX1dKT0paZ2xBRGphQ3dtdExYR01mbXBtN0RMUG1KS281MkUzQXZrN19EY0Vwc1U3X2Z0N2Rid1BaN21CeDNidUNjMnljZ0pYTDVVYmh2OE5JVWhUcmhqSUlSVmZMa3RGRlJ1UC14QzVCTC1CeVh6aG5QR1o1TU0?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "RBI Reports Household Debt Hitting 45.9% Of GDP Alongside MPC Inflation Measures - Sahi",
+      "published": "2026-12-30T16:35+05:30",
+      "source": "Sahi",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSThpNkNVYVBkWUotekVrT1RRT21vM1haSUF6YWFyZXI4ZkhSVHJfRmF4YjEwdEQxU1NCNXd4QVdISzlodWk2TjdWMXdJQUljMEE3ZjFpTkstUkhQN0ZsQ1NPcEVFd0oxcEJTb1Jkc1RvS2xXTFdYX2pmUW5WQnV3Z2JZUVVjY1NCNXA0WTdPdURKc01NM3JoU2FURXRWZ3I2TFFsZi1PeFk?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade - Livemint",
+      "published": "2026-12-30T16:23+05:30",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXJiUmEweTV1Znh2MTk3cHNmOU9xYlFmTmZqaE9zcDNwN2ZTQl9PZ0dYbWRBOURma2hSdkluanF0RFZIcFNfOVRoa1BSRG1nNTd4bG1fUnJlcV9MUmV3bkk3TG5qc3ZlOGxxV1h0dXVsQTRJUEhxUk1lVHltWE85TVpiUVNNNHJXZm9vWmRDQmtieml0TThKWVlWSXl6c2pHcHZvYlRKNl9TbTl2WnplVi1Da2ppWk9ITm13eEZtTmc5VFJvTE1aM21jUE1LUG40bVE2YWJYY3R1aEUtUDZWeS1DOUozV0FJdEstSG5DUVlxTnVUdGRJX3VLaFh0R3ozU3pNVUg3SHU3TGZBQUtv0gGUAkFVX3lxTE5QS2NfczUxQ3ljcW1NR1lDNnprakhBb19ZRTJ3T0pXUS1VdWFheUFteDJacVNEOUFjWHZQNDU0c2VJNXpPc2tJeGxyUHlVbWl0QzRVdGxiSGFiWUl3VlBsTkxmQ21KQnBuYkFlMnB3YUZpbWRyN21Ea3pVdW5zdFRBLWQ2WnpZb2FYc3lCeEFYOVFVenFSMDY3RGFmNk5jcFZYMjJBMWtPTFpkV0x0Z0FjUHd6emZMRWFfYWR5UGlDT0FqYlVSOHU1Wl94cEpJYy1oNzF2MTY2SG4xMXRCQWtZUDhadUdXajlHY1FhSWVleFZhR2t6UzZGcXFxNW5qZW9hUXBHaWcyY1RibnRRZ0hGT29JUA?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "Sensex falls 635 points, Nifty drops below 25,100 amid bank stock sell-off - Telegraph India",
+      "published": "2026-12-30T15:52+05:30",
+      "source": "Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXFqSkFLYmVwN2lFQV81Q1Q1UjZmWGYtUWFFeHVrbnh3Z1ZFQmdTOTkwSk1iQnRBZ2J5TXFVSTYwLTNTUFRrZjg1Z0RHXzZFMzJqUHEtNlRnYTEzVWZ5NG5aNTNkcVRNOEJsTHItemlhb01GU00tb0k5ZkUzZTh6RGtmM0c0bUVYTTR4dW8wbDd5WXAxNXR3MFRBeDRRVVEyeGE3ZUVUY1BPWV90TW0wQ2YzVUhtZnNhQ3Jtckk5elhxMTN5U3hNatIBzgFBVV95cUxOeXhIcExRUFA1R0Mxc1ZCbGRDeDNBNENFN3k2QXFKMzJVcmZrdDJDTld3cVVlZnNLbWRlbDhnWVVkcHUtYTFjVUk2bXViQV9IdFYxdHE2azFFa1RzN3E2ZXpYeDNnSG45enVWRTdnbmEySVJka2ZpbGwtbC1PU1prM2lXeklFWmxIaUVsS29JVUJiOG9paTRVQ0JSSlhqdGVxUXc3dGZwTlE1d0NhVmJmOFBmVXJpOFF0N0ZHbVhtcExzbDNCa1UzaUx6dXVTUQ?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "Sensex, Nifty Extend Losing Streak Ahead of RBI Policy Decision - INDIA New England News",
+      "published": "2026-12-30T15:25+05:30",
+      "source": "INDIA New England News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine",
+      "published": "2026-12-30T14:00+05:30",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkx5TWt6QUk2cFdEaFd0NDBUNDhodHpGYUtTTktfanByNFlOMDR6aXgyaTUtdl9VM0tOS2dlZlVyWnVSc2JITHl4Q0RCbk5ZSVhzWkEzUFlkeW9GNUFyVDBqb2VycEtpNXhGa2NTemlyYk5maGxNbG9mdFQyQ1lSY1lWWEl0SkE3dnFSTnZHVmhpZ25EUk1BQzBBTl96b3h0aW5qV3RDemE3ejFGTU1WTVI3Zkp1S0RQc2cwWWV5dmM2OVRCT1lqbVFFZ2Z5V0tLSGdtQ3J5RDlLSUxRNGdDWdIB5wFBVV95cUxOa05UdWQxNWhROTYtWFV0UEY3VkxhaU55aFJJR3ZGemI2WXVUS3lEN2d6OTZoSzIxVC1Dc1FELVlJMU1HdE82eHVzcmkwOHJyb0VQZEdnRHJWNUV6RHpfSmN1cDgtUmF2c0kxQUlfX0lOdGNvMnNnM2RjU3I2elNQOEZxMmlGajJFVWxOZEJEME00N0dkeTZUMkZqdVowTFhveGVRWkdvclRYUlpXMHVQcGdEaE9hN0JOTjNaWWo1Y3hZUm1md3g4RDlaM1JTZUs4dVNmdmFlTnpIS1hablVtSzJwQ2hXd3M?oc=5",
+      "score": 1.0
+    },
+    {
+      "title": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday - CNBC TV18",
+      "published": "2026-12-30T13:52+05:30",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2pBb000R0dMOUdLS2hhOEdDdkdrTFl2bW1zRFJzZFZuX2dzckxmajlEbHUyYjBoMHdOS21SQVNEQmtiQ0thWkJjZk1WZ3NaN0VtVHNPb1hFdTczajFFSUNOY1BBS21aOFhtSGJaLXJKaHBvUWRsVk5KRC1GY3p1OHc0b3haOXdfdG1lYXhjYmJZZ3R3eU40OVFSbmwtSDd6TFN2VmpZYjVUb1FtLVp6Skw5RE1YOWQ5a1JzQzg1Rmk2RlcyUUlNNUNFRVd1bHRJZDdrYkIybV81d2IxdHRNeDJBaXpBcVpORk5J0gHwAUFVX3lxTE5HbXNaVGVCbVRPMmgzOTlYOVRfOEs3a2xtcTk3S2JMZHhzcWQxS2NYSUxUcFpQS1dIWlh5dkhOMHJ4ZUcyTGoyVXA3NVlTWS03dnhabkgtTTZKUDVBaUhIN0cydHVBZGhGX3RwTENsUzZlLVZ2OXlsRkxSdWt3TWtEek1oRlNYQkdwOHlqOW8tc3ltejFaNkhuQUlDM1N2ekYwZFB5SWhnMHhBLXZURVMzYW5UWnRld2FiUDlXVGF3NkFpeDJZU05JTlRnUTBtdVhYR1JRTGVOU09sbGFPUU1iTElySFBjOGxvS0FxbWhucg?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "Indian Stock Market: Negative Returns in 2026 Amid Global Woes - Rediff MoneyWiz",
+      "published": "2026-12-30T12:55+05:30",
+      "source": "Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSG8xNTJpZ2tFakszTjlySEJ5UWg2LThXMUVaVlVaZzM1UW5TZXl0U3B4Q1NQa0ZYanpmZjhoUWhPYVVsdko0MnowbXBSSnFldzlaakI0Wk91cDd5NW1GeHNaUG53TTB2QnFfSGhLY3lRQVRTSmp6N0NBbVVPb0lSS1pMOTA4czREcUtPVlI4UUZVZzBaT0FmeEtRZGFmVnozUzdicVMzVnNKVkthR0U0SXJLRdIBuAFBVV95cUxOdnhYckcta2VvZXV4OTB6WWUxSjhTNFJSdHlDRm8xc1hmYzNrd3d1TURKQXZDeXprLTZJZWJEMjFZaDhhZ3lwWDkzLThpallvRDV6dDFJcG5zS0RsUDRQYmRHWFhJSEpOeGhOR3pkTGk1UmI2Q3B6OWFDcjJQci1nWlNCSDA2TDIxTkVGQVlKenE5SERGLXlMMElkX1ZmOEpsODhENFFINGt1WHkwYUM3YmRGMVdGUGN0?oc=5",
+      "score": -1.0
+    },
+    {
+      "title": "Gold Down From Rs 1,75,340 Record to Rs 1,27,160 Today: When Could Prices Recover in 2027? - NiftyTrader",
+      "published": "2026-12-30T12:25+05:30",
+      "source": "NiftyTrader",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMWpfTzBHM3JmNkcwU2RuS1BDb0x2X3Z5c0FsY1hxZG54bVdlVmFyRHA4MURqUlpCSVl6bzdjZWxKTnFudnA1QVRYS21BTHpZdVY2Q1NEeG8xU1Y5X0tISWtNQXFYQkR2RWVvZHAtT0ZTZXJYdGc?oc=5",
+      "score": 1.0
+    },
+    {
+      "title": "Sensex settles 1,400 pts lower from day\u2019s high, Nifty ends below 25,100: 3 key reasons behind market... - Moneycontrol.com",
+      "published": "2026-12-30T11:00+05:30",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpQUjJkVEVNLWhuNXRjM0hfR1FBOEJCc2lGNlh1LVREWkhfM1YwVFVVY0RtcV9RTmdNWC1PT2ROdFJlMjlsSG1iMFBkVm9mMlg0V3RDbnR6WWpXdlg2QWMzSXFHdndidkxqNUhwLWI2MWRqLTR1bDBrNS16SG5faEh5dWdoZXR3d3dkbFZueU5BZy1XRGlxc3MyLWtrTDJzbjFsOGxzWHFXNHc3ZGV6b0dqTkZJVW1wWjNfWXZseXd6YkhzcnlfM2JfODMyQlpKRmJfM0tBdEE4WXBqZmY1MFUzRTNMRlgwSXlxUHlKVEswTEXSAfgBQVVfeXFMT05WdUxSNkFKVVlTRXNQcDRVTFd5c2RrSjBLVjA1cEYzRl8xWjgyUExmdmpsenpUT2JONXRydmpnYzY2OVZvZE1HdkE3MnNyQ1E2Zkh3dTROQUlFOTJKVHNFNGdJbDFZOVpYOWtFRnA2YzlRcHBrVzFBN29wb1VLWFNaVkJXUXFpR193RVBWYTA5R0F4UWpVUGdtSDRwaWg4SHJqejhoYlk3V0tfVDEzUUpTNVcxemZCam5YRWJyWk9LUlhqMWtBT0E5UkUyVzFNM1JYQndORjRSV0ZoOGVsRXF0clRVZk1KeVF1bG1VLUE0MzNQeDlaTVI?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Sensex, Nifty Today: GIFT Nifty Up 66 Points, Can Cheaper Crude and Foreign Buying Help Markets Bounce Back? - NiftyTrader",
+      "published": "2026-12-30T09:32+05:30",
+      "source": "NiftyTrader",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81OURUQlRVQmxScUQ4VW1iMTJZTzlRSkFXWVYyellmbUhvOGlHT20xNHJYUWhzaFdKSW4zVUxjVzRCSVlyMkwyNkJzMFBJWExYR1FQUUh1bjZMejlXYzVaUzNkaUlhRUFpSV83RE1RQ3Q5LWpMdnZ3?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Nifty eyes 30,000; Sensex may cross 1,00,000 milestone in 2027: Analysts - Business Standard",
+      "published": "2026-12-30T08:28+05:30",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnozckhNcjFCZVk4ZW5adDF4b3NfNDN5OHRZcW1ZYktBcGlpcTlPMDQydmxWLTRPdW84S29udlFCMVNBUDMyZEdPQlVoSGhSbDdmMTBnb1ppV2xXaGV6M0x5Y3NaQ3JwcGlYSTFiV0xVbjlwRzVNWW9mVXREZ0dESXlHWjgwTGRpV2E0UDB6aGF1cV81RXZDM1JvOFRPRkFvMl9mSC1VNnNQejd5dkE2MGJ5VjY1YTJtdjBYWTN1M3liN0VpaGEwVk1QTlJFMDdYb2oyVDF5VHJtUdIB3wFBVV95cUxNYUFTQ2tfV2xpeHNEYXMxRE4zcFFzNFByZXlOVVpCS0taOWRrRzhOa2ktbTVPWFNqTURyQ0pmczRfZkxyQ21jTVhVeFloLTU4bUYxZ3dJOExua0VEUHhqYkpnQjhWV0FGV1R4N202YzdGaXlRcGUxNWkxWF9XbnJuTlhEZnVTSXZxTm1iZUVub3JSczlIS243c1Fick9oY0JEV0kzd01mV3JBWDBwb0tHNEl2ZjMwLTdXUDNoRGk4ZElzblRJZktQR3B1UjBuOEg5SS1pZ2lRejlteGxJT2dn?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stocks to watch, Dec 30: JK Cement, Dixon Tech, IndiGo, GE Shipping, RVNL, Ashoka Buildcon, oil-sensitive stocks in focus - Upstox",
+      "published": "2026-12-30T08:12+05:30",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWUJuUWduem1xNkM5RXA3NW16aERKV19WZXMxZmxEa1pHLVRmUEItR1MxVG03bEs5T3p0eF9QSEZCb09rUUs1eElta0ltU295NThZOVlTU2ZDak9EdGo4NU1GQWVzMmhsZ0xGcXlLWXotVEQwOFp1Z2JsWEZ1VWdXbFpFcG5VSGlWaVFGN3NFOUJyVlBaUG10cl91WFplWEhNMC01eEFNZy05dmlTUERaQlVfd0Z5ZTBzdzJXdzdPb19mSmpFYldYRkR5ZDhOZlN1VUFvQ2QzajNkVnRBT09qcXl2dURIZ1ZsYXkxSGVCT0RpSDRrMFpxeTBwVFA5aDBiZWc?oc=5",
+      "score": 0.0
+    },
+    {
+      "title": "Stocks to watch: RBL Bank, Jio Financial Services, InterGlobe, LIC, IRFC - Business Standard",
+      "published": "2026-12-30T07:47+05:30",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdG9qRWJqS0EzLXhnS1BLclFYd3dGNFVTT1MtaTNSOGZIN2J4NktBNEx1Y3gtOWZuOXJYSlB4WjkxTWlkSFB6dDdQNnd1UjRPT0k2R3ZhM05WN2trM1ZWRXA2YTRWQ0dLTnVUWUQ1VmpWRTBkbkRMMFd2ZlNaRUZhMUpfZGdNdzk2QmJ6bTYtMzZ4ZlE2ZjNLdTc1eHRvekkxRlh6TGRuaTN2bFdzcmNmdnJoeS1oZE9qWGZDT1YtT25ySll3YmV3aTlRV0EyY2vSAdQBQVVfeXFMUEh2UVR4d2hvaWY5ckNCVHk5ZnU4QUtBZWI5bklvd0hvQWc5MEJGczlsQ2dmbnFvTEhaOWhtOUJ2TWdTUzdWTmkxcmI1eWVrQkxraUlGUnFTajVESGpNN0RjSGQyaWtBalA3aTNNRVdGaUZzRFpDdXNZeHg3WWZHTlo1Y0RhZ3BCMmVMR1hjX2VveUNoUEhQcm9FaGxlWUFrbjRJOHZXQmV6TEtnbk1PRXRhQ0pfRXNsTmdpYU83YW5FMGpZaXVJZ2txYXk5Z0x0WEZEWUc?oc=5",
+      "score": 0.0
+    }
+  ],
+  "notes": [
+    "Regime: neutral (Nifty 25274.85, 20-EMA 25517.13, 50-EMA 25035.3, 200-SMA 24023.83).",
+    "India VIX 13.1 (-3.8% over 5 days).",
+    "Breadth: 45.1% of tracked stocks above 50-DMA, A/D 78/134, 17 near 52-week highs.",
+    "Global cue (US + Asia last session): +0.05%.",
+    "Leading sectors (relative strength): Pharma, Healthcare, Defence. Lagging: ETF-Global, ETF-Silver, Media.",
+    "Brent crude: 85.87 (-8.55% 5d).",
+    "USD/INR: 93.57 (+1.29% 5d).",
+    "US 10Y yield: 5.06 (+0.90% 5d)."
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-31T11:30:00+05:30",
-  "equity": 552112.35,
-  "cash": 256077.31,
-  "pnl_total": 52112.35,
+  "time": "2026-12-31T11:35:01+05:30",
+  "equity": 552196.74,
+  "cash": 305030.77,
+  "pnl_total": 52196.74,
   "regime": "neutral",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 5,
       "avg": 2546.43,
-      "mark": 2617.9,
-      "unrealized": 357.35,
+      "mark": 2618.1,
+      "unrealized": 358.35,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 512.15,
-      "unrealized": -187.17,
+      "mark": 511.85,
+      "unrealized": -197.67,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1592.3,
-      "unrealized": -450.9,
+      "mark": 1591.6,
+      "unrealized": -455.1,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 1002.95,
-      "unrealized": 582.35,
+      "mark": 1003.6,
+      "unrealized": 590.8,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 911.25,
-      "unrealized": 237.29,
+      "mark": 914.5,
+      "unrealized": 299.04,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 141.61,
-      "unrealized": -420.93,
+      "mark": 141.37,
+      "unrealized": -443.49,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 694.1,
-      "unrealized": 134.86,
+      "mark": 694.3,
+      "unrealized": 137.46,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 772.5,
-      "unrealized": -346.7,
+      "mark": 772.4,
+      "unrealized": -348.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 12864.0,
-      "unrealized": 75.03,
+      "mark": 12878.0,
+      "unrealized": 89.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 408.7,
-      "unrealized": 1395.81,
+      "mark": 409.8,
+      "unrealized": 1438.71,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1915.3,
-      "unrealized": 150.64,
+      "mark": 1915.4,
+      "unrealized": 151.44,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 3868.9,
-      "unrealized": -384.44,
+      "mark": 3867.1,
+      "unrealized": -388.04,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1625.6,
-      "unrealized": -242.01,
+      "mark": 1625.3,
+      "unrealized": -244.71,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2383.1,
-      "unrealized": 964.62,
+      "mark": 2377.8,
+      "unrealized": 932.82,
       "stop": null
     },
     {
@@ -166,8 +166,8 @@
       "exchange": "BSE",
       "qty": 2,
       "avg": 5465.28,
-      "mark": 5342.5,
-      "unrealized": -245.56,
+      "mark": 5341.5,
+      "unrealized": -247.56,
       "stop": null
     },
     {
@@ -177,21 +177,12 @@
       "exchange": "NSE",
       "qty": 276,
       "avg": 842.45,
-      "mark": 844.25,
-      "unrealized": 496.8,
+      "mark": 844.0,
+      "unrealized": 427.8,
       "stop": 837.1468000000001
-    },
-    {
-      "key": "MIS:WAAREEENER",
-      "book": "intraday",
-      "symbol": "WAAREEENER",
-      "exchange": "BSE",
-      "qty": -122,
-      "avg": 1844.69,
-      "mark": 1813.2,
-      "unrealized": 3841.78,
-      "stop": 1857.234428333297
     }
   ],
-  "events": []
+  "events": [
+    "EXIT WAAREEENER target @ 1811.50 net +3853"
+  ]
 }

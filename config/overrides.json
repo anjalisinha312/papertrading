@@ -20,13 +20,12 @@
   "avoid": [],
   "add_symbols": [],
   "sector_tilt": {
-    "Metals": -0.1,
-    "Financials": -0.1,
-    "Energy": 0.1
+    "Metals": 0.1,
+    "Auto": 0.1
   },
-  "risk_multiplier": 0.8,
+  "risk_multiplier": 0.85,
   "longterm_tilt": 0.0,
-  "intraday_bias": -0.2,
-  "note": "Nifty -0.78% to 25,079 on Dec 30, a second straight fall after a morning rally reversed; metals, financials and consumer durables weakest, oil & gas and realty up, smallcaps -1.5%. Last session of a down year: smaller size and a firmer short lean.",
-  "expires": "2026-12-31"
+  "intraday_bias": 0.0,
+  "note": "Nifty +0.92% to 25,310 on Dec 31, snapping a two-day fall on the last session of a down year; metals, auto, realty, FMCG and financials led, pharma and cement lagged. New-year session, likely thin: slightly smaller size, no lean.",
+  "expires": "2027-01-01"
 }

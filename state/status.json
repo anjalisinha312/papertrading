@@ -1,8 +1,8 @@
 {
-  "time": "2027-01-01T09:45:01+05:30",
-  "equity": 551522.54,
+  "time": "2027-01-01T09:50:00+05:30",
+  "equity": 551835.79,
   "cash": 347155.55,
-  "pnl_total": 51522.54,
+  "pnl_total": 51835.79,
   "regime": "neutral",
   "positions": [
     {
@@ -12,8 +12,8 @@
       "exchange": "BSE",
       "qty": 4,
       "avg": 2546.43,
-      "mark": 2637.8,
-      "unrealized": 365.48,
+      "mark": 2642.9,
+      "unrealized": 385.88,
       "stop": null
     },
     {
@@ -23,8 +23,8 @@
       "exchange": "NSE",
       "qty": 35,
       "avg": 517.5,
-      "mark": 516.6,
-      "unrealized": -31.42,
+      "mark": 517.2,
+      "unrealized": -10.42,
       "stop": null
     },
     {
@@ -34,8 +34,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 1667.45,
-      "mark": 1573.1,
-      "unrealized": -566.1,
+      "mark": 1576.3,
+      "unrealized": -546.9,
       "stop": null
     },
     {
@@ -45,8 +45,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 958.15,
-      "mark": 1018.2,
-      "unrealized": 780.6,
+      "mark": 1020.4,
+      "unrealized": 809.2,
       "stop": null
     },
     {
@@ -56,8 +56,8 @@
       "exchange": "NSE",
       "qty": 19,
       "avg": 898.76,
-      "mark": 919.3,
-      "unrealized": 390.24,
+      "mark": 920.15,
+      "unrealized": 406.39,
       "stop": null
     },
     {
@@ -67,8 +67,8 @@
       "exchange": "NSE",
       "qty": 94,
       "avg": 146.09,
-      "mark": 141.91,
-      "unrealized": -392.73,
+      "mark": 141.96,
+      "unrealized": -388.03,
       "stop": null
     },
     {
@@ -78,8 +78,8 @@
       "exchange": "BSE",
       "qty": 13,
       "avg": 683.73,
-      "mark": 689.65,
-      "unrealized": 77.01,
+      "mark": 689.85,
+      "unrealized": 79.61,
       "stop": null
     },
     {
@@ -89,8 +89,8 @@
       "exchange": "NSE",
       "qty": 20,
       "avg": 789.83,
-      "mark": 780.25,
-      "unrealized": -191.7,
+      "mark": 781.3,
+      "unrealized": -170.7,
       "stop": null
     },
     {
@@ -100,8 +100,8 @@
       "exchange": "BSE",
       "qty": 1,
       "avg": 12788.97,
-      "mark": 13030.0,
-      "unrealized": 241.03,
+      "mark": 13061.0,
+      "unrealized": 272.03,
       "stop": null
     },
     {
@@ -111,8 +111,8 @@
       "exchange": "NSE",
       "qty": 39,
       "avg": 372.91,
-      "mark": 414.7,
-      "unrealized": 1629.81,
+      "mark": 415.5,
+      "unrealized": 1661.01,
       "stop": null
     },
     {
@@ -122,8 +122,8 @@
       "exchange": "NSE",
       "qty": 8,
       "avg": 1896.47,
-      "mark": 1902.3,
-      "unrealized": 46.64,
+      "mark": 1906.9,
+      "unrealized": 83.44,
       "stop": null
     },
     {
@@ -133,8 +133,8 @@
       "exchange": "NSE",
       "qty": 2,
       "avg": 4061.12,
-      "mark": 4036.1,
-      "unrealized": -50.04,
+      "mark": 4044.6,
+      "unrealized": -33.04,
       "stop": null
     },
     {
@@ -144,8 +144,8 @@
       "exchange": "BSE",
       "qty": 9,
       "avg": 1652.49,
-      "mark": 1633.3,
-      "unrealized": -172.71,
+      "mark": 1635.3,
+      "unrealized": -154.71,
       "stop": null
     },
     {
@@ -155,8 +155,8 @@
       "exchange": "BSE",
       "qty": 6,
       "avg": 2222.33,
-      "mark": 2398.3,
-      "unrealized": 1055.82,
+      "mark": 2399.4,
+      "unrealized": 1062.42,
       "stop": null
     },
     {
@@ -166,13 +166,10 @@
       "exchange": "BSE",
       "qty": 3,
       "avg": 5432.89,
-      "mark": 5366.5,
-      "unrealized": -199.17,
+      "mark": 5379.5,
+      "unrealized": -160.17,
       "stop": null
     }
   ],
-  "events": [
-    "LT SELL 1 LAURUSLABS @ 2637.80 on BSE (rebalance trim) net +68",
-    "LT BUY 1 HAL @ 5366.50 on NSE (target INR 16,754)"
-  ]
+  "events": []
 }

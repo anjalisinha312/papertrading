@@ -1,17 +1,17 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "regime": "neutral",
-  "regime_score": 0.73,
+  "regime_score": 0.89,
   "longterm_fraction": 0.4,
   "intraday_fraction": 0.58,
-  "risk_multiplier": 0.36,
+  "risk_multiplier": 0.85,
   "intraday_bias": 0.0,
-  "intraday_edge_scale": 0.5,
+  "intraday_edge_scale": 1.0,
   "nifty_above_200dma": true,
   "performance": {
-    "intraday": 0.0314,
-    "longterm": 0.0029,
-    "tilt_to_longterm": -0.143
+    "intraday": 0.0423,
+    "longterm": -0.0013,
+    "tilt_to_longterm": -0.15
   },
   "intraday_params": {
     "mode": "orb",
@@ -37,30 +37,29 @@
       "exit_mode": "fixed"
     },
     "candidate_test": {
-      "net": -2417.511198251892,
+      "net": 10584.887788621156,
       "trades": 57,
-      "win_rate": 0.40350877192982454,
-      "profit_factor": 0.9123312025269481,
-      "avg": -42.41247716231389
+      "win_rate": 0.49122807017543857,
+      "profit_factor": 1.4491733273824907,
+      "avg": 185.69978576528342
     },
     "current_test": {
-      "net": -2417.511198251892,
+      "net": 10584.887788621156,
       "trades": 57,
-      "win_rate": 0.40350877192982454,
-      "profit_factor": 0.9123312025269481,
-      "avg": -42.41247716231389
+      "win_rate": 0.49122807017543857,
+      "profit_factor": 1.4491733273824907,
+      "avg": 185.69978576528342
     },
     "reason": "current params are already the best"
   },
   "notes": [
-    "Regime: neutral (Nifty 25078.65, 20-EMA 25475.37, 50-EMA 25037.01, 200-SMA 24026.97).",
-    "India VIX 13.39 (0.1% over 5 days).",
-    "Breadth: 40.9% of tracked stocks above 50-DMA, A/D 72/143, 14 near 52-week highs.",
-    "Global cue (US + Asia last session): -0.09%.",
-    "Leading sectors (relative strength): Pharma, Healthcare, ETF-Equity. Lagging: ETF-Global, Metals, ETF-Silver.",
-    "Brent crude: 90.26 (-0.43% 5d).",
-    "USD/INR: 93.68 (+1.01% 5d).",
-    "US 10Y yield: 5.2 (+3.42% 5d).",
-    "Override note: Nifty +0.92% to 25,310 on Dec 31, snapping a two-day fall on the last session of a down year; metals, auto, realty, FMCG and financials led, pharma and cement lagged. New-year session, likely thin: slightly smaller size, no lean."
+    "Regime: neutral (Nifty 25275.5, 20-EMA 25442.08, 50-EMA 25056.65, 200-SMA 24038.45).",
+    "India VIX 13.37 (2.3% over 5 days).",
+    "Breadth: 44.2% of tracked stocks above 50-DMA, A/D 146/68, 14 near 52-week highs.",
+    "Global cue (US + Asia last session): -0.28%.",
+    "Leading sectors (relative strength): Healthcare, Pharma, Banks. Lagging: Media, ETF-Global, ETF-Silver.",
+    "Brent crude: 90.33 (-0.35% 5d).",
+    "USD/INR: 93.55 (+0.75% 5d).",
+    "US 10Y yield: 5.2 (+3.42% 5d)."
   ]
 }

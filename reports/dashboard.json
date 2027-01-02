@@ -20,7 +20,7 @@
    "market_mood": "neutral",
    "longterm_share_pct": 40.0,
    "intraday_share_pct": 58.0,
-   "risk_level_pct": 18.0
+   "risk_level_pct": 85.0
   }
  ],
  "equity_curve": [
@@ -4411,31 +4411,28 @@
  ],
  "research": [
   {
-   "note": "Regime: neutral (Nifty 25078.65, 20-EMA 25475.37, 50-EMA 25037.01, 200-SMA 24026.97)."
+   "note": "Regime: neutral (Nifty 25275.5, 20-EMA 25442.08, 50-EMA 25056.65, 200-SMA 24038.45)."
   },
   {
-   "note": "India VIX 13.39 (0.1% over 5 days)."
+   "note": "India VIX 13.37 (2.3% over 5 days)."
   },
   {
-   "note": "Breadth: 40.9% of tracked stocks above 50-DMA, A/D 72/143, 14 near 52-week highs."
+   "note": "Breadth: 44.2% of tracked stocks above 50-DMA, A/D 146/68, 14 near 52-week highs."
   },
   {
-   "note": "Global cue (US + Asia last session): -0.09%."
+   "note": "Global cue (US + Asia last session): -0.28%."
   },
   {
-   "note": "Leading sectors (relative strength): Pharma, Healthcare, ETF-Equity. Lagging: ETF-Global, Metals, ETF-Silver."
+   "note": "Leading sectors (relative strength): Healthcare, Pharma, Banks. Lagging: Media, ETF-Global, ETF-Silver."
   },
   {
-   "note": "Brent crude: 90.26 (-0.43% 5d)."
+   "note": "Brent crude: 90.33 (-0.35% 5d)."
   },
   {
-   "note": "USD/INR: 93.68 (+1.01% 5d)."
+   "note": "USD/INR: 93.55 (+0.75% 5d)."
   },
   {
    "note": "US 10Y yield: 5.2 (+3.42% 5d)."
-  },
-  {
-   "note": "Override note: Nifty +0.92% to 25,310 on Dec 31, snapping a two-day fall on the last session of a down year; metals, auto, realty, FMCG and financials led, pharma and cement lagged. New-year session, likely thin: slightly smaller size, no lean."
   }
  ],
  "daily_pnl": [

@@ -54,8 +54,9 @@ def features(daily: dict[str, pd.DataFrame], seed: list[dict], as_of: pd.Timesta
     return pd.DataFrame(rows).set_index("symbol") if rows else pd.DataFrame()
 
 
-def score_intraday(f: pd.DataFrame, cfg: dict, news: dict | None = None) -> pd.DataFrame:
-    news = news or {}
+def score_intraday(f: pd.DataFrame, cfg: dict, news: dict | None = None,
+                   stock_tilt: dict | None = None) -> pd.DataFrame:
+    news, stock_tilt = news or {}, stock_tilt or {}
     d = f[(f["kind"] == "equity") & (f["price"] >= cfg["min_price"]) & (f["price"] <= cfg["max_price"])
           & (f["turnover_cr"] >= 60)].copy()
     if d.empty:
@@ -64,13 +65,16 @@ def score_intraday(f: pd.DataFrame, cfg: dict, news: dict | None = None) -> pd.D
     buzz = d.index.map(lambda s: news.get(s, {}).get("buzz", 0)).astype(float)
     d["score"] = (0.35 * zscore(np.log(d["turnover_cr"])) + 0.25 * zscore(atr_fit)
                   + 0.15 * zscore(d["rvol"].clip(0, 4)) + 0.15 * zscore(d["ret_5d"].abs())
-                  + 0.10 * zscore(pd.Series(buzz, index=d.index)))
+                  + 0.10 * zscore(pd.Series(buzz, index=d.index))
+                  + d.index.map(lambda s: float(stock_tilt.get(s, 0.0))).astype(float))
     return d.sort_values("score", ascending=False)
 
 
 def score_longterm(f: pd.DataFrame, sectors: dict | None = None, news: dict | None = None,
-                   avoid: set[str] | None = None, sector_tilt: dict | None = None) -> pd.DataFrame:
+                   avoid: set[str] | None = None, sector_tilt: dict | None = None,
+                   stock_tilt: dict | None = None) -> pd.DataFrame:
     sectors, news, avoid, sector_tilt = sectors or {}, news or {}, avoid or set(), sector_tilt or {}
+    stock_tilt = stock_tilt or {}
     d = f[(f["turnover_cr"] >= 15) | (f["kind"] == "etf")].copy()
     d = d[~d.index.isin(avoid)]
     if d.empty:
@@ -81,6 +85,7 @@ def score_longterm(f: pd.DataFrame, sectors: dict | None = None, news: dict | No
     sec = d["sector"].map(lambda s: sectors.get(s, {}).get("score", 0.0)).astype(float)
     nws = d.index.map(lambda s: news.get(s, {}).get("sentiment", 0.0)).astype(float)
     tilt = d["sector"].map(lambda s: float(sector_tilt.get(s, 0.0))).astype(float)
+    tilt = tilt + d.index.map(lambda s: float(stock_tilt.get(s, 0.0))).astype(float)
     d["score"] = (zscore(radj) + 0.35 * zscore(d["dist_52w_high"]) + 0.30 * zscore(sec)
                   + 0.25 * pd.Series(nws, index=d.index).clip(-1, 1) + tilt)
     # positive 12-1 month momentum (6-month return for young listings). The old 50/200-DMA filter

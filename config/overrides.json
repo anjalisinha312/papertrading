@@ -1,5 +1,5 @@
 {
-  "_help": "Discretionary research inputs merged into the agent's daily plan. Keys starting with _ are ignored. Remove a key (or set it neutral) to disable it.",
+  "_help": "Discretionary research inputs merged into the agent's daily plan. Keys starting with _ are ignored. Remove a key (or set it neutral) to disable it. stock_tilt nudges a named stock's score up (+) or down (-) by at most 0.5 in both the intraday and long-term rankings; a positive tilt also adds the stock to the pool if it is not in the seed list.",
   "_example": {
     "avoid": [
       "YESBANK"
@@ -10,6 +10,10 @@
     "sector_tilt": {
       "Banks": 0.3,
       "IT": -0.3
+    },
+    "stock_tilt": {
+      "TRENT": 0.3,
+      "PAYTM": -0.3
     },
     "risk_multiplier": 0.8,
     "longterm_tilt": 0.05,

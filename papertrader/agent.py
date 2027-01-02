@@ -40,10 +40,14 @@ def sanitize_overrides(ov: dict) -> dict:
         return {}
     syms = lambda v: [str(x).strip().upper() for x in v if isinstance(x, str) and x.strip()] if isinstance(v, list) else []
     tilt = ov.get("sector_tilt") if isinstance(ov.get("sector_tilt"), dict) else {}
+    stilt = ov.get("stock_tilt") if isinstance(ov.get("stock_tilt"), dict) else {}
     out = {
         "avoid": syms(ov.get("avoid")),
         "add_symbols": syms(ov.get("add_symbols")),
         "sector_tilt": {str(k): _num(v, -1.0, 1.0, 0.0) for k, v in tilt.items()},
+        # research's per-stock view: a bounded score nudge in both rankings (at most 15 names)
+        "stock_tilt": {str(k).strip().upper(): _num(v, -0.5, 0.5, 0.0)
+                       for k, v in list(stilt.items())[:15] if isinstance(k, str) and k.strip()},
         "risk_multiplier": _num(ov.get("risk_multiplier", 1.0), 0.3, 1.5, 1.0),
         "longterm_tilt": _num(ov.get("longterm_tilt", 0.0), -0.2, 0.2, 0.0),
         "intraday_bias": _num(ov.get("intraday_bias", 0.0), -0.6, 0.6, 0.0),
@@ -102,7 +106,9 @@ class Agent:
         log.info("premarket: research + universe refresh for %s", today)
         seed = universe.load_seed()
         ov = self.overrides()
-        extra = [{"symbol": s, "sector": "Custom", "kind": "equity"} for s in ov.get("add_symbols", [])]
+        stock_tilt = ov.get("stock_tilt", {})
+        extra = [{"symbol": s, "sector": "Custom", "kind": "equity"}
+                 for s in dict.fromkeys(ov.get("add_symbols", []) + [k for k, v in stock_tilt.items() if v > 0])]
         seed += [e for e in extra if e["symbol"] not in {r["symbol"] for r in seed}]
         syms = [r["symbol"] for r in seed]
         daily = self.md.completed_daily(self.md.daily(syms, "NSE", "2y"))
@@ -121,10 +127,10 @@ class Agent:
         research = Researcher(self.md, self.settings).run(daily, sectors, names, news_syms, self.settings)
 
         avoid = set(ov.get("avoid", []))
-        intr = universe.score_intraday(feats, icfg, research["stock_news"])
+        intr = universe.score_intraday(feats, icfg, research["stock_news"], stock_tilt)
         intr = intr[~intr.index.isin(avoid)]
         lt = universe.score_longterm(feats, research["sectors"], research["stock_news"], avoid,
-                                     ov.get("sector_tilt", {}))
+                                     ov.get("sector_tilt", {}), stock_tilt)
         old = read_json(self.paths.universe, {}) or {}
         uni = {"date": today, "intraday": universe.to_records(intr, icfg["universe_size"]),
                "longterm": universe.to_records(lt, lcfg["universe_size"])}

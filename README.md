@@ -99,15 +99,35 @@ State lives in `$PAPERTRADER_HOME` (default `./runtime`).
 
 ```json
 {"avoid": ["YESBANK"], "add_symbols": ["NEWLISTING"], "sector_tilt": {"Banks": 0.3, "IT": -0.3},
+ "stock_tilt": {"TRENT": 0.3, "PAYTM": -0.3},
  "risk_multiplier": 0.8, "longterm_tilt": 0.05, "intraday_bias": 0.0,
  "note": "RBI policy Friday: trim risk", "expires": "2026-12-31"}
 ```
+
+`stock_tilt` is research's per-stock view: it moves a named stock up (+) or down (-) by at most 0.5 in
+both the intraday watchlist and the long-term ranking (about half a standard deviation of the score),
+so a stock with strong news or a big order can enter the picks. It cannot bypass the risk limits.
 
 Edit it by hand, or let a daily Claude research session update it through a PR. Merging a change to
 this file into `main` re-runs the day's plan right away (`premarket --force`), so a research
 PR merged after 08:30 IST still applies to that day's trading. All limits,
 allocation bounds, costs and strategy defaults are in `config/settings.toml`. The candidate pool
 (~210 large and mid caps plus ETFs such as NIFTYBEES and GOLDBEES) is in `config/universe_seed.csv`.
+
+Which stocks get traded is re-ranked every morning: the intraday watchlist from liquidity, daily range,
+volume surge, 5-day move and news; the long-term ranking from 3/6/12-month momentum over volatility,
+distance to the 52-week high, sector strength and news. The long-term book acts on its ranking on the
+first trading day of each month and keeps a holding until it falls out of the top 30. A Jan 2027 check
+(9-year backtest, 215 stocks, delivery charges) found swapping faster cost more than it gained:
+
+| Long-term rule | CAGR | Max drawdown | Sharpe | Trades/yr |
+|---|---:|---:|---:|---:|
+| Monthly, keep until rank 30 (current) | 19.9% | -24% | 1.26 | 93 |
+| Monthly, keep until rank 25 | 19.3% | -27% | 1.21 | 105 |
+| Monthly, keep until rank 20 | 18.0% | -29% | 1.15 | 119 |
+| Monthly, keep until rank 15 | 17.2% | -31% | 1.09 | 132 |
+| Weekly, keep until rank 30 | 16.2% | -41% | 1.07 | 162 |
+| Weekly, keep until rank 15 | 15.7% | -45% | 1.02 | 289 |
 
 ## Code map
 

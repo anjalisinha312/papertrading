@@ -49,6 +49,22 @@ def test_sanitize_overrides_clamps_and_drops_garbage():
     assert sanitize_overrides("not a dict") == {}
 
 
+def test_stock_tilt_is_clamped_and_moves_both_rankings():
+    import pandas as pd
+    from papertrader import universe
+    out = sanitize_overrides({"stock_tilt": {"sbin": 3, "INFY": -0.2, "": 1, "TCS": "x"}})
+    assert out["stock_tilt"] == {"SBIN": 0.5, "INFY": -0.2, "TCS": 0.0}
+    f = pd.DataFrame({"sector": ["Banks", "IT"], "kind": ["equity", "equity"], "name": ["A", "B"],
+                      "price": [500.0, 500.0], "turnover_cr": [100.0, 100.0], "atr_pct": [0.028, 0.028],
+                      "rvol": [1.0, 1.0], "ret_5d": [0.01, 0.01], "ret_3m": [0.1, 0.1], "ret_6m": [0.2, 0.2],
+                      "ret_12m_skip1m": [0.3, 0.3], "vol": [0.25, 0.25], "dist_52w_high": [-0.05, -0.05]},
+                     index=["SBIN", "INFY"])
+    icfg = {"min_price": 50, "max_price": 20000}
+    assert universe.score_intraday(f, icfg).loc["SBIN", "score"] == universe.score_intraday(f, icfg).loc["INFY", "score"]
+    assert universe.score_intraday(f, icfg, stock_tilt=out["stock_tilt"]).index[0] == "SBIN"
+    assert universe.score_longterm(f, stock_tilt={"INFY": 0.3}).index[0] == "INFY"
+
+
 # ---------------------------------------------------------------- agent behaviour
 @pytest.fixture
 def agent(tmp_path, monkeypatch):
